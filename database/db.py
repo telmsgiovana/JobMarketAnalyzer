@@ -56,6 +56,7 @@ def criar_tabela():
             raw_json            BLOB,
             first_seen          TEXT,
             last_seen           TEXT,
+            workplace_type_normalized TEXT,
             PRIMARY KEY (source, company, id)
         )
     """)
