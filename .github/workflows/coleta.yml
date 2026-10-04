@@ -32,3 +32,10 @@ jobs:
         env:
           TURSO_URL: ${{ secrets.TURSO_URL }}
           TURSO_TOKEN: ${{ secrets.TURSO_TOKEN }}
+
+      - name: Normalizar os dados recolhidos
+        # preenche as colunas normalizadas das vagas que acabaram de entrar
+        run: python -m transform.normalizar
+        env:
+          TURSO_URL: ${{ secrets.TURSO_URL }}
+          TURSO_TOKEN: ${{ secrets.TURSO_TOKEN }}

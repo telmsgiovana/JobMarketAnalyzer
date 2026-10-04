@@ -12,8 +12,8 @@ Registro das escolhas de arquitetura do projeto e do porquê de cada uma.
 | 4 | Conector Greenhouse | ✅ concluído |
 | 5 | Conector SmartRecruiters (paginação + detalhe por vaga) | ✅ concluído |
 | 6 | Web scraping (BeautifulSoup) | ✅ concluído |
-| 7 | Playwright (sites com JavaScript) | 🚧 em andamento |
-| 8 | Limpeza de dados | pendente |
+| 7 | Playwright (sites com JavaScript) | ✅ concluído |
+| 8 | Limpeza de dados | 🚧 em andamento |
 | 9 | Dashboard Streamlit + deploy | pendente |
 | 10 | ML (classificador de senioridade, clustering) | pendente |
 | 11 | Extração de skills com LLM | pendente |
@@ -101,6 +101,36 @@ Cobertura local importa mais que volume, porque o objetivo é emprego lá.
 - **Proteção anti-bot é um não.** O Revolut usa Cloudflare, que barra até navegador
   automatizado. Contornar seria ignorar uma recusa explícita do site.
 - Scripts rodam **a partir da raiz do projeto** (`python connectors/lever.py`).
+- **Normalização em `transform/`, nunca nos conectores.** O conector grava o que a fonte
+  mandou; `transform/` arruma depois. Assim dá para mudar a regra e reprocessar tudo sem
+  recoletar, e o original continua no banco para conferir.
+- **O valor original nunca é sobrescrito.** Cada campo arrumado vai para uma coluna
+  própria: `workplace_type` → `workplace_type_normalized`, `location_raw` → `country` e
+  `location_normalized`, `full_description` → `description_clean`.
+- **`workplace_type` em quatro categorias**: `remoto`, `hibrido`, `presencial`,
+  `desconhecido`. O `NULL` precisa de um `UPDATE` só dele, com `IS NULL` — em SQL,
+  `coluna = NULL` nunca dá verdadeiro.
+- **Localização resolvida por dicionário de pedaços, não por regra por fonte.** O
+  `location_raw` vem em formatos incompatíveis (`"Lisboa, PT"`, `"India, Bengaluru"`,
+  `"Massachusetts - Boston"`, cinco países separados por `;`). O texto é partido e cada
+  pedaço é procurado em `PAISES`, `REGIOES` e `CIDADES`. Cobriu 800 das 816 vagas sem país.
+- **País em ISO 3166-1 alpha-2** (`PT`, `BR`), que é o formato que as fontes já usavam.
+  O nome por extenso varia ("United States", "USA", "Estados Unidos"); a sigla não.
+- **Quando a vaga lista vários países, Portugal ganha, depois Brasil.** É o recorte do
+  projeto, não uma verdade sobre a vaga.
+- **O `country` da fonte vale mais que o extraído do texto**: o `UPDATE` tem
+  `AND country IS NULL`.
+- **O que não for reconhecido é impresso no fim, não ignorado.** Um valor novo
+  (`Presencial 100%`) ficou semanas sem normalizar em silêncio. `relatorio()` lista os
+  pedaços desconhecidos por frequência.
+- **Normalização é idempotente e incremental**: rodar de novo não estraga nada, e a
+  limpeza de HTML só toca nas linhas com `description_clean IS NULL` — na coleta diária
+  trata só as vagas novas.
+- **HTML das descrições limpo com BeautifulSoup**, em lotes de 200 (são 220 MB de texto).
+  `get_text(separator="\n")` é obrigatório: sem ele, `<li>Python</li><li>SQL</li>` vira
+  `PythonSQL`. Corta ~60% do tamanho.
+- **Normalização roda no workflow logo depois da coleta**, como passo separado. Vaga
+  recolhida hoje e normalizada só quando alguém lembrar de rodar à mão deixa buracos.
 
 ## Alvos de scraping — diagnóstico já feito
 
