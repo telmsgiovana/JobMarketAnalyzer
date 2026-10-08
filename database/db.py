@@ -58,6 +58,7 @@ def criar_tabela():
             last_seen           TEXT,
             workplace_type_normalized TEXT,
             description_clean   TEXT,
+            estado_duplicado    TEXT,
             PRIMARY KEY (source, company, id)
         )
     """)

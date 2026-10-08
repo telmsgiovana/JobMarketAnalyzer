@@ -5,12 +5,15 @@ versao padronizada ao lado, deixando o original intacto:
 
     workplace_type      -> workplace_type_normalized
     location_raw        -> country (so onde falta) e location_normalized
+    full_description    -> description_clean
+    (vagas repetidas)   -> estado_duplicado
 
 Roda com:  python -m transform.normalizar
 """
 
 from database.db import conectar
 from transform.descricao import limpar_html
+from transform.duplicados import marcar_duplicados
 from transform.localizacao import extrair, relatorio
 
 # quantas descricoes por ida ao banco: sao textos grandes, e mandar as 36 mil
@@ -151,6 +154,10 @@ def normalizar():
     conn.commit()
 
     normalizar_descricao(conn)
+
+    # depois da limpeza, porque a prova de duplicado e a descricao sem HTML
+    estados = marcar_duplicados(conn)
+    print("duplicados:", ", ".join(f"{e}: {n}" for e, n in estados))
 
     faltam = conn.execute("""
         SELECT COUNT(*) FILTER (WHERE workplace_type_normalized IS NULL),
