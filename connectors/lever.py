@@ -3,7 +3,10 @@ from datetime import datetime, timezone
 import gzip
 import json
 
-EMPRESAS= ["jobgether","farfetch","swordhealth","xsolla","veeva","weloglobal","yuno","pipedrive"]
+# jobgether saiu: e agregador, nao empregador. Republicava vagas destas mesmas
+# empresas e criava uma linha por localizacao (um emprego virava ate 103 linhas).
+# Eram 85% do banco e quase nada em Portugal.
+EMPRESAS= ["farfetch","swordhealth","xsolla","veeva","weloglobal","yuno","pipedrive"]
 
 
 
