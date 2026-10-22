@@ -61,6 +61,26 @@ def separar_detalhes(texto):
     return texto or None, modalidade, salario
 
 
+def separar_salario(texto):
+    """"€14 000 - €20 000" -> (14000, 20000). Devolve (None, None) se nao der.
+
+    Os numeros vem com espaco a separar os milhares, e as vezes esse espaco e
+    um espaco inquebravel (\\xa0) em vez do normal — por isso \\s, que apanha
+    os dois.
+    """
+    if not texto:
+        return None, None
+
+    numeros = [int(n.replace(" ", "").replace("\xa0", ""))
+               for n in re.findall(r"€\s*([\d\s\xa0]+)", texto)]
+
+    if not numeros:
+        return None, None
+    if len(numeros) == 1:
+        return numeros[0], numeros[0]
+    return min(numeros), max(numeros)
+
+
 def texto_de(elemento, classe):
     el = elemento.find(class_=classe)
     if not el:
@@ -113,6 +133,7 @@ def listar_vagas(max_paginas=20):
 
 def parse_itjobs_job(vaga, collected_at):
     local, modalidade, salario = separar_detalhes(vaga["detalhes"])
+    minimo, maximo = separar_salario(salario)
 
     return {
         "source": "itjobs",
@@ -128,8 +149,8 @@ def parse_itjobs_job(vaga, collected_at):
         "team": None,
         "commitment": None,
         "workplace_type": modalidade,
-        "salary_min": None,                   # o texto do salario fica no raw_json (Sprint 8)
-        "salary_max": None,
+        "salary_min": minimo,
+        "salary_max": maximo,
         "salary_currency": "EUR" if salario else None,
         "hosted_url": vaga["url"],
         "apply_url": vaga["url"],
