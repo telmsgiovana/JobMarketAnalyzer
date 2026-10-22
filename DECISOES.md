@@ -13,7 +13,7 @@ Registro das escolhas de arquitetura do projeto e do porquê de cada uma.
 | 5 | Conector SmartRecruiters (paginação + detalhe por vaga) | ✅ concluído |
 | 6 | Web scraping (BeautifulSoup) | ✅ concluído |
 | 7 | Playwright (sites com JavaScript) | ✅ concluído |
-| 8 | Limpeza de dados | 🚧 em andamento |
+| 8 | Limpeza de dados | ✅ concluído |
 | 9 | Dashboard Streamlit + deploy | pendente |
 | 10 | ML (classificador de senioridade, clustering) | pendente |
 | 11 | Extração de skills com LLM | pendente |
@@ -131,6 +131,84 @@ Cobertura local importa mais que volume, porque o objetivo é emprego lá.
   `PythonSQL`. Corta ~60% do tamanho.
 - **Normalização roda no workflow logo depois da coleta**, como passo separado. Vaga
   recolhida hoje e normalizada só quando alguém lembrar de rodar à mão deixa buracos.
+- **`executemany` do `turso_serverless` faz um pedido HTTP por linha.** Para 36 mil
+  descrições dava horas. As gravações em massa vão num comando só, com as linhas dentro
+  de um `VALUES` e o cruzamento pelo `rowid` (ver `gravar_descricoes()`): 200 linhas em
+  0,7 s em vez de 300 s.
+- **Agregador fora: a jobgether saiu da lever.** Era 85% do banco (34 720 de 41 052
+  linhas), republicava vagas das outras empresas da própria lista e criava **uma linha
+  por localização** — um emprego chegava a 103 linhas. Portugal era 7% do banco; sem ela
+  é 49%. As linhas antigas foram apagadas, já que a fonte não volta a trazê-las.
+  Perderam-se ~2500 vagas brasileiras: a resposta é uma fonte brasileira a sério, não um
+  agregador.
+- **Duplicados marcam-se, não se apagam** (`estado_duplicado`): `unica`, `principal`,
+  `duplicada`, `indeterminada`. Para contar sem repetidos: `WHERE estado_duplicado
+  <> 'duplicada'`.
+- **A prova de duplicado é a descrição, não o título.** Mesmo título e mesma empresa não
+  chegam — a empresa pode precisar de duas pessoas para a mesma função. Dois anúncios com
+  o texto caractere a caractere igual são o mesmo anúncio. Sem descrição para comparar,
+  a linha fica `indeterminada` em vez de ser tratada como duplicado.
+- **Dos duplicados sobrevive o mais recente** (`first_seen` maior, desempate pelo
+  `rowid`): o que interessa ao dashboard é o anúncio que está vivo agora.
+- **Toda a duplicação é dentro da mesma fonte**, nenhuma entre fontes: as plataformas
+  cobrem universos de empregadores diferentes e nem o nome da empresa coincide.
+- **A classificação de duplicados não é incremental** — uma vaga única hoje ganha cópia
+  amanhã. Corre inteira, mas toda dentro do banco (funções de janela), sem texto a viajar.
+- **Descrição do ITJobs em passo separado** (`scrapers/itjobs_detalhes.py`), não dentro do
+  scraper: assim é incremental de graça (procura o que está sem descrição, ~80 por dia em
+  vez de 1095), continua de onde parou se falhar, e respeita o `Crawl-delay: 1` sem reler
+  todos os dias o que não mudou.
+- **Ler o `ld+json` da página em vez de raspar tags.** O ITJobs publica `JobPosting`
+  (schema.org) em cada vaga, com `description`, `datePosted` e `employmentType` — três
+  campos que a listagem não tinha. O desenho do site muda; o `ld+json` existe para ser
+  lido por máquinas e muda muito menos.
+- **Vaga cuja página não abre fica com `full_description` vazia (`""`, não `NULL`).**
+  É assim que o passo sabe que já tentou e não insiste todos os dias.
+- **O `raw_json` pagou-se.** Os salários do ITJobs estavam guardados lá desde o início,
+  em texto; `transform/salario.py` separou-os em `salary_min`/`salary_max` sem pedir nada
+  ao site outra vez.
+
+## Pausa de outubro: quota de leitura do Turso
+
+A 22 de outubro de 2026 a conta do Turso foi bloqueada por exceder a quota do plano
+gratuito. O projeto ficou parado até 1 de novembro, quando o ciclo de faturação reinicia.
+
+Os números do painel no dia do bloqueio:
+
+| | valor | limite do plano gratuito |
+|---|---|---|
+| linhas lidas | 1 432 612 954 | 1 000 000 000 por mês |
+| linhas escritas | 551 619 | folgado |
+| armazenamento | 113,54 MB | 5 GB |
+
+Só as leituras estouraram, e numa tabela de 6332 linhas. A causa foi a gravação em lote
+das descrições, escrita para resolver outro problema: o `executemany` fazia um pedido HTTP
+por linha e as 36 mil descrições levariam horas. A solução juntou 200 linhas num comando
+só, com um `VALUES` cruzado pelo `rowid`.
+
+Ficou rápida e cara. Nenhuma das colunas filtradas tem índice, por isso cada comando
+percorre a tabela inteira. Duzentas linhas por lote, 40 mil linhas por varrimento, cerca
+de 180 lotes: dá a ordem de grandeza dos 1,4 mil milhões.
+
+O que fica registado disto:
+
+- **Medir o custo, não só o tempo.** A otimização foi medida em segundos por lote e
+  passou no teste. Ninguém olhou para quantas linhas o banco lia para as entregar.
+- **Criar índices nas colunas que entram em `WHERE`**: `description_clean`,
+  `estado_duplicado`, `source`. Sem índice, filtrar é ler tudo.
+- **Conferir o plano com `EXPLAIN QUERY PLAN` antes de correr sobre a tabela toda.**
+  Ele diz se o banco vai fazer `SCAN`, que lê todas as linhas, ou `SEARCH`, que salta
+  direto às que interessam.
+- **Explorar numa cópia local, não no banco remoto.** As consultas de diagnóstico do
+  Sprint 8 (agrupar por empresa, por título, por fonte) correram todas contra o Turso e
+  gastaram quota. Num SQLite no disco seriam gratuitas. O Turso fica para a coleta
+  escrever e para o dashboard ler.
+- **O agendamento do workflow foi desativado** durante o bloqueio, para a coleta não
+  falhar todos os dias nem consumir quota assim que a conta voltasse.
+
+Consequência nos dados: dez dias sem coleta. As vagas que abriram e fecharam nesse
+intervalo não ficaram registadas, e o `last_seen` das outras congelou. Não afeta
+contagens; deixa um salto na série temporal do Sprint 13.
 
 ## Alvos de scraping — diagnóstico já feito
 
