@@ -33,6 +33,14 @@ jobs:
           TURSO_URL: ${{ secrets.TURSO_URL }}
           TURSO_TOKEN: ${{ secrets.TURSO_TOKEN }}
 
+      - name: Buscar a descricao das vagas novas do ITJobs
+        # a listagem nao traz descricao; este passo abre a pagina de cada vaga
+        # que ainda nao tem. Respeita o Crawl-delay: 1, logo ~1 s por vaga.
+        run: python -m scrapers.itjobs_detalhes
+        env:
+          TURSO_URL: ${{ secrets.TURSO_URL }}
+          TURSO_TOKEN: ${{ secrets.TURSO_TOKEN }}
+
       - name: Normalizar os dados recolhidos
         # preenche as colunas normalizadas das vagas que acabaram de entrar
         run: python -m transform.normalizar
