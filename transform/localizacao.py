@@ -56,7 +56,7 @@ PAISES = {
     "cambodia": "KH", "laos": "LA", "nepal": "NP", "pakistan": "PK",
     "bangladesh": "BD", "sri lanka": "LK", "mongolia": "MN",
     "jordan": "JO", "kuwait": "KW", "qatar": "QA", "bahrain": "BH",
-    "oman": "OM", "lebanon": "LB", "afghanistan": "AF",
+    "oman": "OM", "lebanon": "LB", "afghanistan": "AF", "myanmar":"MM",
 }
 
 # estados e provincias: aparecem sozinhos, sem o nome do pais junto
