@@ -61,12 +61,28 @@ def extrair_ld_json(html):
     return None
 
 
+# Caracteres que o JSON nao escapa mas que o splitlines() do Python trata como
+# quebra de linha. O turso_serverless corta a resposta do banco com splitlines(),
+# entao uma descricao com um destes rebenta a leitura de qualquer lote que a
+# inclua: "invalid cursor entry: Unterminated string". Uma vaga do ITJobs trazia
+# um U+2028 e bloqueou a normalizacao inteira.
+SEPARADORES_INVISIVEIS = str.maketrans({
+    "\x0b": " ",      # tabulacao vertical
+    "\x0c": " ",      # avanco de pagina
+    "\x85": " ",      # NEL
+    " ": " ",    # separador de linha
+    " ": " ",    # separador de paragrafo
+})
+
+
 def como_texto(valor):
     """O ld+json nem sempre e consistente: employmentType tanto vem como
     "FULL_TIME" quanto como ["FULL_TIME", "PART_TIME"]. O banco so guarda
     texto, numero ou NULL — uma lista rebenta na hora de gravar."""
     if isinstance(valor, list):
-        return ", ".join(str(v) for v in valor) or None
+        valor = ", ".join(str(v) for v in valor) or None
+    if isinstance(valor, str):
+        return valor.translate(SEPARADORES_INVISIVEIS)
     return valor
 
 
