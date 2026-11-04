@@ -31,9 +31,9 @@ def conectar():
     )
 
 
-def criar_tabela():
-    conn = conectar()
-    conn.execute("""
+# fora da funcao porque a copia local (database/sincronizar.py) cria a mesma
+# tabela num SQLite no disco, e as duas tem de ter o mesmo formato
+SQL_CRIAR_TABELA = """
         CREATE TABLE IF NOT EXISTS vagas (
             source              TEXT NOT NULL,
             company             TEXT NOT NULL,
@@ -61,7 +61,12 @@ def criar_tabela():
             estado_duplicado    TEXT,
             PRIMARY KEY (source, company, id)
         )
-    """)
+"""
+
+
+def criar_tabela():
+    conn = conectar()
+    conn.execute(SQL_CRIAR_TABELA)
     conn.commit()
     conn.close()
     
