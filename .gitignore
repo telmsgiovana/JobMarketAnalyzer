@@ -9,5 +9,11 @@ data/
 # saidas de ferramentas
 .playwright-mcp/
 
+# rascunhos e scripts de diagnostico, nao fazem parte do projeto
+.tmp/
+
+# definicoes do editor, sao de quem edita e nao do projeto
+.vscode/
+
 # instrucoes pessoais de trabalho, nao publicas
 CLAUDE.md
