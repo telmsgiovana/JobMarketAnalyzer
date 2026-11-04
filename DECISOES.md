@@ -212,10 +212,33 @@ contagens; deixa um salto na série temporal do Sprint 13.
 
 ## Alvos de scraping — diagnóstico já feito
 
-Fluxo de decisão usado em cada site: (1) o HTML tem as vagas? → BeautifulSoup.
-(2) Existe requisição escondida com JSON? (DevTools → Network → Fetch/XHR → Ctrl+F
-com um título de vaga) → `requests` direto. (3) Só aparece com JavaScript → Playwright.
 Antes de qualquer coisa, conferir o `robots.txt`.
+
+Há duas ordens em jogo, e confundi-las leva a escolher mal.
+
+**Ordem de preferência**, da fonte mais sólida para a mais frágil:
+
+1. **API**. Dados estruturados que o site serve a programas. Não partem quando o
+   desenho da página muda.
+2. **`ld+json`**. Bloco `<script type="application/ld+json">` com os dados em
+   schema.org, posto na página para os motores de busca lerem. Também estruturado, e
+   muda muito menos que o HTML à volta dele.
+3. **Tags HTML**. Frágil. Qualquer mudança de layout parte o scraper.
+4. **Playwright**. Funciona em tudo, mas abre um navegador de verdade: segundos por
+   página e ~190 MB de navegador a instalar no workflow. Último recurso.
+
+**Ordem de diagnóstico**, do mais barato de verificar para o mais caro:
+
+1. Pedir a página e ver o que vem. Mostra de uma vez se as vagas estão nas tags e se
+   existe `ld+json`.
+2. Procurar uma API: DevTools, separador Network, filtro Fetch/XHR, Ctrl+F com o
+   título de uma vaga.
+3. Se nada disso der, Playwright.
+
+As duas ordens não coincidem. A API é o que mais se quer e o que dá mais trabalho a
+encontrar, por isso o passo barato vem primeiro. **Daí a regra: procurar API ou
+`ld+json` antes de raspar tags, mesmo quando as tags já funcionam.** Foi assim que o
+scraper da Critical Software virou conector do Breezy.
 
 | Site | Diagnóstico | Situação |
 |------|-------------|----------|
