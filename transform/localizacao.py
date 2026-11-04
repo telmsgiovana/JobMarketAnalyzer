@@ -57,6 +57,7 @@ PAISES = {
     "bangladesh": "BD", "sri lanka": "LK", "mongolia": "MN",
     "jordan": "JO", "kuwait": "KW", "qatar": "QA", "bahrain": "BH",
     "oman": "OM", "lebanon": "LB", "afghanistan": "AF", "myanmar":"MM",
+    "madagascar": "MG",
 }
 
 # estados e provincias: aparecem sozinhos, sem o nome do pais junto
