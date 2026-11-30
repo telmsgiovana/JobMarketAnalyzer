@@ -36,6 +36,9 @@ INDICES = {
 
     # dashboard: filtrar por pais
     "idx_vagas_country": "vagas (country)",
+
+    # dashboard: separar as vagas de dados e IA das outras
+    "idx_vagas_cargo": "vagas (cargo_normalizado)",
 }
 
 

@@ -12,6 +12,7 @@ Roda com:  python -m transform.normalizar
 """
 
 from database.db import conectar
+from transform.cargos import marcar_cargos
 from transform.descricao import limpar_html
 from transform.duplicados import marcar_duplicados
 from transform.localizacao import extrair, relatorio
@@ -154,6 +155,10 @@ def normalizar():
     conn.commit()
 
     normalizar_descricao(conn)
+
+    cargos = marcar_cargos(conn)
+    print("cargos de dados/IA:",
+          sum(n for c, n in cargos if c != "outra area"), "de", sum(n for _, n in cargos))
 
     # depois da limpeza, porque a prova de duplicado e a descricao sem HTML
     estados = marcar_duplicados(conn)
