@@ -1,0 +1,2082 @@
+﻿chave,habilidade,categoria
+lever|farfetch|1cb6a67f-4fc2-42dc-b620-85c1c7cb0bf7,Python,Linguagem
+lever|farfetch|1cb6a67f-4fc2-42dc-b620-85c1c7cb0bf7,SQL,Linguagem
+lever|farfetch|1cb6a67f-4fc2-42dc-b620-85c1c7cb0bf7,R,Linguagem
+lever|farfetch|1cb6a67f-4fc2-42dc-b620-85c1c7cb0bf7,Power BI,BI
+lever|farfetch|1cb6a67f-4fc2-42dc-b620-85c1c7cb0bf7,Tableau,BI
+lever|farfetch|1cb6a67f-4fc2-42dc-b620-85c1c7cb0bf7,Looker,BI
+lever|farfetch|1cb6a67f-4fc2-42dc-b620-85c1c7cb0bf7,Excel,BI
+lever|farfetch|a242baa0-9706-42ba-ae3c-f01f830d81d7,Python,Linguagem
+lever|farfetch|a242baa0-9706-42ba-ae3c-f01f830d81d7,SQL,Linguagem
+lever|farfetch|a242baa0-9706-42ba-ae3c-f01f830d81d7,TensorFlow,ML
+lever|swordhealth|f64b2c41-9d1b-457f-814d-5b543b985047,Python,Linguagem
+lever|swordhealth|f64b2c41-9d1b-457f-814d-5b543b985047,SQL,Linguagem
+lever|swordhealth|f64b2c41-9d1b-457f-814d-5b543b985047,JavaScript,Linguagem
+lever|swordhealth|f64b2c41-9d1b-457f-814d-5b543b985047,AWS,Nuvem
+lever|swordhealth|f64b2c41-9d1b-457f-814d-5b543b985047,Azure,Nuvem
+lever|swordhealth|f64b2c41-9d1b-457f-814d-5b543b985047,GCP,Nuvem
+lever|swordhealth|f64b2c41-9d1b-457f-814d-5b543b985047,LLM,ML
+lever|swordhealth|e7126f07-242a-494b-8f51-ea2c90943bf8,Python,Linguagem
+lever|swordhealth|e7126f07-242a-494b-8f51-ea2c90943bf8,PyTorch,ML
+lever|swordhealth|e7126f07-242a-494b-8f51-ea2c90943bf8,Computer Vision,ML
+lever|swordhealth|e7126f07-242a-494b-8f51-ea2c90943bf8,MLOps,ML
+lever|swordhealth|e7126f07-242a-494b-8f51-ea2c90943bf8,LLM,ML
+lever|swordhealth|b2b741fb-c2b9-4a08-9c23-0f23dfbd0a34,Databricks,Nuvem
+lever|swordhealth|b2b741fb-c2b9-4a08-9c23-0f23dfbd0a34,Snowflake,Nuvem
+lever|swordhealth|b2b741fb-c2b9-4a08-9c23-0f23dfbd0a34,Spark,Engenharia
+lever|swordhealth|b2b741fb-c2b9-4a08-9c23-0f23dfbd0a34,Kafka,Engenharia
+lever|swordhealth|b2b741fb-c2b9-4a08-9c23-0f23dfbd0a34,dbt,Engenharia
+lever|swordhealth|b2b741fb-c2b9-4a08-9c23-0f23dfbd0a34,LLM,ML
+lever|veeva|398a6579-7bb0-4e63-b43a-2042d4947d56,Python,Linguagem
+lever|veeva|398a6579-7bb0-4e63-b43a-2042d4947d56,SQL,Linguagem
+lever|veeva|398a6579-7bb0-4e63-b43a-2042d4947d56,AWS,Nuvem
+lever|veeva|398a6579-7bb0-4e63-b43a-2042d4947d56,Azure,Nuvem
+lever|veeva|398a6579-7bb0-4e63-b43a-2042d4947d56,GCP,Nuvem
+lever|veeva|398a6579-7bb0-4e63-b43a-2042d4947d56,Airflow,Engenharia
+lever|veeva|398a6579-7bb0-4e63-b43a-2042d4947d56,ETL,Engenharia
+lever|veeva|398a6579-7bb0-4e63-b43a-2042d4947d56,MongoDB,Base de dados
+lever|weloglobal|2dedf12e-fcab-41e3-b9d3-3d197246c908,SQL,Linguagem
+lever|weloglobal|2dedf12e-fcab-41e3-b9d3-3d197246c908,LLM,ML
+lever|pipedrive|27906eb6-51df-4dbc-a860-72e911bdd2c8,AWS,Nuvem
+lever|pipedrive|27906eb6-51df-4dbc-a860-72e911bdd2c8,GCP,Nuvem
+lever|pipedrive|27906eb6-51df-4dbc-a860-72e911bdd2c8,Kafka,Engenharia
+lever|pipedrive|27906eb6-51df-4dbc-a860-72e911bdd2c8,LLM,ML
+greenhouse|gocardless|7699254,Python,Linguagem
+greenhouse|gocardless|7699254,SQL,Linguagem
+greenhouse|gocardless|7699254,Looker,BI
+greenhouse|gocardless|7526075,Python,Linguagem
+greenhouse|gocardless|7526075,SQL,Linguagem
+greenhouse|gocardless|7526075,GCP,Nuvem
+greenhouse|iterable|8094300,Python,Linguagem
+greenhouse|iterable|8094300,SQL,Linguagem
+greenhouse|iterable|8094300,Scala,Linguagem
+greenhouse|iterable|8094300,Java,Linguagem
+greenhouse|iterable|8094300,AWS,Nuvem
+greenhouse|iterable|8094300,Databricks,Nuvem
+greenhouse|iterable|8094300,Snowflake,Nuvem
+greenhouse|iterable|8094300,Spark,Engenharia
+greenhouse|iterable|8094300,Airflow,Engenharia
+greenhouse|iterable|8094300,Kafka,Engenharia
+greenhouse|iterable|8094300,ETL,Engenharia
+greenhouse|iterable|8094300,Docker,Engenharia
+greenhouse|iterable|8094300,Kubernetes,Engenharia
+greenhouse|iterable|8094300,Terraform,Engenharia
+greenhouse|iterable|8094300,PostgreSQL,Base de dados
+greenhouse|iterable|8103096,Python,Linguagem
+greenhouse|iterable|8103096,Scala,Linguagem
+greenhouse|iterable|8103096,AWS,Nuvem
+greenhouse|iterable|8103096,Databricks,Nuvem
+greenhouse|iterable|8103096,Spark,Engenharia
+greenhouse|iterable|8103096,Kubernetes,Engenharia
+greenhouse|iterable|8103096,Terraform,Engenharia
+greenhouse|iterable|8092997,Python,Linguagem
+greenhouse|iterable|8092997,JavaScript,Linguagem
+greenhouse|iterable|8092997,NLP,ML
+greenhouse|iterable|8092997,LLM,ML
+lever|swordhealth|50945411-2f43-421a-8bb8-86aa1de6d890,LLM,ML
+smartrecruiters|Inetum2|744000145685069,LLM,ML
+smartrecruiters|Inetum2|744000144046774,AWS,Nuvem
+smartrecruiters|Inetum2|744000144046774,Azure,Nuvem
+smartrecruiters|Inetum2|744000144046774,GCP,Nuvem
+smartrecruiters|Inetum2|744000144046774,Databricks,Nuvem
+smartrecruiters|Inetum2|744000141730939,Python,Linguagem
+smartrecruiters|Inetum2|744000141730939,SQL,Linguagem
+smartrecruiters|Inetum2|744000141730939,AWS,Nuvem
+smartrecruiters|Inetum2|744000141730939,Spark,Engenharia
+smartrecruiters|Inetum2|744000141730939,Git,Engenharia
+smartrecruiters|Inetum2|744000140672739,Python,Linguagem
+smartrecruiters|Inetum2|744000140672739,JavaScript,Linguagem
+smartrecruiters|Inetum2|744000140672739,AWS,Nuvem
+smartrecruiters|Inetum2|744000140672739,Azure,Nuvem
+smartrecruiters|Inetum2|744000140672739,GCP,Nuvem
+smartrecruiters|Inetum2|744000140672739,MLOps,ML
+smartrecruiters|Inetum2|744000140672739,LLM,ML
+smartrecruiters|Inetum2|744000140331269,Python,Linguagem
+smartrecruiters|Inetum2|744000140331269,SQL,Linguagem
+smartrecruiters|Inetum2|744000140331269,Azure,Nuvem
+smartrecruiters|Inetum2|744000140331269,Spark,Engenharia
+smartrecruiters|Inetum2|744000140331269,ETL,Engenharia
+smartrecruiters|Inetum2|744000135215869,Excel,BI
+smartrecruiters|Inetum2|744000134856045,Python,Linguagem
+smartrecruiters|Inetum2|744000134856045,JavaScript,Linguagem
+smartrecruiters|Inetum2|744000134856045,C#,Linguagem
+smartrecruiters|Inetum2|744000134856045,AWS,Nuvem
+smartrecruiters|Inetum2|744000134856045,Azure,Nuvem
+smartrecruiters|Inetum2|744000134856045,LLM,ML
+smartrecruiters|Inetum2|744000128886449,Python,Linguagem
+smartrecruiters|Inetum2|744000128886449,Power BI,BI
+smartrecruiters|Inetum2|744000128886449,Tableau,BI
+smartrecruiters|Inetum2|744000128886449,ETL,Engenharia
+smartrecruiters|Inetum2|744000128886449,PostgreSQL,Base de dados
+smartrecruiters|Inetum2|744000127860629,SQL,Linguagem
+smartrecruiters|Inetum2|744000127849989,SQL,Linguagem
+smartrecruiters|Inetum2|744000127713809,SQL,Linguagem
+smartrecruiters|Inetum2|744000127713809,Power BI,BI
+smartrecruiters|Inetum2|744000127713809,SQL Server,Base de dados
+smartrecruiters|Inetum2|744000127387699,SQL,Linguagem
+smartrecruiters|Inetum2|744000126740039,Python,Linguagem
+smartrecruiters|Inetum2|744000126740039,SQL,Linguagem
+smartrecruiters|Inetum2|744000126740039,Git,Engenharia
+smartrecruiters|Inetum2|744000126740039,TensorFlow,ML
+smartrecruiters|Inetum2|744000126740039,PyTorch,ML
+smartrecruiters|Inetum2|744000126740039,MLOps,ML
+smartrecruiters|Inetum2|744000126740039,PostgreSQL,Base de dados
+smartrecruiters|Inetum2|744000126278655,Qlik,BI
+smartrecruiters|Inetum2|744000126278655,Kafka,Engenharia
+smartrecruiters|Inetum2|744000126103915,Python,Linguagem
+smartrecruiters|Inetum2|744000126103915,Kubernetes,Engenharia
+smartrecruiters|Inetum2|744000126103915,Elasticsearch,Base de dados
+smartrecruiters|Inetum2|744000122236437,Python,Linguagem
+smartrecruiters|Inetum2|744000122236437,SQL,Linguagem
+smartrecruiters|Inetum2|744000122236437,Power BI,BI
+smartrecruiters|Inetum2|744000122236437,ETL,Engenharia
+smartrecruiters|Inetum2|744000117655142,Python,Linguagem
+smartrecruiters|Inetum2|744000117655142,Azure,Nuvem
+smartrecruiters|Inetum2|744000117655142,LLM,ML
+smartrecruiters|Inetum2|744000107715905,AWS,Nuvem
+smartrecruiters|Inetum2|744000107715905,Azure,Nuvem
+smartrecruiters|Inetum2|744000107715905,GCP,Nuvem
+smartrecruiters|Inetum2|744000107715905,Docker,Engenharia
+smartrecruiters|Inetum2|744000107715905,Kubernetes,Engenharia
+smartrecruiters|Inetum2|744000107715905,TensorFlow,ML
+smartrecruiters|Inetum2|744000107715905,PyTorch,ML
+smartrecruiters|Inetum2|744000107715905,MLOps,ML
+smartrecruiters|Inetum2|744000107715905,LLM,ML
+smartrecruiters|Inetum2|744000106800047,SQL,Linguagem
+smartrecruiters|Inetum2|744000106800047,ETL,Engenharia
+smartrecruiters|Inetum2|744000106800047,Git,Engenharia
+smartrecruiters|Inetum2|744000106800047,Oracle,Base de dados
+smartrecruiters|Inetum2|744000105643675,SQL,Linguagem
+smartrecruiters|Inetum2|744000105643675,SAS,Linguagem
+smartrecruiters|Inetum2|744000105643675,Power BI,BI
+smartrecruiters|Inetum2|744000105612895,Power BI,BI
+smartrecruiters|Inetum2|744000105612895,Tableau,BI
+smartrecruiters|Inetum2|744000095472254,SQL,Linguagem
+smartrecruiters|Inetum2|744000095472254,SAS,Linguagem
+smartrecruiters|Inetum2|744000095472254,Excel,BI
+smartrecruiters|Inetum2|744000094210715,Python,Linguagem
+smartrecruiters|Inetum2|744000094210715,SQL,Linguagem
+smartrecruiters|Inetum2|744000094210715,Spark,Engenharia
+smartrecruiters|Inetum2|744000094210715,Airflow,Engenharia
+smartrecruiters|Inetum2|744000094210715,Git,Engenharia
+smartrecruiters|Inetum2|744000094210715,Oracle,Base de dados
+smartrecruiters|Inetum2|744000094207014,Python,Linguagem
+smartrecruiters|Inetum2|744000094207014,SQL,Linguagem
+smartrecruiters|Inetum2|744000094207014,Tableau,BI
+smartrecruiters|Inetum2|744000094207014,ETL,Engenharia
+smartrecruiters|Inetum2|744000090913475,Power BI,BI
+smartrecruiters|Inetum2|744000090913475,Excel,BI
+smartrecruiters|Inetum2|744000090395475,Python,Linguagem
+smartrecruiters|Inetum2|744000090395475,SQL,Linguagem
+smartrecruiters|Inetum2|744000090395475,ETL,Engenharia
+smartrecruiters|Inetum2|744000090395475,Git,Engenharia
+smartrecruiters|Inetum2|744000090356596,SQL,Linguagem
+smartrecruiters|Inetum2|744000090356596,SAS,Linguagem
+smartrecruiters|Inetum2|744000090356596,Power BI,BI
+smartrecruiters|Inetum2|744000090356596,Excel,BI
+smartrecruiters|Inetum2|744000090356596,AWS,Nuvem
+smartrecruiters|Inetum2|744000090356596,Azure,Nuvem
+smartrecruiters|Inetum2|744000090356596,Databricks,Nuvem
+smartrecruiters|Inetum2|744000082274125,Hadoop,Engenharia
+smartrecruiters|Inetum2|744000082116255,SQL,Linguagem
+smartrecruiters|Inetum2|744000082116255,Spark,Engenharia
+smartrecruiters|Inetum2|744000082114290,Python,Linguagem
+smartrecruiters|Inetum2|744000082114290,SQL,Linguagem
+smartrecruiters|Inetum2|744000082114290,Azure,Nuvem
+smartrecruiters|Inetum2|744000082114290,Spark,Engenharia
+smartrecruiters|Inetum2|744000082114290,Hadoop,Engenharia
+smartrecruiters|Inetum2|744000082114290,NLP,ML
+smartrecruiters|Inetum2|744000082114290,LLM,ML
+smartrecruiters|Inetum2|744000081287085,Python,Linguagem
+smartrecruiters|Inetum2|744000081287085,Java,Linguagem
+smartrecruiters|Inetum2|744000081287085,ETL,Engenharia
+smartrecruiters|Inetum2|744000080983056,Python,Linguagem
+smartrecruiters|Inetum2|744000080983056,Azure,Nuvem
+smartrecruiters|Inetum2|744000080983056,Docker,Engenharia
+smartrecruiters|Inetum2|744000080983056,Terraform,Engenharia
+smartrecruiters|Inetum2|744000080983056,Git,Engenharia
+smartrecruiters|Inetum2|744000080983056,LLM,ML
+smartrecruiters|Inetum2|744000079674844,Python,Linguagem
+smartrecruiters|Inetum2|744000079674844,SQL,Linguagem
+smartrecruiters|Inetum2|744000079674844,Java,Linguagem
+smartrecruiters|Inetum2|744000079674844,Airflow,Engenharia
+smartrecruiters|Inetum2|744000079674844,Docker,Engenharia
+smartrecruiters|Inetum2|744000079674844,Kubernetes,Engenharia
+smartrecruiters|Inetum2|744000079674844,Git,Engenharia
+smartrecruiters|Inetum2|744000079674844,Oracle,Base de dados
+smartrecruiters|Inetum2|744000072415945,SQL,Linguagem
+smartrecruiters|Inetum2|744000072415945,Power BI,BI
+smartrecruiters|Inetum2|744000072415945,Azure,Nuvem
+smartrecruiters|Inetum2|744000072415945,SQL Server,Base de dados
+smartrecruiters|Inetum2|744000072219480,ETL,Engenharia
+smartrecruiters|Inetum2|744000071033288,SQL,Linguagem
+smartrecruiters|Inetum2|744000071033288,Power BI,BI
+smartrecruiters|Inetum2|744000071033288,Azure,Nuvem
+smartrecruiters|Inetum2|744000071033288,SQL Server,Base de dados
+smartrecruiters|Inetum2|744000057281129,Python,Linguagem
+smartrecruiters|Inetum2|744000057281129,SQL,Linguagem
+smartrecruiters|Inetum2|744000057281129,Spark,Engenharia
+smartrecruiters|Inetum2|744000057281129,Airflow,Engenharia
+smartrecruiters|Inetum2|744000057281129,Kafka,Engenharia
+smartrecruiters|Inetum2|744000057281129,Hadoop,Engenharia
+smartrecruiters|Inetum2|744000057281129,Docker,Engenharia
+smartrecruiters|Inetum2|744000057281129,Kubernetes,Engenharia
+smartrecruiters|Inetum2|744000057281129,PostgreSQL,Base de dados
+smartrecruiters|Inetum2|744000057281129,SQL Server,Base de dados
+smartrecruiters|Inetum2|744000057281129,Oracle,Base de dados
+smartrecruiters|Inetum2|744000056694825,SQL,Linguagem
+smartrecruiters|Inetum2|744000056694825,Power BI,BI
+smartrecruiters|Inetum2|744000056694825,Excel,BI
+smartrecruiters|Inetum2|744000055571342,Python,Linguagem
+smartrecruiters|Inetum2|744000055571342,SQL,Linguagem
+smartrecruiters|Inetum2|744000055571342,R,Linguagem
+smartrecruiters|Inetum2|744000055571342,Java,Linguagem
+smartrecruiters|Inetum2|744000055571342,Git,Engenharia
+smartrecruiters|Inetum2|744000055571342,TensorFlow,ML
+smartrecruiters|Inetum2|744000055571342,PyTorch,ML
+smartrecruiters|Inetum2|744000055571342,scikit-learn,ML
+smartrecruiters|Inetum2|744000055571342,NLP,ML
+smartrecruiters|Inetum2|744000052664284,Python,Linguagem
+smartrecruiters|Inetum2|744000052664284,Spark,Engenharia
+smartrecruiters|Inetum2|744000052664284,Hadoop,Engenharia
+smartrecruiters|Inetum2|744000052664284,Docker,Engenharia
+smartrecruiters|Inetum2|744000052664284,Git,Engenharia
+smartrecruiters|natixisinportugal|744000145491094,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000145491094,Power BI,BI
+smartrecruiters|natixisinportugal|744000145491094,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000145491094,Oracle,Base de dados
+smartrecruiters|natixisinportugal|744000142858720,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000142858720,Oracle,Base de dados
+smartrecruiters|natixisinportugal|744000140911949,Python,Linguagem
+smartrecruiters|natixisinportugal|744000140911949,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000140911949,Power BI,BI
+smartrecruiters|natixisinportugal|744000140911949,AWS,Nuvem
+smartrecruiters|natixisinportugal|744000140911949,Azure,Nuvem
+smartrecruiters|natixisinportugal|744000140911949,GCP,Nuvem
+smartrecruiters|natixisinportugal|744000140911949,Snowflake,Nuvem
+smartrecruiters|natixisinportugal|744000140911949,dbt,Engenharia
+smartrecruiters|natixisinportugal|744000140911949,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000140438639,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000140438639,Power BI,BI
+smartrecruiters|natixisinportugal|744000140438639,Tableau,BI
+smartrecruiters|natixisinportugal|744000140438639,Excel,BI
+smartrecruiters|natixisinportugal|744000140239529,Python,Linguagem
+smartrecruiters|natixisinportugal|744000140239529,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000140239529,AWS,Nuvem
+smartrecruiters|natixisinportugal|744000140239529,Azure,Nuvem
+smartrecruiters|natixisinportugal|744000140239529,GCP,Nuvem
+smartrecruiters|natixisinportugal|744000140239529,Snowflake,Nuvem
+smartrecruiters|natixisinportugal|744000140239529,Airflow,Engenharia
+smartrecruiters|natixisinportugal|744000140239529,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000140239529,Git,Engenharia
+smartrecruiters|natixisinportugal|744000138669848,Python,Linguagem
+smartrecruiters|natixisinportugal|744000138669848,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000136744901,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000132656540,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000121400067,Python,Linguagem
+smartrecruiters|natixisinportugal|744000121400067,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000121400067,Power BI,BI
+smartrecruiters|natixisinportugal|744000121400067,GCP,Nuvem
+smartrecruiters|natixisinportugal|744000121400067,Airflow,Engenharia
+smartrecruiters|natixisinportugal|744000121400067,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000121400067,SQL Server,Base de dados
+smartrecruiters|boschgroup|744000144027727,Python,Linguagem
+smartrecruiters|boschgroup|744000144027727,MLOps,ML
+smartrecruiters|boschgroup|744000144027727,LLM,ML
+smartrecruiters|boschgroup|744000143804029,Python,Linguagem
+smartrecruiters|boschgroup|744000143804029,SQL,Linguagem
+smartrecruiters|boschgroup|744000143804029,Power BI,BI
+smartrecruiters|boschgroup|744000143804029,Tableau,BI
+smartrecruiters|boschgroup|744000143486379,Python,Linguagem
+smartrecruiters|boschgroup|744000143486379,Azure,Nuvem
+smartrecruiters|boschgroup|744000143486379,Kubernetes,Engenharia
+smartrecruiters|boschgroup|744000143486379,Terraform,Engenharia
+smartrecruiters|boschgroup|744000143486379,Git,Engenharia
+smartrecruiters|boschgroup|744000143486379,MLOps,ML
+smartrecruiters|boschgroup|744000140885279,R,Linguagem
+smartrecruiters|boschgroup|744000140885279,Power BI,BI
+smartrecruiters|boschgroup|744000140885279,Excel,BI
+smartrecruiters|boschgroup|744000140510809,Excel,BI
+smartrecruiters|boschgroup|744000137640189,Python,Linguagem
+smartrecruiters|boschgroup|744000137640189,MLOps,ML
+smartrecruiters|boschgroup|744000137640189,LLM,ML
+smartrecruiters|boschgroup|744000136167490,Python,Linguagem
+smartrecruiters|boschgroup|744000136167490,MLOps,ML
+smartrecruiters|boschgroup|744000136167490,LLM,ML
+smartrecruiters|boschgroup|744000135765439,Python,Linguagem
+smartrecruiters|boschgroup|744000135765439,SQL,Linguagem
+smartrecruiters|boschgroup|744000135765439,Power BI,BI
+smartrecruiters|boschgroup|744000135765439,Tableau,BI
+smartrecruiters|boschgroup|744000135765439,Databricks,Nuvem
+smartrecruiters|boschgroup|744000135765439,dbt,Engenharia
+smartrecruiters|boschgroup|744000135765439,ETL,Engenharia
+smartrecruiters|boschgroup|744000134764029,Python,Linguagem
+smartrecruiters|boschgroup|744000134764029,MLOps,ML
+smartrecruiters|boschgroup|744000134764029,LLM,ML
+smartrecruiters|boschgroup|744000132519309,Python,Linguagem
+smartrecruiters|boschgroup|744000132519309,Spark,Engenharia
+smartrecruiters|boschgroup|744000132519309,Git,Engenharia
+smartrecruiters|boschgroup|744000132211784,Python,Linguagem
+smartrecruiters|boschgroup|744000132211784,SQL,Linguagem
+smartrecruiters|boschgroup|744000132211784,Azure,Nuvem
+smartrecruiters|boschgroup|744000132211784,Databricks,Nuvem
+smartrecruiters|boschgroup|744000132211784,Spark,Engenharia
+smartrecruiters|boschgroup|744000128879308,Python,Linguagem
+smartrecruiters|boschgroup|744000128879308,Azure,Nuvem
+smartrecruiters|boschgroup|744000128879308,Kubernetes,Engenharia
+smartrecruiters|boschgroup|744000128879308,Terraform,Engenharia
+smartrecruiters|boschgroup|744000128879308,Git,Engenharia
+smartrecruiters|boschgroup|744000128879308,MLOps,ML
+smartrecruiters|boschgroup|744000127913891,Python,Linguagem
+smartrecruiters|boschgroup|744000127913891,TensorFlow,ML
+smartrecruiters|boschgroup|744000127913891,PyTorch,ML
+smartrecruiters|boschgroup|744000127913891,Computer Vision,ML
+smartrecruiters|boschgroup|744000127634854,Python,Linguagem
+smartrecruiters|boschgroup|744000127634854,SQL,Linguagem
+smartrecruiters|boschgroup|744000127634854,Databricks,Nuvem
+smartrecruiters|boschgroup|744000127634854,Spark,Engenharia
+smartrecruiters|boschgroup|744000127634854,Airflow,Engenharia
+smartrecruiters|boschgroup|744000127634854,dbt,Engenharia
+smartrecruiters|boschgroup|744000127634854,SQL Server,Base de dados
+smartrecruiters|boschgroup|744000105129541,Python,Linguagem
+smartrecruiters|boschgroup|744000105129541,SQL,Linguagem
+smartrecruiters|boschgroup|744000105129541,Azure,Nuvem
+smartrecruiters|boschgroup|744000105129541,Databricks,Nuvem
+smartrecruiters|boschgroup|744000105129541,Spark,Engenharia
+smartrecruiters|boschgroup|744000096858993,Python,Linguagem
+smartrecruiters|boschgroup|744000096858993,SQL,Linguagem
+smartrecruiters|boschgroup|744000096858993,R,Linguagem
+smartrecruiters|boschgroup|744000096858993,Azure,Nuvem
+smartrecruiters|boschgroup|744000096858993,Databricks,Nuvem
+smartrecruiters|boschgroup|744000096858993,Oracle,Base de dados
+smartrecruiters|boschgroup|744000054020365,Python,Linguagem
+smartrecruiters|boschgroup|744000054020365,TensorFlow,ML
+smartrecruiters|boschgroup|744000054020365,PyTorch,ML
+smartrecruiters|boschgroup|744000054020365,Computer Vision,ML
+smartrecruiters|boschgroup|744000032417845,Python,Linguagem
+smartrecruiters|boschgroup|744000032417845,C++,Linguagem
+smartrecruiters|boschgroup|744000032417845,TensorFlow,ML
+smartrecruiters|boschgroup|744000005770059,Python,Linguagem
+smartrecruiters|boschgroup|744000005770059,SQL,Linguagem
+smartrecruiters|boschgroup|744000005770059,Azure,Nuvem
+smartrecruiters|boschgroup|744000005770059,Docker,Engenharia
+smartrecruiters|boschgroup|744000005770059,TensorFlow,ML
+smartrecruiters|boschgroup|744000005770059,PyTorch,ML
+smartrecruiters|boschgroup|744000005770059,scikit-learn,ML
+smartrecruiters|boschgroup|744000005770059,MLOps,ML
+smartrecruiters|boschgroup|744000005770059,MongoDB,Base de dados
+smartrecruiters|devoteam|744000143702688,SQL,Linguagem
+smartrecruiters|devoteam|744000143702688,Power BI,BI
+smartrecruiters|devoteam|744000143492209,Python,Linguagem
+smartrecruiters|devoteam|744000143492209,SQL,Linguagem
+smartrecruiters|devoteam|744000143492209,Looker,BI
+smartrecruiters|devoteam|744000143492209,GCP,Nuvem
+smartrecruiters|devoteam|744000143492209,Snowflake,Nuvem
+smartrecruiters|devoteam|744000143492209,Airflow,Engenharia
+smartrecruiters|devoteam|744000143492209,dbt,Engenharia
+smartrecruiters|devoteam|744000143492209,ETL,Engenharia
+smartrecruiters|devoteam|744000143492209,Git,Engenharia
+smartrecruiters|devoteam|744000141675540,Python,Linguagem
+smartrecruiters|devoteam|744000141675540,SQL,Linguagem
+smartrecruiters|devoteam|744000141675540,Databricks,Nuvem
+smartrecruiters|devoteam|744000141675540,Snowflake,Nuvem
+smartrecruiters|devoteam|744000141675540,Spark,Engenharia
+smartrecruiters|devoteam|744000141675540,ETL,Engenharia
+smartrecruiters|devoteam|744000141675540,Git,Engenharia
+smartrecruiters|devoteam|744000136270900,Python,Linguagem
+smartrecruiters|devoteam|744000136270900,SQL,Linguagem
+smartrecruiters|devoteam|744000136270900,Power BI,BI
+smartrecruiters|devoteam|744000136270900,Excel,BI
+smartrecruiters|devoteam|744000136270900,Azure,Nuvem
+smartrecruiters|devoteam|744000136275878,Python,Linguagem
+smartrecruiters|devoteam|744000136275878,SQL,Linguagem
+smartrecruiters|devoteam|744000136275878,Power BI,BI
+smartrecruiters|devoteam|744000136275878,Excel,BI
+smartrecruiters|devoteam|744000136275878,Azure,Nuvem
+smartrecruiters|devoteam|744000135703644,Python,Linguagem
+smartrecruiters|devoteam|744000135703644,C++,Linguagem
+smartrecruiters|devoteam|744000135703644,TensorFlow,ML
+smartrecruiters|devoteam|744000135703644,PyTorch,ML
+smartrecruiters|devoteam|744000135271419,Python,Linguagem
+smartrecruiters|devoteam|744000135271419,C#,Linguagem
+smartrecruiters|devoteam|744000135271419,AWS,Nuvem
+smartrecruiters|devoteam|744000135271419,Azure,Nuvem
+smartrecruiters|devoteam|744000135271419,GCP,Nuvem
+smartrecruiters|devoteam|744000135271419,LLM,ML
+smartrecruiters|devoteam|744000134967599,Python,Linguagem
+smartrecruiters|devoteam|744000134967599,SQL,Linguagem
+smartrecruiters|devoteam|744000134967599,GCP,Nuvem
+smartrecruiters|devoteam|744000134967599,Databricks,Nuvem
+smartrecruiters|devoteam|744000134967599,LLM,ML
+smartrecruiters|devoteam|744000134966482,Python,Linguagem
+smartrecruiters|devoteam|744000134966482,SQL,Linguagem
+smartrecruiters|devoteam|744000134966482,GCP,Nuvem
+smartrecruiters|devoteam|744000134966482,Databricks,Nuvem
+smartrecruiters|devoteam|744000134966482,LLM,ML
+smartrecruiters|devoteam|744000131704813,SQL,Linguagem
+smartrecruiters|devoteam|744000131704813,AWS,Nuvem
+smartrecruiters|devoteam|744000131704813,Azure,Nuvem
+smartrecruiters|devoteam|744000131704813,GCP,Nuvem
+smartrecruiters|devoteam|744000131704813,Snowflake,Nuvem
+smartrecruiters|devoteam|744000131704813,ETL,Engenharia
+smartrecruiters|devoteam|744000131704813,Git,Engenharia
+smartrecruiters|devoteam|744000131706209,SQL,Linguagem
+smartrecruiters|devoteam|744000131706209,AWS,Nuvem
+smartrecruiters|devoteam|744000131706209,Azure,Nuvem
+smartrecruiters|devoteam|744000131706209,GCP,Nuvem
+smartrecruiters|devoteam|744000131706209,Snowflake,Nuvem
+smartrecruiters|devoteam|744000131706209,ETL,Engenharia
+smartrecruiters|devoteam|744000131706209,Git,Engenharia
+smartrecruiters|devoteam|744000128443169,AWS,Nuvem
+smartrecruiters|devoteam|744000128443169,Azure,Nuvem
+smartrecruiters|devoteam|744000128443169,GCP,Nuvem
+smartrecruiters|devoteam|744000128443169,Databricks,Nuvem
+smartrecruiters|devoteam|744000128443169,LLM,ML
+smartrecruiters|devoteam|744000126505769,LLM,ML
+smartrecruiters|devoteam|744000118874697,Python,Linguagem
+smartrecruiters|devoteam|744000118874697,AWS,Nuvem
+smartrecruiters|devoteam|744000118874697,Azure,Nuvem
+smartrecruiters|devoteam|744000118874697,GCP,Nuvem
+smartrecruiters|devoteam|744000118874697,Databricks,Nuvem
+smartrecruiters|devoteam|744000118874697,MLOps,ML
+smartrecruiters|devoteam|744000118874697,LLM,ML
+smartrecruiters|devoteam|744000116464017,Python,Linguagem
+smartrecruiters|devoteam|744000116464017,SQL,Linguagem
+smartrecruiters|devoteam|744000116464017,AWS,Nuvem
+smartrecruiters|devoteam|744000116464017,Azure,Nuvem
+smartrecruiters|devoteam|744000116464017,GCP,Nuvem
+smartrecruiters|devoteam|744000116464017,Docker,Engenharia
+smartrecruiters|devoteam|744000116464017,TensorFlow,ML
+smartrecruiters|devoteam|744000116464017,PyTorch,ML
+smartrecruiters|devoteam|744000116464017,scikit-learn,ML
+smartrecruiters|devoteam|744000116463457,Python,Linguagem
+smartrecruiters|devoteam|744000116463457,SQL,Linguagem
+smartrecruiters|devoteam|744000116463457,AWS,Nuvem
+smartrecruiters|devoteam|744000116463457,Azure,Nuvem
+smartrecruiters|devoteam|744000116463457,GCP,Nuvem
+smartrecruiters|devoteam|744000116463457,Docker,Engenharia
+smartrecruiters|devoteam|744000116463457,TensorFlow,ML
+smartrecruiters|devoteam|744000116463457,PyTorch,ML
+smartrecruiters|devoteam|744000116463457,scikit-learn,ML
+smartrecruiters|devoteam|744000116463337,Python,Linguagem
+smartrecruiters|devoteam|744000116463337,AWS,Nuvem
+smartrecruiters|devoteam|744000116463337,Azure,Nuvem
+smartrecruiters|devoteam|744000116463337,GCP,Nuvem
+smartrecruiters|devoteam|744000116463337,Airflow,Engenharia
+smartrecruiters|devoteam|744000116463337,Docker,Engenharia
+smartrecruiters|devoteam|744000116463337,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000116463337,Git,Engenharia
+smartrecruiters|devoteam|744000116463337,MLOps,ML
+smartrecruiters|devoteam|744000116462592,Python,Linguagem
+smartrecruiters|devoteam|744000116462592,AWS,Nuvem
+smartrecruiters|devoteam|744000116462592,Azure,Nuvem
+smartrecruiters|devoteam|744000116462592,GCP,Nuvem
+smartrecruiters|devoteam|744000116462592,Airflow,Engenharia
+smartrecruiters|devoteam|744000116462592,Docker,Engenharia
+smartrecruiters|devoteam|744000116462592,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000116462592,Git,Engenharia
+smartrecruiters|devoteam|744000116462592,MLOps,ML
+smartrecruiters|devoteam|744000116453517,Python,Linguagem
+smartrecruiters|devoteam|744000116453517,SQL,Linguagem
+smartrecruiters|devoteam|744000116453517,Snowflake,Nuvem
+smartrecruiters|devoteam|744000116453517,Spark,Engenharia
+smartrecruiters|devoteam|744000116453517,ETL,Engenharia
+smartrecruiters|devoteam|744000116453517,Git,Engenharia
+smartrecruiters|devoteam|744000116451274,SQL,Linguagem
+smartrecruiters|devoteam|744000116451274,Power BI,BI
+smartrecruiters|devoteam|744000116451274,ETL,Engenharia
+smartrecruiters|devoteam|744000116451274,Oracle,Base de dados
+smartrecruiters|devoteam|744000116413752,SQL,Linguagem
+smartrecruiters|devoteam|744000116413752,AWS,Nuvem
+smartrecruiters|devoteam|744000116413752,Azure,Nuvem
+smartrecruiters|devoteam|744000116413752,GCP,Nuvem
+smartrecruiters|devoteam|744000116413752,Spark,Engenharia
+smartrecruiters|devoteam|744000116413752,Kafka,Engenharia
+smartrecruiters|devoteam|744000116413752,ETL,Engenharia
+smartrecruiters|devoteam|744000116413752,Terraform,Engenharia
+smartrecruiters|devoteam|744000116410988,Python,Linguagem
+smartrecruiters|devoteam|744000116410988,SQL,Linguagem
+smartrecruiters|devoteam|744000116410988,R,Linguagem
+smartrecruiters|devoteam|744000116410988,Power BI,BI
+smartrecruiters|devoteam|744000116410988,Tableau,BI
+smartrecruiters|devoteam|744000116410988,AWS,Nuvem
+smartrecruiters|devoteam|744000116410988,Azure,Nuvem
+smartrecruiters|devoteam|744000116410988,GCP,Nuvem
+smartrecruiters|devoteam|744000116410988,Spark,Engenharia
+smartrecruiters|devoteam|744000116410988,MLOps,ML
+smartrecruiters|devoteam|744000116372252,Azure,Nuvem
+smartrecruiters|devoteam|744000116372252,LLM,ML
+smartrecruiters|devoteam|744000116374627,Python,Linguagem
+smartrecruiters|devoteam|744000116374627,JavaScript,Linguagem
+smartrecruiters|devoteam|744000116374627,AWS,Nuvem
+smartrecruiters|devoteam|744000116374627,ETL,Engenharia
+smartrecruiters|devoteam|744000116374627,MySQL,Base de dados
+smartrecruiters|devoteam|744000113673879,SQL,Linguagem
+smartrecruiters|devoteam|744000113673879,Azure,Nuvem
+smartrecruiters|devoteam|744000113673879,Databricks,Nuvem
+smartrecruiters|devoteam|744000113673879,Spark,Engenharia
+smartrecruiters|devoteam|744000113673879,ETL,Engenharia
+smartrecruiters|devoteam|744000113673879,Terraform,Engenharia
+smartrecruiters|devoteam|744000113673879,Git,Engenharia
+smartrecruiters|devoteam|744000113675443,SQL,Linguagem
+smartrecruiters|devoteam|744000113675443,Power BI,BI
+smartrecruiters|devoteam|744000104976835,Python,Linguagem
+smartrecruiters|devoteam|744000104976835,SQL,Linguagem
+smartrecruiters|devoteam|744000104976835,Airflow,Engenharia
+smartrecruiters|devoteam|744000104976835,ETL,Engenharia
+smartrecruiters|devoteam|744000104976835,Git,Engenharia
+smartrecruiters|devoteam|744000104976835,Oracle,Base de dados
+smartrecruiters|devoteam|744000102562785,SQL,Linguagem
+smartrecruiters|devoteam|744000102562785,Power BI,BI
+smartrecruiters|devoteam|744000102562545,SQL,Linguagem
+smartrecruiters|devoteam|744000102562545,Power BI,BI
+smartrecruiters|devoteam|744000102562216,SQL,Linguagem
+smartrecruiters|devoteam|744000102562216,Power BI,BI
+smartrecruiters|devoteam|744000102562216,Tableau,BI
+smartrecruiters|devoteam|744000101856156,Python,Linguagem
+smartrecruiters|devoteam|744000101856156,SQL,Linguagem
+smartrecruiters|devoteam|744000101856156,Power BI,BI
+smartrecruiters|devoteam|744000101856156,ETL,Engenharia
+smartrecruiters|devoteam|744000101852368,Python,Linguagem
+smartrecruiters|devoteam|744000101852368,AWS,Nuvem
+smartrecruiters|devoteam|744000101852368,Azure,Nuvem
+smartrecruiters|devoteam|744000101852368,GCP,Nuvem
+smartrecruiters|devoteam|744000101852368,Docker,Engenharia
+smartrecruiters|devoteam|744000101852368,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000101852368,MLOps,ML
+smartrecruiters|devoteam|744000101851536,SQL,Linguagem
+smartrecruiters|devoteam|744000101851536,AWS,Nuvem
+smartrecruiters|devoteam|744000101851536,Azure,Nuvem
+smartrecruiters|devoteam|744000101851536,GCP,Nuvem
+smartrecruiters|devoteam|744000101851536,Spark,Engenharia
+smartrecruiters|devoteam|744000101851536,Kafka,Engenharia
+smartrecruiters|devoteam|744000101851536,ETL,Engenharia
+smartrecruiters|devoteam|744000101851536,Terraform,Engenharia
+smartrecruiters|devoteam|744000101693925,Python,Linguagem
+smartrecruiters|devoteam|744000101693925,SQL,Linguagem
+smartrecruiters|devoteam|744000101693925,R,Linguagem
+smartrecruiters|devoteam|744000101693925,Power BI,BI
+smartrecruiters|devoteam|744000101693925,Tableau,BI
+smartrecruiters|devoteam|744000101693925,AWS,Nuvem
+smartrecruiters|devoteam|744000101693925,Azure,Nuvem
+smartrecruiters|devoteam|744000101693925,GCP,Nuvem
+smartrecruiters|devoteam|744000101693925,Spark,Engenharia
+smartrecruiters|devoteam|744000101693925,MLOps,ML
+smartrecruiters|devoteam|744000101664490,Python,Linguagem
+smartrecruiters|devoteam|744000101664490,SQL,Linguagem
+smartrecruiters|devoteam|744000101664490,Java,Linguagem
+smartrecruiters|devoteam|744000101664490,Kafka,Engenharia
+smartrecruiters|devoteam|744000101664490,Hadoop,Engenharia
+smartrecruiters|devoteam|744000101664490,PostgreSQL,Base de dados
+smartrecruiters|devoteam|744000101595185,Python,Linguagem
+smartrecruiters|devoteam|744000101595185,SQL,Linguagem
+smartrecruiters|devoteam|744000101595185,Airflow,Engenharia
+smartrecruiters|devoteam|744000101595185,ETL,Engenharia
+smartrecruiters|devoteam|744000101595185,Git,Engenharia
+smartrecruiters|devoteam|744000101595185,Oracle,Base de dados
+smartrecruiters|devoteam|744000100393940,Python,Linguagem
+smartrecruiters|devoteam|744000100393940,SQL,Linguagem
+smartrecruiters|devoteam|744000100393940,AWS,Nuvem
+smartrecruiters|devoteam|744000100393940,Azure,Nuvem
+smartrecruiters|devoteam|744000100393940,GCP,Nuvem
+smartrecruiters|devoteam|744000100393940,Spark,Engenharia
+smartrecruiters|devoteam|744000100393940,Docker,Engenharia
+smartrecruiters|devoteam|744000100393940,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000100393940,TensorFlow,ML
+smartrecruiters|devoteam|744000100393940,PyTorch,ML
+smartrecruiters|devoteam|744000100393940,scikit-learn,ML
+smartrecruiters|devoteam|744000100393940,MLOps,ML
+smartrecruiters|devoteam|744000094460445,Python,Linguagem
+smartrecruiters|devoteam|744000094460445,SQL,Linguagem
+smartrecruiters|devoteam|744000094460445,Power BI,BI
+smartrecruiters|devoteam|744000094460445,ETL,Engenharia
+smartrecruiters|devoteam|744000087190426,Python,Linguagem
+smartrecruiters|devoteam|744000087190426,SQL,Linguagem
+smartrecruiters|devoteam|744000087190426,Scala,Linguagem
+smartrecruiters|devoteam|744000087190426,Azure,Nuvem
+smartrecruiters|devoteam|744000087190426,Databricks,Nuvem
+smartrecruiters|devoteam|744000087190426,Spark,Engenharia
+smartrecruiters|devoteam|744000087190426,ETL,Engenharia
+smartrecruiters|devoteam|744000087190426,Docker,Engenharia
+smartrecruiters|devoteam|744000087190426,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000087190426,Terraform,Engenharia
+smartrecruiters|devoteam|744000087190436,Python,Linguagem
+smartrecruiters|devoteam|744000087190436,SQL,Linguagem
+smartrecruiters|devoteam|744000087190436,Scala,Linguagem
+smartrecruiters|devoteam|744000087190436,Azure,Nuvem
+smartrecruiters|devoteam|744000087190436,Databricks,Nuvem
+smartrecruiters|devoteam|744000087190436,Spark,Engenharia
+smartrecruiters|devoteam|744000087190436,ETL,Engenharia
+smartrecruiters|devoteam|744000087190436,Docker,Engenharia
+smartrecruiters|devoteam|744000087190436,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000087190436,Terraform,Engenharia
+smartrecruiters|devoteam|744000087186889,Python,Linguagem
+smartrecruiters|devoteam|744000087186889,SQL,Linguagem
+smartrecruiters|devoteam|744000087186889,GCP,Nuvem
+smartrecruiters|devoteam|744000087186889,ETL,Engenharia
+smartrecruiters|devoteam|744000087186889,Docker,Engenharia
+smartrecruiters|devoteam|744000087186889,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000087186889,Terraform,Engenharia
+smartrecruiters|devoteam|744000087188585,Python,Linguagem
+smartrecruiters|devoteam|744000087188585,SQL,Linguagem
+smartrecruiters|devoteam|744000087188585,GCP,Nuvem
+smartrecruiters|devoteam|744000087188585,ETL,Engenharia
+smartrecruiters|devoteam|744000087188585,Docker,Engenharia
+smartrecruiters|devoteam|744000087188585,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000087188585,Terraform,Engenharia
+smartrecruiters|devoteam|744000087185791,Python,Linguagem
+smartrecruiters|devoteam|744000087185791,SQL,Linguagem
+smartrecruiters|devoteam|744000087185791,Tableau,BI
+smartrecruiters|devoteam|744000087185791,AWS,Nuvem
+smartrecruiters|devoteam|744000087185791,Spark,Engenharia
+smartrecruiters|devoteam|744000087185791,Kafka,Engenharia
+smartrecruiters|devoteam|744000087185791,Git,Engenharia
+smartrecruiters|devoteam|744000057625185,Python,Linguagem
+smartrecruiters|devoteam|744000057625185,SQL,Linguagem
+smartrecruiters|devoteam|744000057625185,Tableau,BI
+smartrecruiters|devoteam|744000057625185,AWS,Nuvem
+smartrecruiters|devoteam|744000057625185,Spark,Engenharia
+smartrecruiters|devoteam|744000057625185,Kafka,Engenharia
+smartrecruiters|devoteam|744000057625185,Git,Engenharia
+smartrecruiters|ceiia|744000140215564,LLM,ML
+smartrecruiters|devoteam|744000146193565,JavaScript,Linguagem
+smartrecruiters|devoteam|744000146193565,C#,Linguagem
+smartrecruiters|devoteam|744000146193565,Docker,Engenharia
+smartrecruiters|devoteam|744000146193565,Git,Engenharia
+smartrecruiters|devoteam|744000146193565,LLM,ML
+smartrecruiters|Inetum2|744000146445991,SQL,Linguagem
+smartrecruiters|Inetum2|744000146445991,Azure,Nuvem
+smartrecruiters|Inetum2|744000146445991,ETL,Engenharia
+smartrecruiters|Inetum2|744000146445991,Oracle,Base de dados
+smartrecruiters|natixisinportugal|744000147216529,SQL,Linguagem
+lever|swordhealth|bd0e027d-91d4-4a04-8b8f-6f5ed7ed4fe3,LLM,ML
+smartrecruiters|Inetum2|744000147475889,Python,Linguagem
+smartrecruiters|Inetum2|744000147475889,SQL,Linguagem
+smartrecruiters|Inetum2|744000147475889,Tableau,BI
+smartrecruiters|Inetum2|744000147475889,Excel,BI
+smartrecruiters|Inetum2|744000147475889,Spark,Engenharia
+smartrecruiters|Inetum2|744000147475889,ETL,Engenharia
+smartrecruiters|Inetum2|744000148438129,Python,Linguagem
+smartrecruiters|Inetum2|744000148438129,SQL,Linguagem
+smartrecruiters|Inetum2|744000148438129,Spark,Engenharia
+smartrecruiters|continental|744000140211899,Python,Linguagem
+smartrecruiters|continental|744000140211899,SQL,Linguagem
+smartrecruiters|continental|744000140211899,AWS,Nuvem
+smartrecruiters|continental|744000140211899,Azure,Nuvem
+smartrecruiters|continental|744000140211899,Airflow,Engenharia
+smartrecruiters|continental|744000140211899,Docker,Engenharia
+smartrecruiters|continental|744000140211899,Kubernetes,Engenharia
+smartrecruiters|continental|744000140211899,Git,Engenharia
+smartrecruiters|continental|744000140211899,MLOps,ML
+primeit|primeit|73,SQL,Linguagem
+primeit|primeit|73,Azure,Nuvem
+primeit|primeit|73,Spark,Engenharia
+primeit|primeit|73,ETL,Engenharia
+primeit|primeit|73,Git,Engenharia
+primeit|primeit|51,Python,Linguagem
+primeit|primeit|51,AWS,Nuvem
+primeit|primeit|51,Databricks,Nuvem
+primeit|primeit|51,Git,Engenharia
+primeit|primeit|51,PyTorch,ML
+primeit|primeit|51,scikit-learn,ML
+primeit|primeit|51,NLP,ML
+primeit|primeit|51,MLOps,ML
+primeit|primeit|51,LLM,ML
+ltplabs|ltplabs|business-analyst,Python,Linguagem
+ltplabs|ltplabs|business-analyst,SQL,Linguagem
+ltplabs|ltplabs|business-analyst,Power BI,BI
+ltplabs|ltplabs|data-scientist,Python,Linguagem
+ltplabs|ltplabs|data-scientist,SQL,Linguagem
+ltplabs|ltplabs|data-engineer,Python,Linguagem
+ltplabs|ltplabs|data-engineer,SQL,Linguagem
+ltplabs|ltplabs|data-engineer,Java,Linguagem
+ltplabs|ltplabs|data-engineer,Databricks,Nuvem
+ltplabs|ltplabs|data-engineer,Spark,Engenharia
+ltplabs|ltplabs|data-engineer,Airflow,Engenharia
+ltplabs|ltplabs|machine-learning-engineer,Python,Linguagem
+ltplabs|ltplabs|machine-learning-engineer,AWS,Nuvem
+ltplabs|ltplabs|machine-learning-engineer,Azure,Nuvem
+ltplabs|ltplabs|machine-learning-engineer,GCP,Nuvem
+ltplabs|ltplabs|machine-learning-engineer,Airflow,Engenharia
+ltplabs|ltplabs|machine-learning-engineer,Docker,Engenharia
+ltplabs|ltplabs|machine-learning-engineer,Kubernetes,Engenharia
+ltplabs|ltplabs|machine-learning-engineer,Terraform,Engenharia
+ltplabs|ltplabs|machine-learning-engineer,Git,Engenharia
+ltplabs|ltplabs|machine-learning-engineer,TensorFlow,ML
+ltplabs|ltplabs|machine-learning-engineer,PyTorch,ML
+ltplabs|ltplabs|machine-learning-engineer,scikit-learn,ML
+ltplabs|ltplabs|machine-learning-engineer,MLOps,ML
+smartrecruiters|boschgroup|744000148550099,Python,Linguagem
+smartrecruiters|boschgroup|744000148550099,Git,Engenharia
+smartrecruiters|boschgroup|744000148550099,TensorFlow,ML
+smartrecruiters|boschgroup|744000148550099,PyTorch,ML
+smartrecruiters|boschgroup|744000148550099,scikit-learn,ML
+smartrecruiters|boschgroup|744000148550099,Computer Vision,ML
+deloitte|deloitte|1325292655,Python,Linguagem
+deloitte|deloitte|1325292655,SQL,Linguagem
+deloitte|deloitte|1325292655,Scala,Linguagem
+deloitte|deloitte|1325292655,Java,Linguagem
+deloitte|deloitte|1325292655,AWS,Nuvem
+deloitte|deloitte|1325292655,Azure,Nuvem
+deloitte|deloitte|1325292655,GCP,Nuvem
+deloitte|deloitte|1325292655,Databricks,Nuvem
+deloitte|deloitte|1325292655,Snowflake,Nuvem
+deloitte|deloitte|1325292655,Spark,Engenharia
+deloitte|deloitte|1325292655,Kafka,Engenharia
+deloitte|deloitte|1325292655,dbt,Engenharia
+deloitte|deloitte|1325292655,ETL,Engenharia
+deloitte|deloitte|1325292655,Hadoop,Engenharia
+deloitte|deloitte|1325292655,PostgreSQL,Base de dados
+deloitte|deloitte|1325292655,SQL Server,Base de dados
+deloitte|deloitte|1325292655,Oracle,Base de dados
+smartrecruiters|boschgroup|744000148721054,Python,Linguagem
+smartrecruiters|boschgroup|744000148721054,Azure,Nuvem
+smartrecruiters|boschgroup|744000148721054,Kubernetes,Engenharia
+smartrecruiters|boschgroup|744000148721054,Terraform,Engenharia
+smartrecruiters|boschgroup|744000148721054,Git,Engenharia
+smartrecruiters|boschgroup|744000148721054,MLOps,ML
+smartrecruiters|Inetum2|744000148819859,SQL,Linguagem
+smartrecruiters|Inetum2|744000148819859,Power BI,BI
+smartrecruiters|Inetum2|744000148819859,Excel,BI
+smartrecruiters|Inetum2|744000148819859,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000148824599,Python,Linguagem
+smartrecruiters|natixisinportugal|744000148824599,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000148824599,Power BI,BI
+smartrecruiters|natixisinportugal|744000148824599,AWS,Nuvem
+smartrecruiters|natixisinportugal|744000148824599,Azure,Nuvem
+smartrecruiters|natixisinportugal|744000148824599,GCP,Nuvem
+smartrecruiters|natixisinportugal|744000148824599,Snowflake,Nuvem
+smartrecruiters|natixisinportugal|744000148824599,dbt,Engenharia
+smartrecruiters|natixisinportugal|744000148824599,ETL,Engenharia
+smartrecruiters|boschgroup|744000148963738,Python,Linguagem
+smartrecruiters|boschgroup|744000148963738,SQL,Linguagem
+smartrecruiters|boschgroup|744000148963738,Azure,Nuvem
+smartrecruiters|boschgroup|744000148963738,Databricks,Nuvem
+smartrecruiters|boschgroup|744000148963738,Spark,Engenharia
+smartrecruiters|boschgroup|744000148825076,R,Linguagem
+smartrecruiters|boschgroup|744000148825076,Power BI,BI
+smartrecruiters|boschgroup|744000148825076,Excel,BI
+smartrecruiters|Inetum2|744000149072629,Python,Linguagem
+smartrecruiters|Inetum2|744000149072629,SQL,Linguagem
+smartrecruiters|Inetum2|744000149072629,Git,Engenharia
+smartrecruiters|Inetum2|744000149070550,SQL,Linguagem
+smartrecruiters|Inetum2|744000149063429,Python,Linguagem
+smartrecruiters|Inetum2|744000149063429,Azure,Nuvem
+smartrecruiters|Inetum2|744000149063429,Docker,Engenharia
+smartrecruiters|Inetum2|744000149063429,Kubernetes,Engenharia
+smartrecruiters|Inetum2|744000149063429,Git,Engenharia
+smartrecruiters|Inetum2|744000149063429,LLM,ML
+smartrecruiters|Inetum2|744000149063429,PostgreSQL,Base de dados
+smartrecruiters|boschgroup|744000149064114,Python,Linguagem
+smartrecruiters|boschgroup|744000149064114,Power BI,BI
+smartrecruiters|boschgroup|744000149031611,Python,Linguagem
+smartrecruiters|boschgroup|744000149031611,Git,Engenharia
+smartrecruiters|boschgroup|744000149031611,LLM,ML
+smartrecruiters|devoteam|744000149263229,AWS,Nuvem
+smartrecruiters|devoteam|744000149263229,Snowflake,Nuvem
+smartrecruiters|devoteam|744000149263229,Spark,Engenharia
+smartrecruiters|devoteam|744000149263229,Kafka,Engenharia
+smartrecruiters|devoteam|744000149263229,dbt,Engenharia
+smartrecruiters|devoteam|744000149263229,Terraform,Engenharia
+deloitte|deloitte|1368174055,SAS,Linguagem
+deloitte|deloitte|1368174055,AWS,Nuvem
+deloitte|deloitte|1368174055,Databricks,Nuvem
+deloitte|deloitte|1368174055,Snowflake,Nuvem
+deloitte|deloitte|1368174055,Spark,Engenharia
+deloitte|deloitte|1368174055,MLOps,ML
+deloitte|deloitte|1368174055,Oracle,Base de dados
+deloitte|deloitte|1368213155,SAS,Linguagem
+deloitte|deloitte|1368213155,AWS,Nuvem
+deloitte|deloitte|1368213155,Databricks,Nuvem
+deloitte|deloitte|1368213155,Snowflake,Nuvem
+deloitte|deloitte|1368213155,Spark,Engenharia
+deloitte|deloitte|1368213155,MLOps,ML
+deloitte|deloitte|1368213155,Oracle,Base de dados
+smartrecruiters|natixisinportugal|744000149821780,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000149821780,Power BI,BI
+smartrecruiters|boschgroup|744000149813471,Python,Linguagem
+smartrecruiters|boschgroup|744000149813471,LLM,ML
+smartrecruiters|Inetum2|744000150118519,Python,Linguagem
+smartrecruiters|Inetum2|744000150118519,ETL,Engenharia
+smartrecruiters|boschgroup|744000150184279,Python,Linguagem
+smartrecruiters|boschgroup|744000150184279,LLM,ML
+smartrecruiters|boschgroup|744000150173069,Python,Linguagem
+smartrecruiters|boschgroup|744000150173069,Azure,Nuvem
+smartrecruiters|boschgroup|744000150173069,Kubernetes,Engenharia
+smartrecruiters|boschgroup|744000150173069,Terraform,Engenharia
+smartrecruiters|boschgroup|744000150173069,Git,Engenharia
+smartrecruiters|Inetum2|744000150407690,Python,Linguagem
+smartrecruiters|Inetum2|744000150407690,SQL,Linguagem
+smartrecruiters|Inetum2|744000150407690,Power BI,BI
+smartrecruiters|Inetum2|744000150407690,ETL,Engenharia
+smartrecruiters|Inetum2|744000150389159,Python,Linguagem
+smartrecruiters|Inetum2|744000150389159,SQL,Linguagem
+smartrecruiters|Inetum2|744000150389159,Power BI,BI
+smartrecruiters|Inetum2|744000150389159,Tableau,BI
+smartrecruiters|Inetum2|744000150389159,Spark,Engenharia
+smartrecruiters|Inetum2|744000150389159,Airflow,Engenharia
+smartrecruiters|Inetum2|744000150389159,ETL,Engenharia
+smartrecruiters|Inetum2|744000150653576,Python,Linguagem
+smartrecruiters|Inetum2|744000150653576,SQL,Linguagem
+smartrecruiters|Inetum2|744000150653576,Power BI,BI
+smartrecruiters|Inetum2|744000150653576,Tableau,BI
+smartrecruiters|Inetum2|744000150653576,Spark,Engenharia
+smartrecruiters|Inetum2|744000150653576,Airflow,Engenharia
+smartrecruiters|Inetum2|744000150653576,ETL,Engenharia
+smartrecruiters|Inetum2|744000150653479,SQL,Linguagem
+smartrecruiters|Inetum2|744000150653479,Azure,Nuvem
+smartrecruiters|Inetum2|744000150653479,ETL,Engenharia
+smartrecruiters|Inetum2|744000150653479,Oracle,Base de dados
+smartrecruiters|boschgroup|744000150718569,SQL,Linguagem
+smartrecruiters|boschgroup|744000150718569,Power BI,BI
+smartrecruiters|boschgroup|744000150718569,Databricks,Nuvem
+smartrecruiters|Inetum2|744000151146379,Python,Linguagem
+smartrecruiters|Inetum2|744000151146379,SQL,Linguagem
+smartrecruiters|Inetum2|744000151146379,Power BI,BI
+smartrecruiters|Inetum2|744000151146379,ETL,Engenharia
+smartrecruiters|boschgroup|744000151010819,Power BI,BI
+smartrecruiters|boschgroup|744000151010819,Excel,BI
+greenhouse|iterable|8094288,Python,Linguagem
+greenhouse|iterable|8094288,SQL,Linguagem
+greenhouse|iterable|8094288,Scala,Linguagem
+greenhouse|iterable|8094288,Java,Linguagem
+greenhouse|iterable|8094288,AWS,Nuvem
+greenhouse|iterable|8094288,Databricks,Nuvem
+greenhouse|iterable|8094288,Snowflake,Nuvem
+greenhouse|iterable|8094288,Spark,Engenharia
+greenhouse|iterable|8094288,Kafka,Engenharia
+greenhouse|iterable|8094288,ETL,Engenharia
+greenhouse|iterable|8094288,Docker,Engenharia
+greenhouse|iterable|8094288,Kubernetes,Engenharia
+greenhouse|iterable|8094288,Terraform,Engenharia
+greenhouse|iterable|8094288,PostgreSQL,Base de dados
+greenhouse|five9|6207334004,SQL,Linguagem
+greenhouse|five9|6207334004,Java,Linguagem
+greenhouse|five9|6207334004,AWS,Nuvem
+greenhouse|five9|6207334004,Azure,Nuvem
+greenhouse|five9|6207334004,GCP,Nuvem
+greenhouse|five9|6207334004,Docker,Engenharia
+greenhouse|five9|6207334004,Kubernetes,Engenharia
+smartrecruiters|boschgroup|744000151412414,Python,Linguagem
+smartrecruiters|boschgroup|744000151412414,MLOps,ML
+smartrecruiters|boschgroup|744000151412414,LLM,ML
+greenhouse|gocardless|8210486,Python,Linguagem
+greenhouse|gocardless|8210486,SQL,Linguagem
+greenhouse|gocardless|8210486,AWS,Nuvem
+greenhouse|gocardless|8210486,Azure,Nuvem
+greenhouse|gocardless|8210486,GCP,Nuvem
+greenhouse|gocardless|8210486,Airflow,Engenharia
+greenhouse|gocardless|8210486,dbt,Engenharia
+greenhouse|gocardless|8210486,ETL,Engenharia
+greenhouse|gocardless|8210486,Terraform,Engenharia
+greenhouse|gocardless|8210486,Git,Engenharia
+smartrecruiters|natixisinportugal|744000151629429,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000151629429,Power BI,BI
+smartrecruiters|natixisinportugal|744000151629429,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000151629429,Oracle,Base de dados
+smartrecruiters|boschgroup|744000152142709,Python,Linguagem
+smartrecruiters|boschgroup|744000152142709,Azure,Nuvem
+smartrecruiters|boschgroup|744000152142709,Git,Engenharia
+smartrecruiters|boschgroup|744000152142709,LLM,ML
+smartrecruiters|Inetum2|744000152208309,SQL,Linguagem
+greenhouse|enhesa|4425601009,Python,Linguagem
+greenhouse|enhesa|4425601009,AWS,Nuvem
+greenhouse|enhesa|4425601009,Azure,Nuvem
+greenhouse|enhesa|4425601009,GCP,Nuvem
+greenhouse|enhesa|4425601009,Docker,Engenharia
+greenhouse|enhesa|4425601009,NLP,ML
+greenhouse|enhesa|4425601009,PostgreSQL,Base de dados
+smartrecruiters|Inetum2|744000152454882,Python,Linguagem
+smartrecruiters|Inetum2|744000152454882,SQL,Linguagem
+smartrecruiters|Inetum2|744000152454882,Power BI,BI
+smartrecruiters|Inetum2|744000152454882,SQL Server,Base de dados
+smartrecruiters|Inetum2|744000152454882,Oracle,Base de dados
+smartrecruiters|devoteam|744000152476602,Python,Linguagem
+smartrecruiters|devoteam|744000152476602,AWS,Nuvem
+smartrecruiters|devoteam|744000152476602,Azure,Nuvem
+smartrecruiters|devoteam|744000152476602,GCP,Nuvem
+smartrecruiters|devoteam|744000152476602,Docker,Engenharia
+smartrecruiters|devoteam|744000152476602,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000152476602,TensorFlow,ML
+smartrecruiters|devoteam|744000152476602,PyTorch,ML
+smartrecruiters|devoteam|744000152476602,scikit-learn,ML
+smartrecruiters|devoteam|744000152476602,LLM,ML
+deloitte|deloitte|1369922155,Python,Linguagem
+deloitte|deloitte|1369922155,SQL,Linguagem
+deloitte|deloitte|1369922155,SAS,Linguagem
+deloitte|deloitte|1369922155,Power BI,BI
+deloitte|deloitte|1369922155,Tableau,BI
+deloitte|deloitte|1369922155,Looker,BI
+deloitte|deloitte|1369922155,Qlik,BI
+deloitte|deloitte|1369922155,AWS,Nuvem
+deloitte|deloitte|1369922155,Azure,Nuvem
+deloitte|deloitte|1369922155,GCP,Nuvem
+deloitte|deloitte|1369922155,Databricks,Nuvem
+deloitte|deloitte|1369922155,Spark,Engenharia
+deloitte|deloitte|1369922155,Kafka,Engenharia
+deloitte|deloitte|1369922155,dbt,Engenharia
+deloitte|deloitte|1369922155,ETL,Engenharia
+deloitte|deloitte|1369922155,Oracle,Base de dados
+deloitte|deloitte|1369922155,MongoDB,Base de dados
+deloitte|deloitte|1369922555,Python,Linguagem
+deloitte|deloitte|1369922555,SQL,Linguagem
+deloitte|deloitte|1369922555,Scala,Linguagem
+deloitte|deloitte|1369922555,Java,Linguagem
+deloitte|deloitte|1369922555,AWS,Nuvem
+deloitte|deloitte|1369922555,Azure,Nuvem
+deloitte|deloitte|1369922555,GCP,Nuvem
+deloitte|deloitte|1369922555,Databricks,Nuvem
+deloitte|deloitte|1369922555,Snowflake,Nuvem
+deloitte|deloitte|1369922555,Spark,Engenharia
+deloitte|deloitte|1369922555,Kafka,Engenharia
+deloitte|deloitte|1369922555,dbt,Engenharia
+deloitte|deloitte|1369922555,ETL,Engenharia
+deloitte|deloitte|1369922555,Hadoop,Engenharia
+deloitte|deloitte|1369922555,PostgreSQL,Base de dados
+deloitte|deloitte|1369922555,SQL Server,Base de dados
+deloitte|deloitte|1369922555,Oracle,Base de dados
+deloitte|deloitte|1369921755,Python,Linguagem
+deloitte|deloitte|1369921755,SQL,Linguagem
+deloitte|deloitte|1369921755,Scala,Linguagem
+deloitte|deloitte|1369921755,Java,Linguagem
+deloitte|deloitte|1369921755,AWS,Nuvem
+deloitte|deloitte|1369921755,Azure,Nuvem
+deloitte|deloitte|1369921755,GCP,Nuvem
+deloitte|deloitte|1369921755,Databricks,Nuvem
+deloitte|deloitte|1369921755,Snowflake,Nuvem
+deloitte|deloitte|1369921755,Spark,Engenharia
+deloitte|deloitte|1369921755,Kafka,Engenharia
+deloitte|deloitte|1369921755,dbt,Engenharia
+deloitte|deloitte|1369921755,ETL,Engenharia
+deloitte|deloitte|1369921755,Hadoop,Engenharia
+deloitte|deloitte|1369921755,PostgreSQL,Base de dados
+deloitte|deloitte|1369921755,SQL Server,Base de dados
+deloitte|deloitte|1369921755,Oracle,Base de dados
+itjobs|Ennismore|517514,LLM,ML
+smartrecruiters|continental|744000152917039,Python,Linguagem
+smartrecruiters|continental|744000152917039,SQL,Linguagem
+smartrecruiters|continental|744000152917039,Airflow,Engenharia
+smartrecruiters|continental|744000152917039,MLOps,ML
+deloitte|deloitte|1370235155,JavaScript,Linguagem
+deloitte|deloitte|1370235155,C#,Linguagem
+deloitte|deloitte|1370235155,Azure,Nuvem
+deloitte|deloitte|1370235155,Git,Engenharia
+deloitte|deloitte|1370235855,JavaScript,Linguagem
+deloitte|deloitte|1370235855,C#,Linguagem
+deloitte|deloitte|1370235855,Azure,Nuvem
+deloitte|deloitte|1370235855,Git,Engenharia
+itjobs|Knowledge Inside|517647,Azure,Nuvem
+itjobs|Sonae MC|517552,Python,Linguagem
+itjobs|Sonae MC|517552,SQL,Linguagem
+itjobs|Olisipo|517357,SQL,Linguagem
+itjobs|ITDS Portugal|516975,SQL,Linguagem
+smartrecruiters|ceiia|744000153220721,Python,Linguagem
+smartrecruiters|ceiia|744000153220721,GCP,Nuvem
+smartrecruiters|ceiia|744000153220721,Docker,Engenharia
+smartrecruiters|ceiia|744000153220721,LLM,ML
+itjobs|Dellent|516875,SQL,Linguagem
+itjobs|Dellent|516875,Power BI,BI
+itjobs|IT House - Global Business Solutions|517635,Python,Linguagem
+itjobs|IT House - Global Business Solutions|517635,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|517635,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|517635,Databricks,Nuvem
+itjobs|IT House - Global Business Solutions|517635,Airflow,Engenharia
+itjobs|IT House - Global Business Solutions|517635,Kafka,Engenharia
+itjobs|IT House - Global Business Solutions|517635,Terraform,Engenharia
+itjobs|IT House - Global Business Solutions|517635,Git,Engenharia
+itjobs|Fyld|517663,Python,Linguagem
+itjobs|Fyld|517663,SQL,Linguagem
+itjobs|Fyld|517663,AWS,Nuvem
+itjobs|Fyld|517663,Spark,Engenharia
+itjobs|Fyld|517663,Airflow,Engenharia
+itjobs|Fyld|517663,ETL,Engenharia
+itjobs|Fyld|517663,Git,Engenharia
+itjobs|GRiT Solutions|517621,Python,Linguagem
+itjobs|GRiT Solutions|517621,JavaScript,Linguagem
+itjobs|GRiT Solutions|517621,Azure,Nuvem
+itjobs|GRiT Solutions|517621,Docker,Engenharia
+itjobs|GRiT Solutions|517621,Git,Engenharia
+itjobs|GRiT Solutions|517621,LLM,ML
+itjobs|YellowIpe|517599,Python,Linguagem
+itjobs|YellowIpe|517599,SQL,Linguagem
+itjobs|YellowIpe|517599,AWS,Nuvem
+itjobs|YellowIpe|517599,Spark,Engenharia
+itjobs|YellowIpe|517599,Git,Engenharia
+itjobs|YellowIpe|517599,PostgreSQL,Base de dados
+itjobs|YellowIpe|517599,MySQL,Base de dados
+itjobs|YellowIpe|517599,MongoDB,Base de dados
+smartrecruiters|Inetum2|744000153712018,SQL,Linguagem
+smartrecruiters|Inetum2|744000153712018,Java,Linguagem
+smartrecruiters|Inetum2|744000153712018,AWS,Nuvem
+smartrecruiters|Inetum2|744000153712018,Docker,Engenharia
+smartrecruiters|Inetum2|744000153712018,Git,Engenharia
+smartrecruiters|Inetum2|744000153712018,PostgreSQL,Base de dados
+smartrecruiters|devoteam|744000153716059,SQL,Linguagem
+itjobs|Mind Source|517731,Python,Linguagem
+itjobs|Mind Source|517731,SAS,Linguagem
+itjobs|Mind Source|517731,Power BI,BI
+itjobs|Mind Source|517731,Azure,Nuvem
+itjobs|Mind Source|517731,Databricks,Nuvem
+itjobs|Olisipo|517366,Azure,Nuvem
+itjobs|Olisipo|517366,Databricks,Nuvem
+lever|farfetch|7d4d2001-4ed4-4c2a-8b49-a64fee7f172d,SQL,Linguagem
+lever|farfetch|7d4d2001-4ed4-4c2a-8b49-a64fee7f172d,Looker,BI
+lever|farfetch|7d4d2001-4ed4-4c2a-8b49-a64fee7f172d,Excel,BI
+smartrecruiters|Inetum2|744000154120209,SQL,Linguagem
+smartrecruiters|Inetum2|744000154120209,Power BI,BI
+itjobs|Unlocking Tech|517962,Python,Linguagem
+itjobs|Unlocking Tech|517962,JavaScript,Linguagem
+itjobs|Unlocking Tech|517962,Azure,Nuvem
+itjobs|Unlocking Tech|517962,Docker,Engenharia
+itjobs|Unlocking Tech|517962,Git,Engenharia
+itjobs|Unlocking Tech|517962,LLM,ML
+itjobs|Unlocking Tech|517962,PostgreSQL,Base de dados
+itjobs|ITDS Portugal|517119,Python,Linguagem
+itjobs|ITDS Portugal|517119,SQL,Linguagem
+itjobs|Randstad Portugal|517732,Python,Linguagem
+itjobs|Randstad Portugal|517732,AWS,Nuvem
+itjobs|Randstad Portugal|517732,Docker,Engenharia
+itjobs|Randstad Portugal|517732,Kubernetes,Engenharia
+itjobs|Randstad Portugal|517732,MLOps,ML
+itjobs|Smollan Portugal|517691,Python,Linguagem
+itjobs|Smollan Portugal|517691,SQL,Linguagem
+itjobs|Smollan Portugal|517691,Power BI,BI
+itjobs|Smollan Portugal|517691,Azure,Nuvem
+itjobs|Smollan Portugal|517691,ETL,Engenharia
+itjobs|Integer Consulting|517335,Python,Linguagem
+itjobs|Integer Consulting|517335,C#,Linguagem
+itjobs|Integer Consulting|517335,GCP,Nuvem
+itjobs|Integer Consulting|517335,Airflow,Engenharia
+itjobs|Integer Consulting|517335,ETL,Engenharia
+smartrecruiters|continental|744000154456297,Python,Linguagem
+smartrecruiters|continental|744000154456297,Git,Engenharia
+smartrecruiters|continental|744000154456297,scikit-learn,ML
+lever|farfetch|2ca146e1-6061-420f-92e1-8fd1db75a6b5,Python,Linguagem
+lever|farfetch|2ca146e1-6061-420f-92e1-8fd1db75a6b5,SQL,Linguagem
+lever|farfetch|2ca146e1-6061-420f-92e1-8fd1db75a6b5,GCP,Nuvem
+greenhouse|gocardless|7525979,Python,Linguagem
+greenhouse|gocardless|7525979,SQL,Linguagem
+greenhouse|gocardless|7525979,GCP,Nuvem
+smartrecruiters|Inetum2|744000155367820,AWS,Nuvem
+smartrecruiters|Inetum2|744000155367820,Azure,Nuvem
+smartrecruiters|Inetum2|744000155367820,GCP,Nuvem
+smartrecruiters|Inetum2|744000155367820,Databricks,Nuvem
+smartrecruiters|Inetum2|744000155367820,ETL,Engenharia
+smartrecruiters|Inetum2|744000155266300,SQL,Linguagem
+smartrecruiters|Inetum2|744000155238322,Python,Linguagem
+smartrecruiters|Inetum2|744000155238322,Azure,Nuvem
+smartrecruiters|Inetum2|744000155238322,Docker,Engenharia
+smartrecruiters|Inetum2|744000155238322,Kubernetes,Engenharia
+smartrecruiters|Inetum2|744000155238322,Terraform,Engenharia
+smartrecruiters|Inetum2|744000155238322,PostgreSQL,Base de dados
+smartrecruiters|Inetum2|744000154998040,Python,Linguagem
+smartrecruiters|Inetum2|744000154998040,SQL,Linguagem
+smartrecruiters|Inetum2|744000154998040,AWS,Nuvem
+smartrecruiters|Inetum2|744000154998040,Azure,Nuvem
+smartrecruiters|Inetum2|744000154998040,GCP,Nuvem
+smartrecruiters|Inetum2|744000154998040,Databricks,Nuvem
+smartrecruiters|Inetum2|744000154998040,Spark,Engenharia
+smartrecruiters|Inetum2|744000154998040,Airflow,Engenharia
+smartrecruiters|Inetum2|744000154998040,Git,Engenharia
+smartrecruiters|Inetum2|744000154690116,SQL,Linguagem
+smartrecruiters|Inetum2|744000154690116,Git,Engenharia
+smartrecruiters|natixisinportugal|744000155268724,Python,Linguagem
+smartrecruiters|natixisinportugal|744000155268724,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000155268724,Power BI,BI
+smartrecruiters|natixisinportugal|744000155268724,GCP,Nuvem
+smartrecruiters|natixisinportugal|744000155268724,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000155034159,Python,Linguagem
+smartrecruiters|natixisinportugal|744000155034159,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000155034159,GCP,Nuvem
+smartrecruiters|natixisinportugal|744000155034159,Snowflake,Nuvem
+smartrecruiters|natixisinportugal|744000155034159,Airflow,Engenharia
+smartrecruiters|natixisinportugal|744000155034159,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000155034159,Git,Engenharia
+smartrecruiters|boschgroup|744000155202204,Python,Linguagem
+smartrecruiters|boschgroup|744000155202204,SQL,Linguagem
+smartrecruiters|boschgroup|744000155202204,Power BI,BI
+smartrecruiters|devoteam|744000155943032,Python,Linguagem
+smartrecruiters|devoteam|744000155943032,LLM,ML
+smartrecruiters|devoteam|744000154967709,Python,Linguagem
+smartrecruiters|devoteam|744000154967709,SQL,Linguagem
+smartrecruiters|devoteam|744000154967709,AWS,Nuvem
+smartrecruiters|devoteam|744000154967709,Azure,Nuvem
+smartrecruiters|devoteam|744000154967709,Docker,Engenharia
+smartrecruiters|devoteam|744000154967709,TensorFlow,ML
+smartrecruiters|devoteam|744000154967709,PyTorch,ML
+smartrecruiters|devoteam|744000154967709,LLM,ML
+itjobs|IT House - Global Business Solutions|518271,AWS,Nuvem
+itjobs|IT House - Global Business Solutions|518271,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|518271,GCP,Nuvem
+itjobs|IT House - Global Business Solutions|518271,Databricks,Nuvem
+itjobs|IT House - Global Business Solutions|518271,ETL,Engenharia
+itjobs|Adentis|518096,SQL,Linguagem
+itjobs|Adentis|518096,Azure,Nuvem
+itjobs|team.it|518035,Python,Linguagem
+itjobs|team.it|518035,SQL,Linguagem
+itjobs|team.it|518035,Azure,Nuvem
+itjobs|team.it|518035,Snowflake,Nuvem
+itjobs|team.it|518035,dbt,Engenharia
+itjobs|team.it|518035,TensorFlow,ML
+itjobs|team.it|518035,PyTorch,ML
+itjobs|team.it|518035,scikit-learn,ML
+itjobs|team.it|518035,MLOps,ML
+itjobs|team.it|518035,LLM,ML
+itjobs|Integer Consulting|517985,GCP,Nuvem
+itjobs|Olisipo|517423,SQL,Linguagem
+itjobs|Olisipo|517423,Power BI,BI
+itjobs|Olisipo|517423,Tableau,BI
+itjobs|Olisipo|517423,Excel,BI
+itjobs|GRiT Solutions|518102,SQL,Linguagem
+itjobs|GRiT Solutions|518102,Power BI,BI
+itjobs|GRiT Solutions|518102,Azure,Nuvem
+itjobs|GRiT Solutions|518102,Databricks,Nuvem
+itjobs|team.it|518030,AWS,Nuvem
+itjobs|team.it|518030,Azure,Nuvem
+itjobs|team.it|518030,GCP,Nuvem
+itjobs|team.it|518030,Git,Engenharia
+itjobs|team.it|518030,LLM,ML
+itjobs|Olisipo|517422,Python,Linguagem
+itjobs|Olisipo|517422,SQL,Linguagem
+itjobs|Olisipo|517422,AWS,Nuvem
+itjobs|Olisipo|517422,Azure,Nuvem
+itjobs|Olisipo|517422,GCP,Nuvem
+itjobs|Olisipo|517422,Docker,Engenharia
+itjobs|Olisipo|517422,Kubernetes,Engenharia
+itjobs|Olisipo|517422,Git,Engenharia
+itjobs|Olisipo|517422,TensorFlow,ML
+itjobs|Olisipo|517422,PyTorch,ML
+itjobs|Olisipo|517422,scikit-learn,ML
+itjobs|Olisipo|517422,MLOps,ML
+itjobs|Hipoges|518161,Python,Linguagem
+itjobs|Hipoges|518161,SQL,Linguagem
+itjobs|Hipoges|518161,Excel,BI
+itjobs|Hipoges|518161,ETL,Engenharia
+itjobs|Hipoges|518161,PostgreSQL,Base de dados
+itjobs|Hipoges|518161,MySQL,Base de dados
+itjobs|Sourcing Trust|518130,Python,Linguagem
+itjobs|Sourcing Trust|518130,SQL,Linguagem
+itjobs|Sourcing Trust|518130,Azure,Nuvem
+itjobs|Sourcing Trust|518130,Databricks,Nuvem
+itjobs|Sourcing Trust|518130,ETL,Engenharia
+itjobs|Sourcing Trust|518130,Git,Engenharia
+itjobs|GRiT Solutions|517990,Databricks,Nuvem
+itjobs|GRiT Solutions|517990,dbt,Engenharia
+itjobs|Sourcing Trust|518135,Python,Linguagem
+itjobs|Sourcing Trust|518135,SQL,Linguagem
+itjobs|Sourcing Trust|518135,Azure,Nuvem
+itjobs|Sourcing Trust|518135,Databricks,Nuvem
+itjobs|Sourcing Trust|518135,ETL,Engenharia
+itjobs|Sourcing Trust|518135,Git,Engenharia
+itjobs|Dellent|516994,Power BI,BI
+itjobs|Adentis|517994,Python,Linguagem
+itjobs|Adentis|517994,SQL,Linguagem
+itjobs|Adentis|517994,Azure,Nuvem
+itjobs|Adentis|517994,Git,Engenharia
+itjobs|ITDS Portugal|517339,Python,Linguagem
+itjobs|ITDS Portugal|517339,SQL,Linguagem
+itjobs|ITDS Portugal|517339,Scala,Linguagem
+itjobs|ITDS Portugal|517339,Java,Linguagem
+itjobs|ITDS Portugal|517339,Spark,Engenharia
+itjobs|ITDS Portugal|517339,Kafka,Engenharia
+itjobs|ITDS Portugal|517339,ETL,Engenharia
+itjobs|ITDS Portugal|517339,Hadoop,Engenharia
+itjobs|ITDS Portugal|517339,Git,Engenharia
+itjobs|Dellent|516931,Python,Linguagem
+itjobs|Dellent|516931,SQL,Linguagem
+itjobs|Dellent|516931,Azure,Nuvem
+itjobs|Dellent|516931,LLM,ML
+itjobs|IT House - Global Business Solutions|518008,Python,Linguagem
+itjobs|IT House - Global Business Solutions|518008,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|518008,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|518008,Git,Engenharia
+itjobs|Integer Consulting|517549,AWS,Nuvem
+itjobs|Integer Consulting|517549,Azure,Nuvem
+itjobs|Integer Consulting|517549,GCP,Nuvem
+itjobs|Integer Consulting|517549,Databricks,Nuvem
+itjobs|team.it|518039,AWS,Nuvem
+itjobs|team.it|518039,Azure,Nuvem
+itjobs|team.it|518039,GCP,Nuvem
+itjobs|team.it|518039,Git,Engenharia
+itjobs|team.it|518039,LLM,ML
+itjobs|IT House - Global Business Solutions|518010,Python,Linguagem
+itjobs|IT House - Global Business Solutions|518010,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|518010,AWS,Nuvem
+itjobs|IT House - Global Business Solutions|518010,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|518010,Snowflake,Nuvem
+itjobs|IT House - Global Business Solutions|518010,ETL,Engenharia
+itjobs|IT House - Global Business Solutions|518010,Git,Engenharia
+itjobs|Randstad Portugal|517975,Python,Linguagem
+itjobs|Randstad Portugal|517975,SQL,Linguagem
+itjobs|Randstad Portugal|517975,Scala,Linguagem
+itjobs|Randstad Portugal|517975,Java,Linguagem
+itjobs|Randstad Portugal|517975,Power BI,BI
+itjobs|Randstad Portugal|517975,Tableau,BI
+itjobs|Randstad Portugal|517975,Looker,BI
+itjobs|Randstad Portugal|517975,AWS,Nuvem
+itjobs|Randstad Portugal|517975,Azure,Nuvem
+itjobs|Randstad Portugal|517975,GCP,Nuvem
+itjobs|Randstad Portugal|517975,Spark,Engenharia
+itjobs|Randstad Portugal|517975,ETL,Engenharia
+itjobs|Randstad Portugal|517975,Git,Engenharia
+lever|farfetch|ee7f0172-9b8e-48f4-bba1-9aea5d1c56e7,Python,Linguagem
+lever|farfetch|ee7f0172-9b8e-48f4-bba1-9aea5d1c56e7,SQL,Linguagem
+lever|farfetch|ee7f0172-9b8e-48f4-bba1-9aea5d1c56e7,Power BI,BI
+lever|farfetch|ee7f0172-9b8e-48f4-bba1-9aea5d1c56e7,Tableau,BI
+lever|farfetch|ee7f0172-9b8e-48f4-bba1-9aea5d1c56e7,Looker,BI
+lever|farfetch|ee7f0172-9b8e-48f4-bba1-9aea5d1c56e7,dbt,Engenharia
+lever|farfetch|ee7f0172-9b8e-48f4-bba1-9aea5d1c56e7,SQL Server,Base de dados
+lever|farfetch|3936342c-3c2a-4914-8c25-058d276fce03,Python,Linguagem
+lever|farfetch|3936342c-3c2a-4914-8c25-058d276fce03,TensorFlow,ML
+lever|farfetch|3936342c-3c2a-4914-8c25-058d276fce03,PyTorch,ML
+lever|farfetch|3936342c-3c2a-4914-8c25-058d276fce03,scikit-learn,ML
+lever|veeva|a04eda9e-a675-4af8-a4ff-ffc177f99876,Python,Linguagem
+lever|veeva|a04eda9e-a675-4af8-a4ff-ffc177f99876,SQL,Linguagem
+lever|veeva|a04eda9e-a675-4af8-a4ff-ffc177f99876,dbt,Engenharia
+smartrecruiters|Inetum2|744000158485339,Excel,BI
+smartrecruiters|Inetum2|744000158247480,SQL,Linguagem
+smartrecruiters|Inetum2|744000158247480,SAS,Linguagem
+smartrecruiters|Inetum2|744000158247480,Power BI,BI
+smartrecruiters|Inetum2|744000158247480,Excel,BI
+smartrecruiters|Inetum2|744000156525889,SQL,Linguagem
+smartrecruiters|Inetum2|744000156525889,Power BI,BI
+smartrecruiters|Inetum2|744000156525889,SQL Server,Base de dados
+smartrecruiters|Inetum2|744000156525099,Python,Linguagem
+smartrecruiters|Inetum2|744000156525099,SQL,Linguagem
+smartrecruiters|Inetum2|744000156525099,Power BI,BI
+smartrecruiters|Inetum2|744000156499116,Python,Linguagem
+smartrecruiters|Inetum2|744000156499116,SQL,Linguagem
+smartrecruiters|Inetum2|744000156499116,Git,Engenharia
+smartrecruiters|natixisinportugal|744000159186620,Python,Linguagem
+smartrecruiters|natixisinportugal|744000159186620,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000156744610,Python,Linguagem
+smartrecruiters|natixisinportugal|744000156744610,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000156744610,Power BI,BI
+smartrecruiters|natixisinportugal|744000156744610,Tableau,BI
+smartrecruiters|natixisinportugal|744000156744610,Excel,BI
+smartrecruiters|boschgroup|744000159587355,Power BI,BI
+smartrecruiters|boschgroup|744000159587355,Excel,BI
+smartrecruiters|boschgroup|744000158794999,Python,Linguagem
+smartrecruiters|boschgroup|744000158794999,MLOps,ML
+smartrecruiters|boschgroup|744000158794999,LLM,ML
+smartrecruiters|boschgroup|744000158348849,Python,Linguagem
+smartrecruiters|boschgroup|744000158348849,Git,Engenharia
+smartrecruiters|boschgroup|744000158348849,LLM,ML
+smartrecruiters|boschgroup|744000158315400,Python,Linguagem
+smartrecruiters|boschgroup|744000158315400,SQL,Linguagem
+smartrecruiters|boschgroup|744000158315400,Power BI,BI
+smartrecruiters|boschgroup|744000158315400,Tableau,BI
+smartrecruiters|boschgroup|744000158315400,Databricks,Nuvem
+smartrecruiters|boschgroup|744000158315400,ETL,Engenharia
+smartrecruiters|boschgroup|744000158314926,Python,Linguagem
+smartrecruiters|boschgroup|744000158314926,Databricks,Nuvem
+smartrecruiters|boschgroup|744000158314926,LLM,ML
+smartrecruiters|boschgroup|744000158314170,Python,Linguagem
+smartrecruiters|boschgroup|744000158314170,Databricks,Nuvem
+smartrecruiters|boschgroup|744000158314170,LLM,ML
+smartrecruiters|boschgroup|744000158314329,Python,Linguagem
+smartrecruiters|boschgroup|744000158314329,LLM,ML
+smartrecruiters|devoteam|744000156831399,SQL,Linguagem
+smartrecruiters|continental|744000159646199,AWS,Nuvem
+smartrecruiters|continental|744000159646199,Azure,Nuvem
+smartrecruiters|continental|744000159646199,Databricks,Nuvem
+smartrecruiters|continental|744000159646199,Snowflake,Nuvem
+smartrecruiters|continental|744000159646199,Terraform,Engenharia
+smartrecruiters|continental|744000159646199,Git,Engenharia
+deloitte|deloitte|1374460855,Python,Linguagem
+deloitte|deloitte|1374460855,SAS,Linguagem
+deloitte|deloitte|1374460855,AWS,Nuvem
+deloitte|deloitte|1374460855,LLM,ML
+deloitte|deloitte|1374460855,Oracle,Base de dados
+itjobs|Integer Consulting|518823,AWS,Nuvem
+itjobs|Integer Consulting|518823,Azure,Nuvem
+itjobs|Integer Consulting|518823,GCP,Nuvem
+itjobs|IT House - Global Business Solutions|518737,Python,Linguagem
+itjobs|IT House - Global Business Solutions|518737,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|518737,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|518737,Databricks,Nuvem
+itjobs|IT House - Global Business Solutions|518737,Spark,Engenharia
+itjobs|IT House - Global Business Solutions|518737,Git,Engenharia
+itjobs|IT House - Global Business Solutions|518737,PostgreSQL,Base de dados
+itjobs|GRiT Solutions|518653,MLOps,ML
+itjobs|GRiT Solutions|518653,LLM,ML
+itjobs|Integer Consulting|518799,Python,Linguagem
+itjobs|Integer Consulting|518799,AWS,Nuvem
+itjobs|Integer Consulting|518799,Azure,Nuvem
+itjobs|Integer Consulting|518799,MLOps,ML
+itjobs|Integer Consulting|518799,LLM,ML
+itjobs|KCS IT|518626,SQL,Linguagem
+itjobs|KCS IT|518626,C#,Linguagem
+itjobs|KCS IT|518626,Power BI,BI
+itjobs|KCS IT|518626,ETL,Engenharia
+itjobs|KCS IT|518626,Git,Engenharia
+itjobs|KCS IT|518626,SQL Server,Base de dados
+itjobs|Sourcing Trust|518797,SQL,Linguagem
+itjobs|Sourcing Trust|518797,ETL,Engenharia
+itjobs|Sourcing Trust|518797,Oracle,Base de dados
+itjobs|KCS IT|518753,Python,Linguagem
+itjobs|KCS IT|518753,SQL,Linguagem
+itjobs|KCS IT|518753,Azure,Nuvem
+itjobs|KCS IT|518753,Databricks,Nuvem
+itjobs|KCS IT|518753,Spark,Engenharia
+itjobs|KCS IT|518753,Git,Engenharia
+itjobs|Integer Consulting|518766,Python,Linguagem
+itjobs|Integer Consulting|518766,SQL,Linguagem
+itjobs|Integer Consulting|518766,Azure,Nuvem
+itjobs|Integer Consulting|518766,Databricks,Nuvem
+itjobs|Integer Consulting|518766,Spark,Engenharia
+itjobs|Adentis|518769,Python,Linguagem
+itjobs|Adentis|518769,SQL,Linguagem
+itjobs|Adentis|518769,AWS,Nuvem
+itjobs|Adentis|518769,MLOps,ML
+itjobs|Integer Consulting|518765,Python,Linguagem
+itjobs|Integer Consulting|518765,SQL,Linguagem
+itjobs|Integer Consulting|518765,SAS,Linguagem
+itjobs|Integer Consulting|518765,Databricks,Nuvem
+itjobs|Integer Consulting|518765,Spark,Engenharia
+itjobs|Integer Consulting|518765,ETL,Engenharia
+itjobs|Neotalent Conclusion|518233,AWS,Nuvem
+itjobs|Neotalent Conclusion|518233,Azure,Nuvem
+itjobs|Neotalent Conclusion|518233,GCP,Nuvem
+itjobs|Neotalent Conclusion|518233,ETL,Engenharia
+itjobs|Dellent|517843,Python,Linguagem
+itjobs|Dellent|517843,SQL,Linguagem
+itjobs|Dellent|517843,AWS,Nuvem
+itjobs|Dellent|517843,Azure,Nuvem
+itjobs|Dellent|517843,GCP,Nuvem
+itjobs|Dellent|517843,Snowflake,Nuvem
+itjobs|Dellent|517843,Airflow,Engenharia
+itjobs|Dellent|517843,dbt,Engenharia
+itjobs|Dellent|517843,Git,Engenharia
+itjobs|GuiSoft|518733,Python,Linguagem
+itjobs|GuiSoft|518733,SQL,Linguagem
+itjobs|GuiSoft|518733,JavaScript,Linguagem
+itjobs|GuiSoft|518733,C#,Linguagem
+itjobs|GuiSoft|518733,Docker,Engenharia
+itjobs|GuiSoft|518733,Git,Engenharia
+itjobs|GuiSoft|518733,NLP,ML
+itjobs|GuiSoft|518733,LLM,ML
+itjobs|KCS IT|518434,Python,Linguagem
+itjobs|KCS IT|518434,SQL,Linguagem
+itjobs|KCS IT|518434,Spark,Engenharia
+itjobs|KCS IT|518434,Kafka,Engenharia
+itjobs|KCS IT|518434,Hadoop,Engenharia
+itjobs|KCS IT|518434,Git,Engenharia
+itjobs|Frimarc - Indústria e Comércio|518729,Python,Linguagem
+itjobs|Frimarc - Indústria e Comércio|518729,SQL,Linguagem
+itjobs|Frimarc - Indústria e Comércio|518729,TensorFlow,ML
+itjobs|Frimarc - Indústria e Comércio|518729,PyTorch,ML
+itjobs|Frimarc - Indústria e Comércio|518729,scikit-learn,ML
+itjobs|Frimarc - Indústria e Comércio|518729,LLM,ML
+itjobs|Olisipo|517764,Python,Linguagem
+itjobs|Olisipo|517764,Java,Linguagem
+itjobs|Olisipo|517764,AWS,Nuvem
+itjobs|Olisipo|517764,Azure,Nuvem
+itjobs|Olisipo|517764,GCP,Nuvem
+itjobs|Olisipo|517764,Docker,Engenharia
+itjobs|Olisipo|517764,Git,Engenharia
+itjobs|Olisipo|517764,LLM,ML
+itjobs|Dellent|517842,SQL,Linguagem
+itjobs|Dellent|517842,Power BI,BI
+itjobs|Dellent|517842,Azure,Nuvem
+itjobs|Dellent|517842,Databricks,Nuvem
+itjobs|Dellent|517842,Spark,Engenharia
+itjobs|Dellent|517842,dbt,Engenharia
+itjobs|KCS IT|518439,Python,Linguagem
+itjobs|KCS IT|518439,AWS,Nuvem
+itjobs|KCS IT|518439,Azure,Nuvem
+itjobs|KCS IT|518439,GCP,Nuvem
+itjobs|KCS IT|518439,TensorFlow,ML
+itjobs|KCS IT|518439,PyTorch,ML
+itjobs|KCS IT|518439,NLP,ML
+itjobs|KCS IT|518439,MLOps,ML
+itjobs|KCS IT|518439,LLM,ML
+itjobs|Neotalent Conclusion|517684,Python,Linguagem
+itjobs|Neotalent Conclusion|517684,TensorFlow,ML
+itjobs|Neotalent Conclusion|517684,PyTorch,ML
+itjobs|Neotalent Conclusion|517684,scikit-learn,ML
+itjobs|Neotalent Conclusion|517684,NLP,ML
+itjobs|Neotalent Conclusion|517684,Computer Vision,ML
+itjobs|KCS IT|518586,Python,Linguagem
+itjobs|KCS IT|518586,SQL,Linguagem
+itjobs|KCS IT|518586,Power BI,BI
+itjobs|KCS IT|518586,Tableau,BI
+itjobs|KCS IT|518586,Looker,BI
+itjobs|KCS IT|518586,Excel,BI
+itjobs|KCS IT|518586,Databricks,Nuvem
+itjobs|KCS IT|518586,Snowflake,Nuvem
+itjobs|KCS IT|518586,Airflow,Engenharia
+itjobs|KCS IT|518586,dbt,Engenharia
+itjobs|KCS IT|518586,ETL,Engenharia
+itjobs|ITDS Portugal|517894,Qlik,BI
+itjobs|ITDS Portugal|517894,Kafka,Engenharia
+itjobs|Neotalent Conclusion|517545,Python,Linguagem
+itjobs|Neotalent Conclusion|517545,Excel,BI
+itjobs|LBC - Leadership Business Consulting|518538,Python,Linguagem
+itjobs|LBC - Leadership Business Consulting|518538,JavaScript,Linguagem
+itjobs|ITDS Portugal|518542,Python,Linguagem
+itjobs|ITDS Portugal|518542,SQL,Linguagem
+itjobs|LBC - Leadership Business Consulting|518540,MLOps,ML
+itjobs|LBC - Leadership Business Consulting|518540,LLM,ML
+itjobs|LBC - Leadership Business Consulting|518541,Python,Linguagem
+itjobs|LBC - Leadership Business Consulting|518541,Azure,Nuvem
+itjobs|LBC - Leadership Business Consulting|518541,Docker,Engenharia
+itjobs|LBC - Leadership Business Consulting|518541,Kubernetes,Engenharia
+itjobs|LBC - Leadership Business Consulting|518541,Git,Engenharia
+itjobs|LBC - Leadership Business Consulting|518541,NLP,ML
+itjobs|LBC - Leadership Business Consulting|518541,MLOps,ML
+itjobs|LBC - Leadership Business Consulting|518541,LLM,ML
+itjobs|ITDS Portugal|518133,Python,Linguagem
+itjobs|ITDS Portugal|518133,JavaScript,Linguagem
+itjobs|ITDS Portugal|518133,AWS,Nuvem
+itjobs|ITDS Portugal|518133,GCP,Nuvem
+itjobs|ITDS Portugal|518133,Docker,Engenharia
+itjobs|ITDS Portugal|518133,Kubernetes,Engenharia
+itjobs|ITDS Portugal|518133,Terraform,Engenharia
+itjobs|ITDS Portugal|518133,MLOps,ML
+itjobs|ITDS Portugal|518133,LLM,ML
+itjobs|KCS IT|518422,Python,Linguagem
+itjobs|KCS IT|518422,SQL,Linguagem
+itjobs|KCS IT|518422,Azure,Nuvem
+itjobs|KCS IT|518422,Databricks,Nuvem
+itjobs|KCS IT|518422,Spark,Engenharia
+itjobs|KCS IT|518422,ETL,Engenharia
+itjobs|KCS IT|518422,Git,Engenharia
+itjobs|KCS IT|518422,SQL Server,Base de dados
+itjobs|Olisipo|517450,Python,Linguagem
+itjobs|Olisipo|517450,SQL,Linguagem
+itjobs|Olisipo|517450,AWS,Nuvem
+itjobs|Olisipo|517450,Azure,Nuvem
+itjobs|Olisipo|517450,GCP,Nuvem
+itjobs|Olisipo|517450,Spark,Engenharia
+itjobs|Olisipo|517450,ETL,Engenharia
+itjobs|Olisipo|517450,Git,Engenharia
+itjobs|Bee Engineering|518290,SQL,Linguagem
+itjobs|Dellent|518482,Python,Linguagem
+itjobs|Dellent|518482,SQL,Linguagem
+itjobs|Dellent|518482,Power BI,BI
+itjobs|Dellent|518482,AWS,Nuvem
+itjobs|Dellent|518482,Azure,Nuvem
+itjobs|Dellent|518482,GCP,Nuvem
+itjobs|Dellent|518482,dbt,Engenharia
+itjobs|Dellent|518482,ETL,Engenharia
+itjobs|ITDS Portugal|518490,Python,Linguagem
+itjobs|ITDS Portugal|518490,SQL,Linguagem
+itjobs|ITDS Portugal|518490,Power BI,BI
+itjobs|ITDS Portugal|518490,AWS,Nuvem
+itjobs|ITDS Portugal|518490,Azure,Nuvem
+itjobs|ITDS Portugal|518490,GCP,Nuvem
+itjobs|ITDS Portugal|518490,Snowflake,Nuvem
+itjobs|ITDS Portugal|518490,dbt,Engenharia
+itjobs|ITDS Portugal|518490,ETL,Engenharia
+smartrecruiters|boschgroup|744000160171804,Python,Linguagem
+smartrecruiters|boschgroup|744000160171804,MATLAB,Linguagem
+smartrecruiters|boschgroup|744000160171804,Excel,BI
+smartrecruiters|boschgroup|744000159923639,Python,Linguagem
+smartrecruiters|boschgroup|744000159923639,SQL,Linguagem
+smartrecruiters|boschgroup|744000159923639,Databricks,Nuvem
+smartrecruiters|boschgroup|744000159923639,Git,Engenharia
+smartrecruiters|boschgroup|744000159923639,TensorFlow,ML
+smartrecruiters|boschgroup|744000159923639,PyTorch,ML
+smartrecruiters|boschgroup|744000159923639,scikit-learn,ML
+smartrecruiters|boschgroup|744000159923639,MLOps,ML
+itjobs|Mind Source|518847,SQL,Linguagem
+itjobs|Mind Source|518847,SAS,Linguagem
+itjobs|Mind Source|518847,ETL,Engenharia
+itjobs|Mind Source|518847,SQL Server,Base de dados
+itjobs|Mind Source|518847,Oracle,Base de dados
+itjobs|Integer Consulting|518841,Python,Linguagem
+itjobs|Integer Consulting|518841,SQL,Linguagem
+itjobs|Integer Consulting|518841,Azure,Nuvem
+itjobs|Integer Consulting|518841,Databricks,Nuvem
+itjobs|Integer Consulting|518841,Snowflake,Nuvem
+itjobs|Integer Consulting|518841,Spark,Engenharia
+itjobs|Integer Consulting|518841,dbt,Engenharia
+itjobs|ITDS Portugal|517918,SQL,Linguagem
+smartrecruiters|Inetum2|744000160224609,Python,Linguagem
+smartrecruiters|Inetum2|744000160224609,Power BI,BI
+smartrecruiters|Inetum2|744000160224609,Spark,Engenharia
+smartrecruiters|Inetum2|744000160224609,ETL,Engenharia
+smartrecruiters|boschgroup|744000160598089,Python,Linguagem
+smartrecruiters|boschgroup|744000160598089,SQL,Linguagem
+smartrecruiters|boschgroup|744000160598089,Azure,Nuvem
+smartrecruiters|boschgroup|744000160598089,Databricks,Nuvem
+smartrecruiters|boschgroup|744000160598089,Spark,Engenharia
+itjobs|Integer Consulting|518893,Databricks,Nuvem
+itjobs|Integer Consulting|518893,Spark,Engenharia
+itjobs|WAY - Ecommerce Agency|518886,JavaScript,Linguagem
+itjobs|WAY - Ecommerce Agency|518886,LLM,ML
+itjobs|Growin - Know to grow|518876,Python,Linguagem
+itjobs|Growin - Know to grow|518876,Spark,Engenharia
+itjobs|GRiT Solutions|518702,Python,Linguagem
+itjobs|GRiT Solutions|518702,SQL,Linguagem
+itjobs|GRiT Solutions|518702,SAS,Linguagem
+itjobs|GRiT Solutions|518702,Databricks,Nuvem
+itjobs|GRiT Solutions|518702,Spark,Engenharia
+itjobs|GRiT Solutions|518702,ETL,Engenharia
+itjobs|ITDS Portugal|518132,Python,Linguagem
+itjobs|ITDS Portugal|518132,JavaScript,Linguagem
+itjobs|ITDS Portugal|518132,AWS,Nuvem
+itjobs|ITDS Portugal|518132,GCP,Nuvem
+itjobs|ITDS Portugal|518132,Airflow,Engenharia
+itjobs|ITDS Portugal|518132,Docker,Engenharia
+itjobs|ITDS Portugal|518132,Kubernetes,Engenharia
+itjobs|ITDS Portugal|518132,Terraform,Engenharia
+itjobs|ITDS Portugal|518132,Git,Engenharia
+itjobs|ITDS Portugal|518132,MLOps,ML
+itjobs|ITDS Portugal|518132,LLM,ML
+itjobs|GRiT Solutions|518710,Python,Linguagem
+itjobs|GRiT Solutions|518710,SQL,Linguagem
+itjobs|GRiT Solutions|518710,Power BI,BI
+itjobs|GRiT Solutions|518710,AWS,Nuvem
+itjobs|GRiT Solutions|518710,Spark,Engenharia
+itjobs|GRiT Solutions|518710,dbt,Engenharia
+itjobs|GRiT Solutions|518710,ETL,Engenharia
+itjobs|Dellent|518160,SQL,Linguagem
+itjobs|Dellent|518160,Power BI,BI
+itjobs|Dellent|518160,Tableau,BI
+itjobs|YellowIpe|518452,Power BI,BI
+smartrecruiters|Inetum2|744000160879956,Python,Linguagem
+smartrecruiters|Inetum2|744000160879956,SQL,Linguagem
+smartrecruiters|Inetum2|744000160879956,SAS,Linguagem
+smartrecruiters|Inetum2|744000160879956,Excel,BI
+smartrecruiters|Inetum2|744000160879956,Spark,Engenharia
+smartrecruiters|Inetum2|744000160879956,ETL,Engenharia
+smartrecruiters|devoteam|744000160659820,Python,Linguagem
+smartrecruiters|devoteam|744000160659820,SQL,Linguagem
+smartrecruiters|devoteam|744000160659820,AWS,Nuvem
+smartrecruiters|devoteam|744000160659820,Azure,Nuvem
+smartrecruiters|devoteam|744000160659820,GCP,Nuvem
+smartrecruiters|devoteam|744000160659820,Spark,Engenharia
+smartrecruiters|devoteam|744000160659820,Docker,Engenharia
+smartrecruiters|devoteam|744000160659820,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000160659820,TensorFlow,ML
+smartrecruiters|devoteam|744000160659820,PyTorch,ML
+smartrecruiters|devoteam|744000160659820,scikit-learn,ML
+smartrecruiters|devoteam|744000160659820,MLOps,ML
+smartrecruiters|continental|744000160831059,SQL,Linguagem
+smartrecruiters|continental|744000160831059,Java,Linguagem
+smartrecruiters|continental|744000160831059,Spark,Engenharia
+smartrecruiters|continental|744000160831059,Kafka,Engenharia
+smartrecruiters|continental|744000160831059,Git,Engenharia
+smartrecruiters|continental|744000160831059,PostgreSQL,Base de dados
+smartrecruiters|continental|744000160829020,Python,Linguagem
+smartrecruiters|continental|744000160829020,SQL,Linguagem
+smartrecruiters|continental|744000160829020,Databricks,Nuvem
+smartrecruiters|continental|744000160829020,Spark,Engenharia
+smartrecruiters|continental|744000160829020,Airflow,Engenharia
+smartrecruiters|continental|744000160829020,Kafka,Engenharia
+smartrecruiters|continental|744000160829020,dbt,Engenharia
+smartrecruiters|continental|744000160829020,Hadoop,Engenharia
+smartrecruiters|continental|744000160829020,MLOps,ML
+itjobs|GRiT Solutions|518825,Python,Linguagem
+itjobs|GRiT Solutions|518825,Scala,Linguagem
+itjobs|GRiT Solutions|518825,AWS,Nuvem
+itjobs|GRiT Solutions|518825,Azure,Nuvem
+itjobs|GRiT Solutions|518825,GCP,Nuvem
+itjobs|GRiT Solutions|518825,Docker,Engenharia
+itjobs|GRiT Solutions|518825,NLP,ML
+itjobs|GRiT Solutions|518825,LLM,ML
+itjobs|GRiT Solutions|518825,PostgreSQL,Base de dados
+itjobs|GRiT Solutions|518825,Elasticsearch,Base de dados
+itjobs|ITDS Portugal|518097,SQL,Linguagem
+itjobs|GRiT Solutions|518881,SQL,Linguagem
+itjobs|YellowIpe|518564,Python,Linguagem
+itjobs|YellowIpe|518564,SQL,Linguagem
+itjobs|YellowIpe|518564,R,Linguagem
+itjobs|YellowIpe|518564,AWS,Nuvem
+itjobs|YellowIpe|518564,Azure,Nuvem
+itjobs|YellowIpe|518564,GCP,Nuvem
+itjobs|YellowIpe|518564,Spark,Engenharia
+itjobs|YellowIpe|518564,Hadoop,Engenharia
+itjobs|YellowIpe|518564,TensorFlow,ML
+itjobs|YellowIpe|518564,PyTorch,ML
+itjobs|YellowIpe|518564,scikit-learn,ML
+itjobs|YellowIpe|518564,Oracle,Base de dados
+itjobs|Fyld|518900,Python,Linguagem
+itjobs|Fyld|518900,SQL,Linguagem
+itjobs|Fyld|518900,AWS,Nuvem
+itjobs|Fyld|518900,Spark,Engenharia
+itjobs|Fyld|518900,Airflow,Engenharia
+itjobs|Fyld|518900,ETL,Engenharia
+itjobs|Fyld|518900,Git,Engenharia
+itjobs|IT House - Global Business Solutions|518919,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|518919,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|518919,Terraform,Engenharia
+itjobs|Visual Thinking|518883,Python,Linguagem
+itjobs|Visual Thinking|518883,Docker,Engenharia
+itjobs|Visual Thinking|518883,Git,Engenharia
+itjobs|Visual Thinking|518883,TensorFlow,ML
+itjobs|Visual Thinking|518883,PyTorch,ML
+itjobs|Visual Thinking|518883,scikit-learn,ML
+itjobs|Visual Thinking|518883,NLP,ML
+smartrecruiters|Inetum2|744000160934939,SQL,Linguagem
+smartrecruiters|Inetum2|744000160934939,Qlik,BI
+smartrecruiters|Inetum2|744000160934939,ETL,Engenharia
+smartrecruiters|Inetum2|744000160934259,SQL,Linguagem
+smartrecruiters|Inetum2|744000160934259,Qlik,BI
+smartrecruiters|Inetum2|744000160934259,ETL,Engenharia
+smartrecruiters|Inetum2|744000160934179,SQL,Linguagem
+smartrecruiters|Inetum2|744000160934179,Qlik,BI
+smartrecruiters|Inetum2|744000160934179,ETL,Engenharia
+smartrecruiters|Inetum2|744000160894616,Python,Linguagem
+smartrecruiters|Inetum2|744000160894616,SQL,Linguagem
+smartrecruiters|Inetum2|744000160894616,Power BI,BI
+smartrecruiters|Inetum2|744000160894616,Tableau,BI
+smartrecruiters|Inetum2|744000160894616,Excel,BI
+smartrecruiters|Inetum2|744000160894616,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000160947994,Python,Linguagem
+smartrecruiters|natixisinportugal|744000160947994,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000160947994,GCP,Nuvem
+smartrecruiters|natixisinportugal|744000160947994,Snowflake,Nuvem
+smartrecruiters|natixisinportugal|744000160947994,Airflow,Engenharia
+smartrecruiters|natixisinportugal|744000160947994,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000160947994,Git,Engenharia
+itjobs|SDG Group|518925,SQL,Linguagem
+itjobs|SDG Group|518925,Azure,Nuvem
+itjobs|SDG Group|518925,Snowflake,Nuvem
+itjobs|SDG Group|518925,dbt,Engenharia
+itjobs|SDG Group|518925,ETL,Engenharia
+itjobs|Voltface|518904,Python,Linguagem
+itjobs|Voltface|518904,LLM,ML
+itjobs|YellowIpe|518849,Python,Linguagem
+itjobs|YellowIpe|518849,SQL,Linguagem
+itjobs|YellowIpe|518849,Snowflake,Nuvem
+itjobs|Neotalent Conclusion|518623,GCP,Nuvem
+itjobs|Neotalent Conclusion|518623,Spark,Engenharia
+itjobs|Neotalent Conclusion|518623,Kafka,Engenharia
+itjobs|Neotalent Conclusion|518623,ETL,Engenharia
+itjobs|Neotalent Conclusion|518623,Hadoop,Engenharia
+smartrecruiters|natixisinportugal|744000161300940,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000161300940,Power BI,BI
+smartrecruiters|natixisinportugal|744000161300940,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000161300940,Oracle,Base de dados
+smartrecruiters|boschgroup|744000161120249,Python,Linguagem
+smartrecruiters|boschgroup|744000161120249,SQL,Linguagem
+smartrecruiters|boschgroup|744000161120249,Azure,Nuvem
+smartrecruiters|boschgroup|744000161120249,Databricks,Nuvem
+smartrecruiters|boschgroup|744000161120249,Spark,Engenharia
+smartrecruiters|boschgroup|744000161120249,Kafka,Engenharia
+smartrecruiters|boschgroup|744000161120249,Terraform,Engenharia
+smartrecruiters|boschgroup|744000161120249,Git,Engenharia
+itjobs|Integer Consulting|519229,Python,Linguagem
+itjobs|Integer Consulting|519229,Scala,Linguagem
+itjobs|Integer Consulting|519229,Java,Linguagem
+itjobs|Integer Consulting|519229,JavaScript,Linguagem
+itjobs|Integer Consulting|519229,AWS,Nuvem
+itjobs|Integer Consulting|519229,Spark,Engenharia
+itjobs|Integer Consulting|519229,Hadoop,Engenharia
+itjobs|Integer Consulting|519229,Terraform,Engenharia
+itjobs|GRiT Solutions|518857,Python,Linguagem
+itjobs|GRiT Solutions|518857,SQL,Linguagem
+itjobs|GRiT Solutions|518857,Azure,Nuvem
+itjobs|GRiT Solutions|518857,Databricks,Nuvem
+itjobs|GRiT Solutions|518857,Spark,Engenharia
+itjobs|GRiT Solutions|518857,ETL,Engenharia
+itjobs|GRiT Solutions|518857,Git,Engenharia
+itjobs|ITDS Portugal|518197,SQL,Linguagem
+itjobs|ITDS Portugal|518197,Power BI,BI
+itjobs|Neotalent Conclusion|518921,Python,Linguagem
+itjobs|Neotalent Conclusion|518921,TensorFlow,ML
+itjobs|Neotalent Conclusion|518921,PyTorch,ML
+itjobs|Neotalent Conclusion|518921,scikit-learn,ML
+itjobs|Neotalent Conclusion|518921,NLP,ML
+itjobs|Neotalent Conclusion|518921,Computer Vision,ML
+itjobs|ITDS Portugal|518264,Power BI,BI
+itjobs|FYRE|518924,Python,Linguagem
+itjobs|FYRE|518924,SQL,Linguagem
+itjobs|FYRE|518924,GCP,Nuvem
+itjobs|FYRE|518924,dbt,Engenharia
+itjobs|Smollan Portugal|518922,Python,Linguagem
+itjobs|Smollan Portugal|518922,SQL,Linguagem
+itjobs|Smollan Portugal|518922,Power BI,BI
+itjobs|Smollan Portugal|518922,Azure,Nuvem
+itjobs|Smollan Portugal|518922,ETL,Engenharia
+itjobs|ITDS Portugal|518120,JavaScript,Linguagem
+itjobs|KCS IT|518916,Python,Linguagem
+itjobs|KCS IT|518916,SQL,Linguagem
+itjobs|KCS IT|518916,Azure,Nuvem
+itjobs|KCS IT|518916,Kafka,Engenharia
+itjobs|KCS IT|518916,Kubernetes,Engenharia
+itjobs|KCS IT|518916,Terraform,Engenharia
+itjobs|KCS IT|518916,PostgreSQL,Base de dados
+itjobs|KCS IT|518916,MongoDB,Base de dados
+smartrecruiters|Inetum2|744000161457829,SQL,Linguagem
+smartrecruiters|Inetum2|744000161457829,ETL,Engenharia
+smartrecruiters|Inetum2|744000161457829,Git,Engenharia
+itjobs|IT House - Global Business Solutions|519247,Excel,BI
+itjobs|IT House - Global Business Solutions|519247,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|519247,LLM,ML
+itjobs|agap2IT|519252,Python,Linguagem
+itjobs|agap2IT|519252,SQL,Linguagem
+itjobs|agap2IT|519252,Scala,Linguagem
+itjobs|agap2IT|519252,Java,Linguagem
+itjobs|agap2IT|519252,AWS,Nuvem
+itjobs|agap2IT|519252,Azure,Nuvem
+itjobs|agap2IT|519252,GCP,Nuvem
+itjobs|agap2IT|519252,Databricks,Nuvem
+itjobs|agap2IT|519252,Spark,Engenharia
+itjobs|agap2IT|519252,ETL,Engenharia
+itjobs|agap2IT|519252,Hadoop,Engenharia
+itjobs|Mind Source|519232,Python,Linguagem
+itjobs|Mind Source|519232,SAS,Linguagem
+itjobs|Mind Source|519232,Power BI,BI
+itjobs|Mind Source|519232,Azure,Nuvem
+itjobs|Mind Source|519232,Databricks,Nuvem
+smartrecruiters|boschgroup|744000161544969,LLM,ML
+itjobs|YellowIpe|519190,Python,Linguagem
+itjobs|YellowIpe|519190,SQL,Linguagem
+itjobs|YellowIpe|519190,AWS,Nuvem
+itjobs|YellowIpe|519190,Azure,Nuvem
+itjobs|YellowIpe|519190,Databricks,Nuvem
+itjobs|YellowIpe|519190,Snowflake,Nuvem
+itjobs|YellowIpe|519190,Spark,Engenharia
+itjobs|YellowIpe|519190,ETL,Engenharia
+itjobs|YellowIpe|519190,Git,Engenharia
+itjobs|Dellent|518374,Python,Linguagem
+itjobs|Dellent|518374,SQL,Linguagem
+itjobs|Dellent|518374,Git,Engenharia
+itjobs|Dellent|518374,Oracle,Base de dados
+itjobs|IT House - Global Business Solutions|519246,Python,Linguagem
+itjobs|IT House - Global Business Solutions|519246,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|519246,AWS,Nuvem
+itjobs|IT House - Global Business Solutions|519246,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|519246,GCP,Nuvem
+itjobs|IT House - Global Business Solutions|519246,Snowflake,Nuvem
+itjobs|IT House - Global Business Solutions|519246,Airflow,Engenharia
+itjobs|IT House - Global Business Solutions|519246,dbt,Engenharia
+itjobs|IT House - Global Business Solutions|519246,ETL,Engenharia
+itjobs|IT House - Global Business Solutions|519246,Git,Engenharia
+itjobs|Dellent|518376,SQL,Linguagem
+itjobs|Growin - Know to grow|519285,Python,Linguagem
+itjobs|Growin - Know to grow|519285,SQL,Linguagem
+itjobs|Growin - Know to grow|519285,Java,Linguagem
+itjobs|Growin - Know to grow|519285,JavaScript,Linguagem
+itjobs|Growin - Know to grow|519285,AWS,Nuvem
+itjobs|Growin - Know to grow|519285,Azure,Nuvem
+itjobs|Growin - Know to grow|519285,Spark,Engenharia
+itjobs|Growin - Know to grow|519285,ETL,Engenharia
+itjobs|Growin - Know to grow|519285,Hadoop,Engenharia
+itjobs|GRiT Solutions|519150,Python,Linguagem
+itjobs|GRiT Solutions|519150,SQL,Linguagem
+itjobs|GRiT Solutions|519150,Power BI,BI
+itjobs|GRiT Solutions|519150,Azure,Nuvem
+itjobs|GRiT Solutions|519150,Databricks,Nuvem
+itjobs|GRiT Solutions|519150,Spark,Engenharia
+itjobs|GRiT Solutions|519150,ETL,Engenharia
+itjobs|GRiT Solutions|519150,Terraform,Engenharia
+itjobs|Integer Consulting|519257,Python,Linguagem
+itjobs|Integer Consulting|519257,SQL,Linguagem
+itjobs|Integer Consulting|519257,Scala,Linguagem
+itjobs|Integer Consulting|519257,Java,Linguagem
+itjobs|Integer Consulting|519257,JavaScript,Linguagem
+itjobs|Integer Consulting|519257,AWS,Nuvem
+itjobs|Integer Consulting|519257,Spark,Engenharia
+itjobs|Integer Consulting|519257,Hadoop,Engenharia
+itjobs|Integer Consulting|519257,Terraform,Engenharia
+itjobs|Neotalent Conclusion|518880,Python,Linguagem
+itjobs|Neotalent Conclusion|518880,SQL,Linguagem
+itjobs|Neotalent Conclusion|518880,AWS,Nuvem
+itjobs|Neotalent Conclusion|518880,Azure,Nuvem
+itjobs|Neotalent Conclusion|518880,GCP,Nuvem
+itjobs|Neotalent Conclusion|518880,Databricks,Nuvem
+itjobs|Neotalent Conclusion|518880,Spark,Engenharia
+itjobs|Neotalent Conclusion|518880,Hadoop,Engenharia
+itjobs|Neotalent Conclusion|518880,Git,Engenharia
+itjobs|Dellent|518369,SQL,Linguagem
+smartrecruiters|Inetum2|744000162095608,Python,Linguagem
+smartrecruiters|Inetum2|744000162095608,SQL,Linguagem
+smartrecruiters|Inetum2|744000162095608,Power BI,BI
+smartrecruiters|Inetum2|744000162095608,Tableau,BI
+smartrecruiters|Inetum2|744000162095608,Excel,BI
+smartrecruiters|Inetum2|744000162095608,ETL,Engenharia
+smartrecruiters|Inetum2|744000162066776,Computer Vision,ML
+smartrecruiters|Inetum2|744000162066776,LLM,ML
+smartrecruiters|Inetum2|744000162048136,SQL,Linguagem
+smartrecruiters|Inetum2|744000162048136,Azure,Nuvem
+smartrecruiters|boschgroup|744000162089779,SQL,Linguagem
+smartrecruiters|boschgroup|744000162089779,R,Linguagem
+smartrecruiters|boschgroup|744000162089779,Excel,BI
+itjobs|ITDS Portugal|518365,Python,Linguagem
+itjobs|ITDS Portugal|518365,SQL,Linguagem
+itjobs|ITDS Portugal|518365,ETL,Engenharia
+itjobs|Dellent|518473,Python,Linguagem
+itjobs|Dellent|518473,SQL,Linguagem
+itjobs|Dellent|518473,ETL,Engenharia
+smartrecruiters|devoteam|744000162310399,SAS,Linguagem
+itjobs|Devoteam|519340,Python,Linguagem
+itjobs|Devoteam|519340,SQL,Linguagem
+itjobs|Devoteam|519340,Power BI,BI
+itjobs|Devoteam|519340,Excel,BI
+itjobs|Devoteam|519340,Azure,Nuvem
+itjobs|Neotalent Conclusion|519134,C#,Linguagem
+itjobs|Neotalent Conclusion|519134,AWS,Nuvem
+itjobs|Neotalent Conclusion|519134,Azure,Nuvem
+itjobs|Neotalent Conclusion|519134,LLM,ML
+itjobs|Feel Group|519314,Python,Linguagem
+itjobs|Feel Group|519314,TensorFlow,ML
+itjobs|Feel Group|519314,PyTorch,ML
+itjobs|Feel Group|519314,scikit-learn,ML
+itjobs|Feel Group|519314,NLP,ML
+itjobs|ITDS Portugal|518410,SQL,Linguagem
+itjobs|ITDS Portugal|518410,Oracle,Base de dados
+smartrecruiters|Inetum2|744000162332704,SQL,Linguagem
+smartrecruiters|Inetum2|744000162332704,Qlik,BI
+smartrecruiters|Inetum2|744000162332704,ETL,Engenharia
+smartrecruiters|boschgroup|744000162320607,Python,Linguagem
+smartrecruiters|boschgroup|744000162320607,TensorFlow,ML
+smartrecruiters|boschgroup|744000162320607,PyTorch,ML
+smartrecruiters|boschgroup|744000162320607,scikit-learn,ML
+smartrecruiters|boschgroup|744000162320607,MLOps,ML
+smartrecruiters|boschgroup|744000162320607,LLM,ML
+itjobs|Adentis|519441,Python,Linguagem
+itjobs|Adentis|519441,SQL,Linguagem
+itjobs|Adentis|519441,AWS,Nuvem
+itjobs|Adentis|519441,MLOps,ML
+itjobs|IT House - Global Business Solutions|519364,Python,Linguagem
+itjobs|IT House - Global Business Solutions|519364,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|519364,AWS,Nuvem
+itjobs|IT House - Global Business Solutions|519364,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|519364,Snowflake,Nuvem
+itjobs|IT House - Global Business Solutions|519364,ETL,Engenharia
+itjobs|IT House - Global Business Solutions|519364,Git,Engenharia
+smartrecruiters|boschgroup|744000162580409,Python,Linguagem
+smartrecruiters|boschgroup|744000162580409,SQL,Linguagem
+smartrecruiters|boschgroup|744000162580409,Databricks,Nuvem
+smartrecruiters|devoteam|744000162689489,SQL,Linguagem
+itjobs|agap2IT|519495,Python,Linguagem
+itjobs|agap2IT|519495,SQL,Linguagem
+itjobs|agap2IT|519495,TensorFlow,ML
+itjobs|agap2IT|519495,PyTorch,ML
+itjobs|ZIM Solutions|519484,Python,Linguagem
+itjobs|ZIM Solutions|519484,SQL,Linguagem
+itjobs|ZIM Solutions|519484,ETL,Engenharia
+itjobs|ZIM Solutions|519484,LLM,ML
+itjobs|KWAN|519460,Python,Linguagem
+itjobs|KWAN|519460,SQL,Linguagem
+itjobs|KWAN|519460,Azure,Nuvem
+itjobs|KWAN|519460,Snowflake,Nuvem
+itjobs|KWAN|519460,Git,Engenharia
+itjobs|KWAN|519460,LLM,ML
+itjobs|Integer Consulting|519323,Python,Linguagem
+itjobs|Integer Consulting|519323,SQL,Linguagem
+itjobs|Integer Consulting|519323,Azure,Nuvem
+itjobs|Integer Consulting|519323,Databricks,Nuvem
+itjobs|Integer Consulting|519323,Spark,Engenharia
+itjobs|Integer Consulting|519323,Terraform,Engenharia
+itjobs|Integer Consulting|519323,Git,Engenharia
+itjobs|ITDS Portugal|518570,SQL,Linguagem
+itjobs|ITDS Portugal|518570,Excel,BI
+itjobs|IT House - Global Business Solutions|519360,Python,Linguagem
+itjobs|IT House - Global Business Solutions|519360,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|519360,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|519360,Git,Engenharia
+smartrecruiters|devoteam|744000162753320,Python,Linguagem
+smartrecruiters|devoteam|744000162753320,SQL,Linguagem
+smartrecruiters|devoteam|744000162753320,AWS,Nuvem
+smartrecruiters|devoteam|744000162753320,Azure,Nuvem
+smartrecruiters|devoteam|744000162753320,GCP,Nuvem
+smartrecruiters|devoteam|744000162753320,MLOps,ML
+smartrecruiters|natixisinportugal|744000163250790,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000163250790,Oracle,Base de dados
+smartrecruiters|natixisinportugal|744000163248294,Python,Linguagem
+smartrecruiters|natixisinportugal|744000163248294,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000163248294,Power BI,BI
+smartrecruiters|natixisinportugal|744000163248294,GCP,Nuvem
+smartrecruiters|natixisinportugal|744000163248294,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000163179261,Python,Linguagem
+smartrecruiters|natixisinportugal|744000163179261,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000163179261,Power BI,BI
+smartrecruiters|natixisinportugal|744000163179261,GCP,Nuvem
+smartrecruiters|natixisinportugal|744000163179261,dbt,Engenharia
+smartrecruiters|natixisinportugal|744000163179261,ETL,Engenharia
+smartrecruiters|natixisinportugal|744000163179261,Git,Engenharia
+smartrecruiters|natixisinportugal|744000163179261,LLM,ML
+smartrecruiters|boschgroup|744000163226180,Git,Engenharia
+smartrecruiters|devoteam|744000163236781,Python,Linguagem
+smartrecruiters|devoteam|744000163236781,MLOps,ML
+smartrecruiters|devoteam|744000163236781,LLM,ML
+itjobs|Yonderland|519584,Python,Linguagem
+itjobs|Yonderland|519584,SQL,Linguagem
+itjobs|Yonderland|519584,Power BI,BI
+itjobs|Yonderland|519584,AWS,Nuvem
+itjobs|Yonderland|519584,Snowflake,Nuvem
+itjobs|Yonderland|519584,Spark,Engenharia
+itjobs|Yonderland|519584,Airflow,Engenharia
+itjobs|Yonderland|519584,Kafka,Engenharia
+itjobs|Yonderland|519584,dbt,Engenharia
+itjobs|Yonderland|519584,Terraform,Engenharia
+itjobs|Yonderland|519584,Git,Engenharia
+itjobs|Integer Consulting|519434,Python,Linguagem
+itjobs|Integer Consulting|519434,Azure,Nuvem
+itjobs|Integer Consulting|519434,MLOps,ML
+itjobs|Neotalent Conclusion|519311,Python,Linguagem
+itjobs|Neotalent Conclusion|519311,Power BI,BI
+itjobs|Neotalent Conclusion|519311,Spark,Engenharia
+itjobs|Neotalent Conclusion|519311,ETL,Engenharia
+itjobs|Neotalent Conclusion|519201,Python,Linguagem
+itjobs|Neotalent Conclusion|519201,Java,Linguagem
+itjobs|Neotalent Conclusion|519201,C#,Linguagem
+itjobs|Neotalent Conclusion|519201,Azure,Nuvem
+itjobs|Neotalent Conclusion|519201,LLM,ML
+itjobs|Olisipo|518998,AWS,Nuvem
+itjobs|Olisipo|518998,Azure,Nuvem
+itjobs|Olisipo|518998,GCP,Nuvem
+itjobs|Olisipo|518998,MLOps,ML
+itjobs|Olisipo|518998,LLM,ML
+itjobs|ITDS Portugal|518613,Python,Linguagem
+itjobs|ITDS Portugal|518613,SQL,Linguagem
+itjobs|ITDS Portugal|518613,GCP,Nuvem
+itjobs|ITDS Portugal|518613,Airflow,Engenharia
+itjobs|ITDS Portugal|518613,Kafka,Engenharia
+itjobs|ITDS Portugal|518613,ETL,Engenharia
+itjobs|ITDS Portugal|518613,Git,Engenharia
+itjobs|Winprovit - Soluções Inteligentes|519493,Python,Linguagem
+itjobs|Winprovit - Soluções Inteligentes|519493,SQL,Linguagem
+itjobs|Winprovit - Soluções Inteligentes|519493,Power BI,BI
+itjobs|Winprovit - Soluções Inteligentes|519493,Azure,Nuvem
+itjobs|Winprovit - Soluções Inteligentes|519493,Databricks,Nuvem
+itjobs|Winprovit - Soluções Inteligentes|519493,ETL,Engenharia
+itjobs|Winprovit - Soluções Inteligentes|519493,Git,Engenharia
+itjobs|Winprovit - Soluções Inteligentes|519493,SQL Server,Base de dados
+itjobs|Integer Consulting|519372,AWS,Nuvem
+itjobs|IT House - Global Business Solutions|519365,Python,Linguagem
+itjobs|IT House - Global Business Solutions|519365,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|519365,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|519365,Databricks,Nuvem
+itjobs|IT House - Global Business Solutions|519365,Airflow,Engenharia
+itjobs|IT House - Global Business Solutions|519365,Kafka,Engenharia
+itjobs|IT House - Global Business Solutions|519365,Terraform,Engenharia
+itjobs|IT House - Global Business Solutions|519365,Git,Engenharia
+itjobs|ITDS Portugal|518581,SQL,Linguagem
+itjobs|ITDS Portugal|518581,ETL,Engenharia
+itjobs|ITDS Portugal|518581,Git,Engenharia
+smartrecruiters|Inetum2|744000163465739,Python,Linguagem
+smartrecruiters|Inetum2|744000163465739,SQL,Linguagem
+smartrecruiters|Inetum2|744000163465739,Airflow,Engenharia
+smartrecruiters|Inetum2|744000163465739,Git,Engenharia
+itjobs|KCS IT|519634,Python,Linguagem
+itjobs|KCS IT|519634,SQL,Linguagem
+itjobs|KCS IT|519634,Scala,Linguagem
+itjobs|KCS IT|519634,Power BI,BI
+itjobs|KCS IT|519634,Azure,Nuvem
+itjobs|KCS IT|519634,Databricks,Nuvem
+itjobs|KCS IT|519634,Spark,Engenharia
+itjobs|KCS IT|519634,SQL Server,Base de dados
+itjobs|IT House - Global Business Solutions|519464,AWS,Nuvem
+itjobs|IT House - Global Business Solutions|519464,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|519464,GCP,Nuvem
+itjobs|IT House - Global Business Solutions|519464,Databricks,Nuvem
+itjobs|IT House - Global Business Solutions|519464,ETL,Engenharia
+itjobs|Ampers|519614,MLOps,ML
+itjobs|ITDS Portugal|518614,Python,Linguagem
+itjobs|ITDS Portugal|518614,SQL,Linguagem
+itjobs|ITDS Portugal|518614,AWS,Nuvem
+itjobs|ITDS Portugal|518614,Azure,Nuvem
+itjobs|ITDS Portugal|518614,GCP,Nuvem
+itjobs|ITDS Portugal|518614,Databricks,Nuvem
+itjobs|ITDS Portugal|518614,Spark,Engenharia
+itjobs|ITDS Portugal|518614,Airflow,Engenharia
+itjobs|ITDS Portugal|518614,Kafka,Engenharia
+itjobs|ITDS Portugal|518614,Git,Engenharia
+"itjobs|ITSector - Sistemas de Informação, SA|519510",AWS,Nuvem
+"itjobs|ITSector - Sistemas de Informação, SA|519510",Azure,Nuvem
+"itjobs|ITSector - Sistemas de Informação, SA|519510",MLOps,ML
+"itjobs|ITSector - Sistemas de Informação, SA|519510",LLM,ML
+smartrecruiters|Inetum2|744000163700506,Python,Linguagem
+smartrecruiters|Inetum2|744000163700506,SQL,Linguagem
+smartrecruiters|Inetum2|744000163700506,SAS,Linguagem
+smartrecruiters|Inetum2|744000163700506,Power BI,BI
+smartrecruiters|Inetum2|744000163700506,Tableau,BI
+smartrecruiters|Inetum2|744000163700506,Spark,Engenharia
+smartrecruiters|Inetum2|744000163700506,ETL,Engenharia
+itjobs|GRiT Solutions|519422,Python,Linguagem
+itjobs|GRiT Solutions|519422,Power BI,BI
+itjobs|GRiT Solutions|519422,Tableau,BI
+itjobs|GRiT Solutions|519422,Excel,BI
+itjobs|GRiT Solutions|519431,GCP,Nuvem
+itjobs|GRiT Solutions|519431,MLOps,ML
+itjobs|Olisipo|518947,Power BI,BI
+itjobs|GRiT Solutions|519508,Python,Linguagem
+itjobs|GRiT Solutions|519508,AWS,Nuvem
+itjobs|GRiT Solutions|519508,Azure,Nuvem
+itjobs|GRiT Solutions|519508,GCP,Nuvem
+itjobs|GRiT Solutions|519508,Docker,Engenharia
+itjobs|GRiT Solutions|519508,NLP,ML
+itjobs|GRiT Solutions|519508,PostgreSQL,Base de dados
+itjobs|Dellent|518792,Scala,Linguagem
+itjobs|Dellent|518792,Spark,Engenharia
+itjobs|Dellent|518792,Kafka,Engenharia
+itjobs|Dellent|518792,Hadoop,Engenharia
+itjobs|Dellent|518792,Git,Engenharia
+itjobs|GRiT Solutions|519504,SQL,Linguagem
+itjobs|GRiT Solutions|519504,Azure,Nuvem
+itjobs|GRiT Solutions|519504,Databricks,Nuvem
+itjobs|GRiT Solutions|519504,Spark,Engenharia
+itjobs|Aubay|519719,Databricks,Nuvem
+itjobs|Aubay|519719,Spark,Engenharia
+itjobs|Aubay|519719,ETL,Engenharia
+itjobs|YellowIpe|519706,Azure,Nuvem
+itjobs|YellowIpe|519706,Databricks,Nuvem
+itjobs|YellowIpe|519706,LLM,ML
+itjobs|ITDS Portugal|519729,Power BI,BI
+itjobs|Olisipo|519734,Python,Linguagem
+itjobs|Olisipo|519734,SQL,Linguagem
+itjobs|Olisipo|519734,Power BI,BI
+itjobs|Olisipo|519734,Azure,Nuvem
+itjobs|Olisipo|519734,Databricks,Nuvem
+itjobs|Olisipo|519734,Terraform,Engenharia
+itjobs|Integer Consulting|519749,ETL,Engenharia
+itjobs|Dellent|518866,Python,Linguagem
+itjobs|Dellent|518866,SQL,Linguagem
+itjobs|Dellent|518866,Scala,Linguagem
+itjobs|Dellent|518866,Java,Linguagem
+itjobs|Dellent|518866,AWS,Nuvem
+itjobs|Dellent|518866,Kafka,Engenharia
+itjobs|Dellent|518866,Git,Engenharia
+smartrecruiters|Inetum2|744000164340989,Python,Linguagem
+smartrecruiters|Inetum2|744000164340989,SQL,Linguagem
+smartrecruiters|Inetum2|744000164340989,Scala,Linguagem
+smartrecruiters|Inetum2|744000164340989,Java,Linguagem
+smartrecruiters|Inetum2|744000164340989,Power BI,BI
+smartrecruiters|Inetum2|744000164340989,Spark,Engenharia
+smartrecruiters|Inetum2|744000164340989,Kafka,Engenharia
+smartrecruiters|Inetum2|744000164340989,ETL,Engenharia
+smartrecruiters|Inetum2|744000164340989,Hadoop,Engenharia
+smartrecruiters|boschgroup|744000164291879,Python,Linguagem
+smartrecruiters|boschgroup|744000164291879,C++,Linguagem
+smartrecruiters|boschgroup|744000164291879,Git,Engenharia
+smartrecruiters|boschgroup|744000164291879,Computer Vision,ML
+itjobs|SDG Group|519788,Python,Linguagem
+itjobs|SDG Group|519788,SQL,Linguagem
+itjobs|SDG Group|519788,Azure,Nuvem
+itjobs|SDG Group|519788,Databricks,Nuvem
+itjobs|SDG Group|519788,ETL,Engenharia
+itjobs|SDG Group|519788,SQL Server,Base de dados
+itjobs|Ebankit - Omnichannel Innovation|519806,LLM,ML
+itjobs|GRiT Solutions|519842,Python,Linguagem
+itjobs|GRiT Solutions|519842,SQL,Linguagem
+itjobs|GRiT Solutions|519842,Power BI,BI
+itjobs|GRiT Solutions|519842,Azure,Nuvem
+itjobs|GRiT Solutions|519842,Spark,Engenharia
+itjobs|GRiT Solutions|519842,ETL,Engenharia
+itjobs|GRiT Solutions|519842,Docker,Engenharia
+itjobs|GRiT Solutions|519842,Git,Engenharia
+itjobs|GRiT Solutions|519842,SQL Server,Base de dados
+itjobs|Neotalent Conclusion|519598,SQL,Linguagem
+itjobs|Neotalent Conclusion|519598,Azure,Nuvem
+itjobs|Neotalent Conclusion|519598,Databricks,Nuvem
+itjobs|Neotalent Conclusion|519598,Spark,Engenharia
+itjobs|Capgemini Portugal|519778,Python,Linguagem
+itjobs|Capgemini Portugal|519778,Azure,Nuvem
+itjobs|Capgemini Portugal|519778,Spark,Engenharia
+itjobs|Capgemini Portugal|519778,Kafka,Engenharia
+itjobs|Capgemini Portugal|519778,Terraform,Engenharia
+itjobs|Capgemini Portugal|519778,MLOps,ML
+itjobs|Capgemini Portugal|519778,LLM,ML
+itjobs|Olisipo|519158,Python,Linguagem
+itjobs|Olisipo|519158,SQL,Linguagem
+itjobs|Olisipo|519158,Power BI,BI
+itjobs|Olisipo|519158,ETL,Engenharia
+itjobs|Olisipo|519158,SQL Server,Base de dados
+itjobs|ITDS Portugal|518744,SQL,Linguagem
