@@ -21,6 +21,7 @@ from urllib.parse import quote_plus
 
 from database.db import conectar
 from transform.habilidades import extrair
+from transform.localizacao import zona_metropolitana
 
 PASTA = Path(__file__).parent / "dados"
 DESTINO_VAGAS = PASTA / "vagas_pt.csv"
@@ -41,10 +42,29 @@ FILTRO = """
       AND estado_duplicado <> 'duplicada'
 """
 
-CABECALHO_VAGAS = [
+# as colunas que vem do SELECT, pela ordem dele
+COLUNAS_SQL = [
     "chave", "empresa", "titulo", "area", "cidade", "regime",
-    "fonte", "primeira_vez", "ultima_vez", "link_vaga", "link_glassdoor",
+    "fonte", "primeira_vez", "ultima_vez", "link_vaga",
 ]
+
+# as duas calculadas aqui em Python, depois da consulta
+CABECALHO_VAGAS = COLUNAS_SQL + ["zona", "link_glassdoor"]
+
+# Cidades com barra propria no grafico, por terem vagas suficientes sem
+# pertencerem a area metropolitana nenhuma. O valor e o nome da barra, que
+# pode juntar mais de uma cidade.
+ZONAS_PROPRIAS = {
+    "Braga": "Braga",
+    # distrito de Braga, nao e area metropolitana oficial: agrupamento nosso
+    "Vila Nova de Famalicão": "Braga",
+    "Aveiro": "Aveiro",
+}
+
+# "nao disponivel": a informacao falta na origem. O mesmo rotulo na zona e
+# no regime, para o dashboard dizer a mesma coisa da mesma maneira.
+SEM_DADOS = "N/D"
+OUTRA_ZONA = "Outro"
 
 # date() corta a hora das datas. Com a hora atras, o Power BI le a coluna como
 # texto e perde-se o eixo de tempo.
@@ -92,6 +112,37 @@ def glassdoor(empresa):
             + quote_plus(empresa or ""))
 
 
+def zona(cidade):
+    """Agrupa a cidade na zona que aparece no grafico de localizacao.
+
+    Seis valores possiveis: Lisboa, Porto, Braga, Aveiro, Outro e N/D.
+
+    Lisboa e Porto incluem as areas metropolitanas inteiras, porque quem
+    procura emprego no Porto candidata-se em Matosinhos. As restantes cidades
+    juntam-se em "Outro": sozinhas sao barras de uma ou duas vagas, que nao
+    se leem e enchem o grafico.
+
+    Vaga sem cidade fica em N/D, nao em "Outro". Sao coisas diferentes:
+    "Outro" e uma cidade conhecida fora das barras, e N/D e ausencia de
+    informacao. Juntar as duas faria passar por resposta o que e falta de
+    dados.
+
+    O regime nao entra aqui. Uma vaga remota em Lisboa conta para Lisboa, e
+    quem quiser ver so as remotas filtra pelo grafico de regime, que no Power
+    BI cruza sozinho com este.
+    """
+    if not cidade:
+        return SEM_DADOS
+    if cidade in ZONAS_PROPRIAS:
+        return ZONAS_PROPRIAS[cidade]
+    return zona_metropolitana(cidade) or OUTRA_ZONA
+
+
+def regime_visivel(regime):
+    """Troca 'desconhecido' por N/D, para o rotulo ser igual ao da zona."""
+    return SEM_DADOS if regime == "desconhecido" else regime
+
+
 def escrever(destino, cabecalho, linhas):
     """Escreve um CSV.
 
@@ -115,12 +166,17 @@ def exportar():
     descricoes = conn.execute(CONSULTA_DESCRICOES).fetchall()
     conn.close()
 
-    # indice da empresa dentro da linha, para o link do Glassdoor
-    empresa = CABECALHO_VAGAS.index("empresa")
-    n_vagas = escrever(
-        DESTINO_VAGAS, CABECALHO_VAGAS,
-        [list(linha) + [glassdoor(linha[empresa])] for linha in vagas],
-    )
+    empresa = COLUNAS_SQL.index("empresa")
+    cidade = COLUNAS_SQL.index("cidade")
+    regime = COLUNAS_SQL.index("regime")
+
+    arrumadas = []
+    for linha in vagas:
+        linha = list(linha)
+        linha[regime] = regime_visivel(linha[regime])
+        arrumadas.append(linha + [zona(linha[cidade]), glassdoor(linha[empresa])])
+
+    n_vagas = escrever(DESTINO_VAGAS, CABECALHO_VAGAS, arrumadas)
 
     pares = [(chave, nome, categoria)
              for chave, texto in descricoes

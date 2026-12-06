@@ -93,48 +93,50 @@ REGIOES = {
 }
 
 # ---------------------------------------------------------------- cidades
-# chave: cidade sem acentos e em minusculas
-# valor: (nome a gravar, pais)
+# chave: cidade sem acentos e em minusculas, porque e comparada com o texto
+#        que passou pelo sem_acento()
+# valor: (nome a gravar, pais) com acentos, porque este e o nome que aparece
+#        no dashboard. A chave serve para comparar, o valor para mostrar.
 # os nomes portugueses ficam em portugues: "Lisbon" e gravado como "Lisboa"
 CIDADES = {
     "lisboa": ("Lisboa", "PT"), "lisbon": ("Lisboa", "PT"),
     "porto": ("Porto", "PT"), "oporto": ("Porto", "PT"),
     "braga": ("Braga", "PT"), "aveiro": ("Aveiro", "PT"),
     "coimbra": ("Coimbra", "PT"), "faro": ("Faro", "PT"),
-    "leiria": ("Leiria", "PT"), "setubal": ("Setubal", "PT"),
+    "leiria": ("Leiria", "PT"), "setubal": ("Setúbal", "PT"),
     "viseu": ("Viseu", "PT"), "castelo branco": ("Castelo Branco", "PT"),
-    "evora": ("Evora", "PT"), "santarem": ("Santarem", "PT"),
-    "braganca": ("Braganca", "PT"), "guarda": ("Guarda", "PT"),
+    "evora": ("Évora", "PT"), "santarem": ("Santarém", "PT"),
+    "braganca": ("Bragança", "PT"), "guarda": ("Guarda", "PT"),
     "portalegre": ("Portalegre", "PT"), "beja": ("Beja", "PT"),
     "viana do castelo": ("Viana do Castelo", "PT"),
-    "guimaraes": ("Guimaraes", "PT"), "matosinhos": ("Matosinhos", "PT"),
+    "guimaraes": ("Guimarães", "PT"), "matosinhos": ("Matosinhos", "PT"),
     "maia": ("Maia", "PT"), "oeiras": ("Oeiras", "PT"),
     "porto salvo": ("Oeiras", "PT"), "lagoas park": ("Oeiras", "PT"),
     "paco de arcos": ("Oeiras", "PT"), "ermesinde": ("Ermesinde", "PT"),
     "ovar": ("Ovar", "PT"), "cacia": ("Aveiro", "PT"),
     "oia": ("Oliveira do Bairro", "PT"), "mozelos": ("Santa Maria da Feira", "PT"),
-    "lousado": ("Vila Nova de Famalicao", "PT"), "sequeira": ("Braga", "PT"),
-    "ribeirao": ("Vila Nova de Famalicao", "PT"), "baltar": ("Paredes", "PT"),
+    "lousado": ("Vila Nova de Famalicão", "PT"), "sequeira": ("Braga", "PT"),
+    "ribeirao": ("Vila Nova de Famalicão", "PT"), "baltar": ("Paredes", "PT"),
     "sao joao": ("Aveiro", "PT"), "funchal": ("Funchal", "PT"),
     "ponta delgada": ("Ponta Delgada", "PT"), "recarei": ("Paredes", "PT"),
 
-    "sao paulo": ("Sao Paulo", "BR"), "campinas": ("Campinas", "BR"),
+    "sao paulo": ("São Paulo", "BR"), "campinas": ("Campinas", "BR"),
     "joinville": ("Joinville", "BR"), "sorocaba": ("Sorocaba", "BR"),
-    "curitiba": ("Curitiba", "BR"), "jundiai": ("Jundiai", "BR"),
+    "curitiba": ("Curitiba", "BR"), "jundiai": ("Jundiaí", "BR"),
     "itatiba": ("Itatiba", "BR"), "pomerode": ("Pomerode", "BR"),
     "ouro preto": ("Ouro Preto", "BR"), "belo horizonte": ("Belo Horizonte", "BR"),
     "rio de janeiro": ("Rio de Janeiro", "BR"), "porto alegre": ("Porto Alegre", "BR"),
-    "brasilia": ("Brasilia", "BR"), "goiania": ("Goiania", "BR"),
+    "brasilia": ("Brasília", "BR"), "goiania": ("Goiânia", "BR"),
     "fortaleza": ("Fortaleza", "BR"), "teresina": ("Teresina", "BR"),
-    "uberlandia": ("Uberlandia", "BR"), "betim": ("Betim", "BR"),
+    "uberlandia": ("Uberlândia", "BR"), "betim": ("Betim", "BR"),
     "barueri": ("Barueri", "BR"), "limeira": ("Limeira", "BR"),
     "itupeva": ("Itupeva", "BR"), "itapevi": ("Itapevi", "BR"),
     "londrina": ("Londrina", "BR"), "mariana": ("Mariana", "BR"),
-    "camacari": ("Camacari", "BR"), "parauapebas": ("Parauapebas", "BR"),
-    "imperatriz": ("Imperatriz", "BR"), "canaa dos carajas": ("Canaa dos Carajas", "BR"),
+    "camacari": ("Camaçari", "BR"), "parauapebas": ("Parauapebas", "BR"),
+    "imperatriz": ("Imperatriz", "BR"), "canaa dos carajas": ("Canaã dos Carajás", "BR"),
     "cabo de santo agostinho": ("Cabo de Santo Agostinho", "BR"),
-    "sao goncalo do amarante": ("Sao Goncalo do Amarante", "BR"),
-    "sao jose dos pinhais": ("Sao Jose dos Pinhais", "BR"),
+    "sao goncalo do amarante": ("São Gonçalo do Amarante", "BR"),
+    "sao jose dos pinhais": ("São José dos Pinhais", "BR"),
     "campina grande do sul": ("Campina Grande do Sul", "BR"),
 
     "new york": ("New York", "US"), "new york city": ("New York", "US"),
@@ -333,3 +335,40 @@ def relatorio(valores):
             if pedaco not in PAISES and pedaco not in REGIOES and pedaco not in CIDADES:
                 desconhecidos[pedaco] += vezes
     return desconhecidos.most_common()
+
+
+# ------------------------------------------------- zonas metropolitanas
+# Quem procura emprego no Porto candidata-se a vagas em Matosinhos, e quem
+# procura em Lisboa candidata-se em Oeiras. Separar essas cidades espalha a
+# mesma procura por varias barras do grafico e esconde o tamanho real dos
+# dois mercados.
+#
+# Do lado de Lisboa a lista e a Grande Lisboa, os 9 municipios a norte do
+# Tejo, e nao a Area Metropolitana inteira. A AML inclui tambem a Peninsula
+# de Setubal (Almada, Seixal, Barreiro, Moita, Montijo, Alcochete, Palmela,
+# Sesimbra e Setubal), que fica do outro lado do rio: oficialmente e a mesma
+# area, para quem se candidata nao e o mesmo mercado.
+#
+# Do lado do Porto a lista e a Area Metropolitana oficial, os 17 municipios.
+GRANDE_LISBOA = {
+    "Lisboa", "Amadora", "Cascais", "Oeiras", "Sintra", "Odivelas",
+    "Loures", "Mafra", "Vila Franca de Xira",
+}
+
+AMP = {
+    "Arouca", "Espinho", "Gondomar", "Maia", "Matosinhos",
+    "Oliveira de Azeméis", "Paredes", "Porto", "Póvoa de Varzim",
+    "Santa Maria da Feira", "Santo Tirso", "São João da Madeira", "Trofa",
+    "Vale de Cambra", "Valongo", "Vila do Conde", "Vila Nova de Gaia",
+    # Ermesinde e freguesia de Valongo; o dicionario grava-a pelo nome proprio
+    "Ermesinde",
+}
+
+
+def zona_metropolitana(cidade):
+    """Devolve 'Lisboa' ou 'Porto' se a cidade pertencer a essa zona, senao None."""
+    if cidade in GRANDE_LISBOA:
+        return "Lisboa"
+    if cidade in AMP:
+        return "Porto"
+    return None
