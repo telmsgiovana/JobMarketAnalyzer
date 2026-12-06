@@ -10,6 +10,11 @@ jobs:
   coletar:
     runs-on: ubuntu-latest
 
+    # o passo final comita os CSV do dashboard de volta no repositorio,
+    # e para isso o token do Actions precisa de permissao de escrita
+    permissions:
+      contents: write
+
     steps:
       - name: Baixar o codigo do repositorio
         uses: actions/checkout@v4
@@ -47,3 +52,27 @@ jobs:
         env:
           TURSO_URL: ${{ secrets.TURSO_URL }}
           TURSO_TOKEN: ${{ secrets.TURSO_TOKEN }}
+
+      - name: Exportar os CSV do dashboard
+        # o Power BI nao le Turso; le estes ficheiros pelo URL do GitHub
+        run: python -m dashboard.exportar
+        env:
+          TURSO_URL: ${{ secrets.TURSO_URL }}
+          TURSO_TOKEN: ${{ secrets.TURSO_TOKEN }}
+
+      - name: Comitar os CSV atualizados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard/dados
+          # sem alteracoes nos dados, nao ha nada que comitar e o passo acaba aqui.
+          # tem de ser um if: o --quiet devolve 1 quando ENCONTRA diferencas, e
+          # o bash do Actions para o passo ao primeiro comando que devolve erro
+          if git diff --staged --quiet; then
+            echo "dados na mesma, sem commit"
+            exit 0
+          fi
+          git commit -m "chore: atualiza os dados do dashboard"
+          # alguem pode ter comitado entretanto; rebase antes de empurrar
+          git pull --rebase
+          git push
