@@ -299,6 +299,99 @@ comparada com texto que passou pelo `sem_acento()`, e o valor com acentos, porqu
 nome que aparece no dashboard. Antes os dois estavam sem acentos, e saía "Vila Nova de
 Famalicao". A correção arrumou 181 linhas já gravadas.
 
+### Zonas em vez de cidades soltas
+
+O gráfico de localização mostra cinco barras e não quinze. Lisboa e Porto
+agrupam as cidades à volta, porque quem procura emprego no Porto candidata-se
+em Matosinhos.
+
+Do lado do Porto a lista é a Área Metropolitana oficial, 17 municípios. Do lado
+de Lisboa é a Grande Lisboa, os 9 municípios a norte do Tejo, e não a Área
+Metropolitana inteira: a AML inclui a Península de Setúbal, que fica do outro
+lado do rio e não é o mesmo mercado para quem se candidata.
+
+Braga e Aveiro ficam com barra própria por terem vagas suficientes, 37 e 19.
+Vila Nova de Famalicão conta para Braga, e essa é a única regra inventada por
+nós, sem divisão administrativa que a sustente. As restantes caem em "Outro",
+que assim vale 12 em vez de 39.
+
+As listas vivem em `transform/localizacao.py`, porque são conhecimento
+geográfico. A escolha de que cidades ganham barra vive em
+`dashboard/exportar.py`, porque é decisão de dashboard.
+
+### Ausência de informação marcada com N/D
+
+Zona, cidade e regime usam o mesmo rótulo, `N/D`, quando a informação falta na
+origem. Não fica célula vazia nenhuma no CSV.
+
+`N/D` e "Outro" são coisas diferentes e não se juntam: "Outro" é uma cidade
+conhecida fora das barras, 12 vagas, e `N/D` é ausência de dados, 68 vagas.
+Juntá-las faria a barra valer 80 e passar por resposta o que é falta de
+informação.
+
+### Coluna ativa: histórico e vagas abertas
+
+O banco guarda tudo o que já passou desde agosto; o site de cada empresa mostra
+o que está aberto hoje. Daí a Inetum aparecer com 98 vagas quando o site tem 58.
+
+A coluna `ativa` marca com `sim` as vagas vistas na última coleta da sua fonte.
+O dashboard mostra as duas vistas: quem mais publicou em três meses, e quem tem
+vagas abertas agora. A diferença entre as duas é informação por si só. A
+Devoteam mantém 46 das 58, a KCS IT mantém 1 das 20.
+
+A comparação é feita por fonte, não contra a data de hoje. Um scraper que falhe
+num dia deixaria todas as suas vagas com ar de fechadas.
+
+### Nomes de empresa trocados na camada do CSV
+
+A coluna `company` guarda o identificador da plataforma, porque é com ele que o
+conector pede as vagas. A SmartRecruiters tem a Inetum registada como `Inetum2`,
+a Lever tem a Sword Health como `swordhealth`.
+
+A troca para nomes legíveis está em `dashboard/empresas.py` e aplica-se ao
+escrever o CSV, não ao banco. O `company` faz parte da chave primária: mudá-lo
+no banco sem mudar o conector na mesma hora faria a coleta seguinte não
+reconhecer as linhas antigas e inserir tudo outra vez.
+
+Efeito secundário: o link do Glassdoor passou a procurar "Inetum" em vez de
+"Inetum2", e antes não encontrava nada.
+
+### Semana guardada como data, não como número
+
+A coluna `semana` guarda a segunda-feira da semana. Com `2026-11-23` o Power BI
+ordena sozinho e desenha um eixo de tempo contínuo, onde as semanas sem coleta
+aparecem como buraco. Com "semana 47" ordenaria por texto, e a semana 5 viria
+depois da 47.
+
+O cartão do dashboard usa a mediana das últimas 12 semanas completas, não a
+média. Três semanas do período estão inflacionadas por acervo acumulado, as do
+arranque em setembro e a da retoma em novembro. A média dessas 12 dá 50,7 e a
+mediana dá 40,5. A mediana ignora o tamanho dos extremos, o que dispensa filtrar
+as semanas estragadas à mão.
+
+As semanas sem coleta não entram na conta porque não têm linhas. Se entrassem
+como zero, diriam que o mercado parou, quando quem parou foi a coleta.
+
+### Business Analyst continua dentro de Data Analyst
+
+Das 158 vagas classificadas como Data Analyst em Portugal, 113 têm Business
+Analyst no título. Na Inetum isso faz a categoria valer 22 quando o site da
+empresa mostra 11 vagas de Data Analyst.
+
+A regra fica como está, por decisão consciente, mas o número está aqui escrito
+para quem olhar para o gráfico mais tarde saber do que é feito.
+
+### A cidade das vagas do ITJobs não existe para recuperar
+
+54 vagas do ITJobs não têm localidade. O campo `detalhes` da listagem mostra só
+o regime, e o `ld+json` da página de detalhe traz `jobLocation` apenas com
+`addressCountry: PT`, sem `addressLocality`. O site não publica a cidade destas
+vagas em sítio nenhum.
+
+Dessas 54, as 32 remotas não deviam mesmo ter cidade. Ficam 22 com local físico
+e sem cidade, 3,5% do total. Dava para adivinhar lendo a descrição à procura de
+"Lisboa", e não compensa: um erro aí estraga o gráfico mais visto.
+
 ## Alvos de scraping — diagnóstico já feito
 
 Antes de qualquer coisa, conferir o `robots.txt`.
