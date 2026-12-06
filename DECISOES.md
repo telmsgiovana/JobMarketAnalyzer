@@ -14,7 +14,7 @@ Registro das escolhas de arquitetura do projeto e do porquê de cada uma.
 | 6 | Web scraping (BeautifulSoup) | ✅ concluído |
 | 7 | Playwright (sites com JavaScript) | ✅ concluído |
 | 8 | Limpeza de dados | ✅ concluído |
-| 9 | Dashboard Streamlit + deploy | pendente |
+| 9 | Dashboard Power BI + deploy | em curso |
 | 10 | ML (classificador de senioridade, clustering) | pendente |
 | 11 | Extração de skills com LLM | pendente |
 | 12 | Agente analista (tool use + SQL) | pendente |
@@ -209,6 +209,95 @@ O que fica registado disto:
 Consequência nos dados: dez dias sem coleta. As vagas que abriram e fecharam nesse
 intervalo não ficaram registadas, e o `last_seen` das outras congelou. Não afeta
 contagens; deixa um salto na série temporal do Sprint 13.
+
+## Sprint 9: dashboard em Power BI
+
+### Power BI em vez de Streamlit
+
+O plano inicial era Streamlit. Mudou depois de contar as ferramentas citadas nas 602
+descrições de vagas portuguesas de dados e IA que já estão no banco:
+
+| Ferramenta | Vagas | % |
+|-----------|------:|--:|
+| Power BI | 94 | 16% |
+| Tableau | 27 | 4% |
+| Looker | 8 | 1% |
+| Qlik | 7 | 1% |
+| Streamlit | 2 | 0,3% |
+
+O Streamlit era mais cómodo, porque lê o Turso direto e publica de graça a partir do
+GitHub. Mas o objetivo do projeto é emprego, e o mercado português pede Power BI 44
+vezes mais. A comodidade não compensa.
+
+Efeito colateral bom: a separação entre o Python, que recolhe e trata, e a ferramenta de
+BI, que só mostra, é a divisão que existe nas empresas.
+
+### Camada de exportação em CSV
+
+O Power BI não tem conector para Turso, que é SQLite por HTTP. Em vez de contornar isso
+com um driver ODBC, o pipeline ganhou um passo de saída, `dashboard/exportar.py`, que lê
+o banco e escreve dois CSV. O GitHub Actions corre esse passo depois da normalização e
+comita os ficheiros, e o Power BI lê-os pelo URL do GitHub.
+
+Decisões dentro desse passo:
+
+- **Uma linha por vaga, não contagens prontas.** Com as linhas individuais, o Power BI
+  responde a perguntas que ainda não foram feitas, como vagas de Data Engineer no Porto
+  em regime híbrido. Um ficheiro de contagens só responde à pergunta com que foi feito.
+- **Dois ficheiros, não um.** Uma vaga pede várias competências, e isso não cabe numa
+  célula. O `habilidades_pt.csv` tem uma linha por par vaga e competência, e liga-se ao
+  `vagas_pt.csv` pela coluna `chave`, que cola `source`, `company` e `id`.
+- **O mesmo filtro escrito uma vez, numa constante partilhada pelas duas consultas.** Com
+  filtros diferentes, o ficheiro de competências teria linhas de vagas ausentes do outro,
+  e a relação no Power BI ficaria com órfãos.
+- **Codificação `utf-8-sig`.** O Power BI no Windows abre CSV como ANSI por omissão e
+  estraga os acentos. A marca de três bytes no início faz com que reconheça UTF-8.
+
+### Competências extraídas por função pura, sem tabela no banco
+
+As outras normalizações gravam numa coluna. Esta não, por duas razões. Uma vaga tem
+várias competências, logo precisaria de uma tabela nova. E as regras mudam a cada
+afinação, o que obrigaria a reescrever essa tabela de cada vez. `transform/habilidades.py`
+é só uma função que recebe texto e devolve a lista, e o export chama-a.
+
+A regra central é a fronteira de palavra do regex. Duas medições mostram porquê:
+
+- `LIKE '%excel%'` deu 195 vagas. 158 eram a palavra "excellent" ou "excellence". O Excel
+  verdadeiro aparece em 37.
+- O padrão da sigla `CV` deu 98 vagas de visão computacional. 92 eram "send your CV", que
+  em Portugal é currículo. As verdadeiras são 8.
+
+As mais pedidas em Portugal, nas 602 vagas com descrição: Python 261, SQL 259, Azure 149,
+ETL 117, Git 103, AWS 99, Power BI 94, Spark 90. O Azure à frente do AWS é específico de
+Portugal.
+
+### Glassdoor por link de busca, não pela nota
+
+A nota de cada empresa é conteúdo do Glassdoor, e republicá-la num dashboard público é
+problema. Também não há API pública, e cruzar os nomes das empresas entre as duas bases
+é um problema de resolução de entidades por si só. O export escreve um link de busca por
+empresa, montado com `quote_plus`, e quem olha clica se quiser.
+
+### Tempo que a vaga fica aberta ficou de fora
+
+Medido para as vagas portuguesas de dados e IA: mediana de 9 dias nas 230 que abriram e
+fecharam dentro do período observado. O número é um limite inferior e não entra no
+dashboard, por três razões. As 131 ainda abertas não contam, e são as mais longas. Uma
+vaga vista há pouco tempo não teve tempo de durar, o que puxa a média para baixo. E a
+pausa de 17 de outubro a 4 de novembro estragou o `last_seen` de tudo o que fechou nesse
+intervalo.
+
+Entra em vez disso o número de vagas novas por semana, que usa só o `first_seen` e não
+sofre com nada disto. Portugal abre entre 35 e 45 vagas novas de dados e IA por semana.
+As semanas de arranque e de retoma aparecem altas porque trazem acervo acumulado, e as
+duas semanas sem coleta ficam visíveis em vez de disfarçadas.
+
+### Acentos nos nomes de cidade
+
+O dicionário de cidades em `transform/localizacao.py` tem a chave sem acentos, porque é
+comparada com texto que passou pelo `sem_acento()`, e o valor com acentos, porque é o
+nome que aparece no dashboard. Antes os dois estavam sem acentos, e saía "Vila Nova de
+Famalicao". A correção arrumou 181 linhas já gravadas.
 
 ## Alvos de scraping — diagnóstico já feito
 
