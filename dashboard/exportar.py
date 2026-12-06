@@ -173,8 +173,12 @@ def exportar():
     arrumadas = []
     for linha in vagas:
         linha = list(linha)
+        # a zona calcula-se antes de mexer na cidade: depois de la estar N/D,
+        # a cidade ja nao e vazia e o zona() nao reconheceria a falta
+        zona_da_vaga = zona(linha[cidade])
+        linha[cidade] = linha[cidade] or SEM_DADOS
         linha[regime] = regime_visivel(linha[regime])
-        arrumadas.append(linha + [zona(linha[cidade]), glassdoor(linha[empresa])])
+        arrumadas.append(linha + [zona_da_vaga, glassdoor(linha[empresa])])
 
     n_vagas = escrever(DESTINO_VAGAS, CABECALHO_VAGAS, arrumadas)
 
