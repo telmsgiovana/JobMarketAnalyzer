@@ -16,9 +16,11 @@ Roda com:  python -m dashboard.exportar
 """
 
 import csv
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import quote_plus
 
+from dashboard.empresas import nome_visivel
 from database.db import conectar
 from transform.habilidades import extrair
 from transform.localizacao import zona_metropolitana
@@ -49,7 +51,7 @@ COLUNAS_SQL = [
 ]
 
 # as duas calculadas aqui em Python, depois da consulta
-CABECALHO_VAGAS = COLUNAS_SQL + ["zona", "link_glassdoor"]
+CABECALHO_VAGAS = COLUNAS_SQL + ["zona", "semana", "ativa", "link_glassdoor"]
 
 # Cidades com barra propria no grafico, por terem vagas suficientes sem
 # pertencerem a area metropolitana nenhuma. O valor e o nome da barra, que
@@ -138,6 +140,36 @@ def zona(cidade):
     return zona_metropolitana(cidade) or OUTRA_ZONA
 
 
+def semana(dia):
+    """Devolve a segunda-feira da semana a que o dia pertence.
+
+    O grafico de vagas novas por semana precisa de um valor por semana, e o
+    Power BI so agrupa datas por ano, trimestre, mes e dia.
+
+    Devolve uma data, nao um numero de semana. Com "2026-11-23" o Power BI
+    ordena sozinho e desenha um eixo de tempo continuo, onde as semanas sem
+    coleta aparecem como buraco. Com "semana 47" ordenaria por texto, e a
+    semana 5 viria depois da 47.
+    """
+    if not dia:
+        return None
+    dia = date.fromisoformat(dia)
+    # weekday(): segunda e 0, domingo e 6
+    return (dia - timedelta(days=dia.weekday())).isoformat()
+
+
+def ultima_coleta_por_fonte(conn):
+    """Em que dia cada fonte foi recolhida pela ultima vez.
+
+    Serve para saber que vagas ainda estao abertas. Nao da para comparar com
+    a data de hoje nem com um unico dia para todas as fontes: um scraper que
+    falhe hoje deixaria as suas vagas todas com ar de fechadas.
+    """
+    return dict(conn.execute("""
+        SELECT source, date(MAX(last_seen)) FROM vagas GROUP BY 1
+    """).fetchall())
+
+
 def regime_visivel(regime):
     """Troca 'desconhecido' por N/D, para o rotulo ser igual ao da zona."""
     return SEM_DADOS if regime == "desconhecido" else regime
@@ -161,14 +193,17 @@ def escrever(destino, cabecalho, linhas):
 
 
 def exportar():
-    conn = conectar()
-    vagas = conn.execute(CONSULTA_VAGAS).fetchall()
-    descricoes = conn.execute(CONSULTA_DESCRICOES).fetchall()
-    conn.close()
+    conn_aberta = conectar()
+    vagas = conn_aberta.execute(CONSULTA_VAGAS).fetchall()
+    descricoes = conn_aberta.execute(CONSULTA_DESCRICOES).fetchall()
 
     empresa = COLUNAS_SQL.index("empresa")
     cidade = COLUNAS_SQL.index("cidade")
     regime = COLUNAS_SQL.index("regime")
+    primeira_vez = COLUNAS_SQL.index("primeira_vez")
+    ultima_vez = COLUNAS_SQL.index("ultima_vez")
+    fonte = COLUNAS_SQL.index("fonte")
+    ultima_coleta = ultima_coleta_por_fonte(conn_aberta)
 
     arrumadas = []
     for linha in vagas:
@@ -178,7 +213,11 @@ def exportar():
         zona_da_vaga = zona(linha[cidade])
         linha[cidade] = linha[cidade] or SEM_DADOS
         linha[regime] = regime_visivel(linha[regime])
-        arrumadas.append(linha + [zona_da_vaga, glassdoor(linha[empresa])])
+        linha[empresa] = nome_visivel(linha[empresa])
+        # vaga vista na ultima coleta da sua fonte: continua aberta
+        ativa = "sim" if linha[ultima_vez] == ultima_coleta.get(linha[fonte]) else "nao"
+        arrumadas.append(linha + [zona_da_vaga, semana(linha[primeira_vez]),
+                                  ativa, glassdoor(linha[empresa])])
 
     n_vagas = escrever(DESTINO_VAGAS, CABECALHO_VAGAS, arrumadas)
 
@@ -188,6 +227,7 @@ def exportar():
     n_pares = escrever(
         DESTINO_HABILIDADES, ["chave", "habilidade", "categoria"], pares,
     )
+    conn_aberta.close()
 
     return n_vagas, n_pares
 
