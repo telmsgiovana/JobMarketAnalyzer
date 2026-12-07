@@ -729,12 +729,6 @@ deloitte|deloitte|1325292655,Hadoop,Engenharia
 deloitte|deloitte|1325292655,PostgreSQL,Base de dados
 deloitte|deloitte|1325292655,SQL Server,Base de dados
 deloitte|deloitte|1325292655,Oracle,Base de dados
-smartrecruiters|boschgroup|744000148721054,Python,Linguagem
-smartrecruiters|boschgroup|744000148721054,Azure,Nuvem
-smartrecruiters|boschgroup|744000148721054,Kubernetes,Engenharia
-smartrecruiters|boschgroup|744000148721054,Terraform,Engenharia
-smartrecruiters|boschgroup|744000148721054,Git,Engenharia
-smartrecruiters|boschgroup|744000148721054,MLOps,ML
 smartrecruiters|Inetum2|744000148819859,SQL,Linguagem
 smartrecruiters|Inetum2|744000148819859,Power BI,BI
 smartrecruiters|Inetum2|744000148819859,Excel,BI
@@ -1348,26 +1342,12 @@ itjobs|Dellent|517843,Snowflake,Nuvem
 itjobs|Dellent|517843,Airflow,Engenharia
 itjobs|Dellent|517843,dbt,Engenharia
 itjobs|Dellent|517843,Git,Engenharia
-itjobs|GuiSoft|518733,Python,Linguagem
-itjobs|GuiSoft|518733,SQL,Linguagem
-itjobs|GuiSoft|518733,JavaScript,Linguagem
-itjobs|GuiSoft|518733,C#,Linguagem
-itjobs|GuiSoft|518733,Docker,Engenharia
-itjobs|GuiSoft|518733,Git,Engenharia
-itjobs|GuiSoft|518733,NLP,ML
-itjobs|GuiSoft|518733,LLM,ML
 itjobs|KCS IT|518434,Python,Linguagem
 itjobs|KCS IT|518434,SQL,Linguagem
 itjobs|KCS IT|518434,Spark,Engenharia
 itjobs|KCS IT|518434,Kafka,Engenharia
 itjobs|KCS IT|518434,Hadoop,Engenharia
 itjobs|KCS IT|518434,Git,Engenharia
-itjobs|Frimarc - Indústria e Comércio|518729,Python,Linguagem
-itjobs|Frimarc - Indústria e Comércio|518729,SQL,Linguagem
-itjobs|Frimarc - Indústria e Comércio|518729,TensorFlow,ML
-itjobs|Frimarc - Indústria e Comércio|518729,PyTorch,ML
-itjobs|Frimarc - Indústria e Comércio|518729,scikit-learn,ML
-itjobs|Frimarc - Indústria e Comércio|518729,LLM,ML
 itjobs|Olisipo|517764,Python,Linguagem
 itjobs|Olisipo|517764,Java,Linguagem
 itjobs|Olisipo|517764,AWS,Nuvem
@@ -2148,3 +2128,34 @@ smartrecruiters|natixisinportugal|744000165258215,Snowflake,Nuvem
 smartrecruiters|natixisinportugal|744000165258215,Airflow,Engenharia
 smartrecruiters|natixisinportugal|744000165258215,ETL,Engenharia
 smartrecruiters|natixisinportugal|744000165258215,Git,Engenharia
+smartrecruiters|boschgroup|744000165736449,Python,Linguagem
+smartrecruiters|boschgroup|744000165736449,Azure,Nuvem
+smartrecruiters|boschgroup|744000165736449,Kubernetes,Engenharia
+smartrecruiters|boschgroup|744000165736449,Terraform,Engenharia
+smartrecruiters|boschgroup|744000165736449,Git,Engenharia
+smartrecruiters|boschgroup|744000165736449,MLOps,ML
+itjobs|GuiSoft|519981,Python,Linguagem
+itjobs|GuiSoft|519981,SQL,Linguagem
+itjobs|GuiSoft|519981,JavaScript,Linguagem
+itjobs|GuiSoft|519981,C#,Linguagem
+itjobs|GuiSoft|519981,Docker,Engenharia
+itjobs|GuiSoft|519981,Git,Engenharia
+itjobs|GuiSoft|519981,NLP,ML
+itjobs|GuiSoft|519981,LLM,ML
+itjobs|Randstad Portugal|519965,Excel,BI
+itjobs|Frimarc - Indústria e Comércio|519979,Python,Linguagem
+itjobs|Frimarc - Indústria e Comércio|519979,SQL,Linguagem
+itjobs|Frimarc - Indústria e Comércio|519979,TensorFlow,ML
+itjobs|Frimarc - Indústria e Comércio|519979,PyTorch,ML
+itjobs|Frimarc - Indústria e Comércio|519979,scikit-learn,ML
+itjobs|Frimarc - Indústria e Comércio|519979,LLM,ML
+itjobs|Winprovit - Soluções Inteligentes|519952,Python,Linguagem
+itjobs|Winprovit - Soluções Inteligentes|519952,SQL,Linguagem
+itjobs|Winprovit - Soluções Inteligentes|519952,Spark,Engenharia
+itjobs|Winprovit - Soluções Inteligentes|519952,Airflow,Engenharia
+itjobs|Winprovit - Soluções Inteligentes|519952,dbt,Engenharia
+itjobs|Winprovit - Soluções Inteligentes|519952,Git,Engenharia
+itjobs|Dellent|519195,Python,Linguagem
+itjobs|Dellent|519195,SQL,Linguagem
+itjobs|Dellent|519195,GCP,Nuvem
+itjobs|Dellent|519195,SQL Server,Base de dados
