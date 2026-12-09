@@ -1282,9 +1282,6 @@ deloitte|deloitte|1374460855,SAS,Linguagem
 deloitte|deloitte|1374460855,AWS,Nuvem
 deloitte|deloitte|1374460855,LLM,ML
 deloitte|deloitte|1374460855,Oracle,Base de dados
-itjobs|Integer Consulting|518823,AWS,Nuvem
-itjobs|Integer Consulting|518823,Azure,Nuvem
-itjobs|Integer Consulting|518823,GCP,Nuvem
 itjobs|IT House - Global Business Solutions|518737,Python,Linguagem
 itjobs|IT House - Global Business Solutions|518737,SQL,Linguagem
 itjobs|IT House - Global Business Solutions|518737,Azure,Nuvem
@@ -2166,3 +2163,15 @@ itjobs|ITDS Portugal|520028,Spark,Engenharia
 itjobs|ITDS Portugal|520028,ETL,Engenharia
 itjobs|ITDS Portugal|520028,Hadoop,Engenharia
 itjobs|ITDS Portugal|520028,Git,Engenharia
+lever|farfetch|7a76450e-ee7d-4179-acdf-064e1b336f68,Python,Linguagem
+lever|farfetch|7a76450e-ee7d-4179-acdf-064e1b336f68,SQL,Linguagem
+lever|farfetch|7a76450e-ee7d-4179-acdf-064e1b336f68,Azure,Nuvem
+lever|farfetch|7a76450e-ee7d-4179-acdf-064e1b336f68,GCP,Nuvem
+lever|farfetch|7a76450e-ee7d-4179-acdf-064e1b336f68,Databricks,Nuvem
+lever|farfetch|7a76450e-ee7d-4179-acdf-064e1b336f68,Kafka,Engenharia
+lever|farfetch|7a76450e-ee7d-4179-acdf-064e1b336f68,PostgreSQL,Base de dados
+lever|farfetch|7a76450e-ee7d-4179-acdf-064e1b336f68,MySQL,Base de dados
+lever|farfetch|7a76450e-ee7d-4179-acdf-064e1b336f68,SQL Server,Base de dados
+itjobs|Integer Consulting|520038,AWS,Nuvem
+itjobs|Integer Consulting|520038,Azure,Nuvem
+itjobs|Integer Consulting|520038,GCP,Nuvem
