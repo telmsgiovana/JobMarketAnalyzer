@@ -1089,8 +1089,6 @@ smartrecruiters|natixisinportugal|744000155034159,Git,Engenharia
 smartrecruiters|boschgroup|744000155202204,Python,Linguagem
 smartrecruiters|boschgroup|744000155202204,SQL,Linguagem
 smartrecruiters|boschgroup|744000155202204,Power BI,BI
-smartrecruiters|devoteam|744000155943032,Python,Linguagem
-smartrecruiters|devoteam|744000155943032,LLM,ML
 smartrecruiters|devoteam|744000154967709,Python,Linguagem
 smartrecruiters|devoteam|744000154967709,SQL,Linguagem
 smartrecruiters|devoteam|744000154967709,AWS,Nuvem
@@ -1532,15 +1530,6 @@ smartrecruiters|continental|744000160831059,Spark,Engenharia
 smartrecruiters|continental|744000160831059,Kafka,Engenharia
 smartrecruiters|continental|744000160831059,Git,Engenharia
 smartrecruiters|continental|744000160831059,PostgreSQL,Base de dados
-smartrecruiters|continental|744000160829020,Python,Linguagem
-smartrecruiters|continental|744000160829020,SQL,Linguagem
-smartrecruiters|continental|744000160829020,Databricks,Nuvem
-smartrecruiters|continental|744000160829020,Spark,Engenharia
-smartrecruiters|continental|744000160829020,Airflow,Engenharia
-smartrecruiters|continental|744000160829020,Kafka,Engenharia
-smartrecruiters|continental|744000160829020,dbt,Engenharia
-smartrecruiters|continental|744000160829020,Hadoop,Engenharia
-smartrecruiters|continental|744000160829020,MLOps,ML
 itjobs|GRiT Solutions|518825,Python,Linguagem
 itjobs|GRiT Solutions|518825,Scala,Linguagem
 itjobs|GRiT Solutions|518825,AWS,Nuvem
@@ -2192,3 +2181,30 @@ itjobs|Integer Consulting|520037,AWS,Nuvem
 itjobs|Integer Consulting|520037,Azure,Nuvem
 itjobs|Integer Consulting|520037,MLOps,ML
 itjobs|Integer Consulting|520037,LLM,ML
+smartrecruiters|Inetum2|744000166691345,Python,Linguagem
+smartrecruiters|Inetum2|744000166691345,Power BI,BI
+smartrecruiters|Inetum2|744000166691345,Spark,Engenharia
+smartrecruiters|Inetum2|744000166691345,ETL,Engenharia
+smartrecruiters|Inetum2|744000166649439,Python,Linguagem
+smartrecruiters|Inetum2|744000166649439,Power BI,BI
+smartrecruiters|Inetum2|744000166634954,Python,Linguagem
+smartrecruiters|Inetum2|744000166634954,SQL,Linguagem
+smartrecruiters|Inetum2|744000166634954,Power BI,BI
+smartrecruiters|natixisinportugal|744000166606435,SQL,Linguagem
+smartrecruiters|devoteam|744000166623515,Python,Linguagem
+smartrecruiters|devoteam|744000166623515,LLM,ML
+smartrecruiters|continental|744000166700849,Python,Linguagem
+smartrecruiters|continental|744000166700849,SQL,Linguagem
+smartrecruiters|continental|744000166700849,Databricks,Nuvem
+smartrecruiters|continental|744000166700849,Spark,Engenharia
+smartrecruiters|continental|744000166700849,Airflow,Engenharia
+smartrecruiters|continental|744000166700849,Kafka,Engenharia
+smartrecruiters|continental|744000166700849,dbt,Engenharia
+smartrecruiters|continental|744000166700849,Hadoop,Engenharia
+smartrecruiters|continental|744000166700849,MLOps,ML
+itjobs|ITDS Portugal|519974,SQL,Linguagem
+itjobs|Dellent|519507,SQL,Linguagem
+itjobs|Dellent|519507,Power BI,BI
+itjobs|Dellent|519507,Azure,Nuvem
+itjobs|Dellent|519507,dbt,Engenharia
+itjobs|Dellent|519507,Git,Engenharia
