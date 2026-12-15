@@ -1380,8 +1380,6 @@ itjobs|KCS IT|518586,dbt,Engenharia
 itjobs|KCS IT|518586,ETL,Engenharia
 itjobs|ITDS Portugal|517894,Qlik,BI
 itjobs|ITDS Portugal|517894,Kafka,Engenharia
-itjobs|Neotalent Conclusion|517545,Python,Linguagem
-itjobs|Neotalent Conclusion|517545,Excel,BI
 itjobs|LBC - Leadership Business Consulting|518538,Python,Linguagem
 itjobs|LBC - Leadership Business Consulting|518538,JavaScript,Linguagem
 itjobs|ITDS Portugal|518542,Python,Linguagem
@@ -1474,10 +1472,6 @@ smartrecruiters|boschgroup|744000160598089,Databricks,Nuvem
 smartrecruiters|boschgroup|744000160598089,Spark,Engenharia
 itjobs|Integer Consulting|518893,Databricks,Nuvem
 itjobs|Integer Consulting|518893,Spark,Engenharia
-itjobs|WAY - Ecommerce Agency|518886,JavaScript,Linguagem
-itjobs|WAY - Ecommerce Agency|518886,LLM,ML
-itjobs|Growin - Know to grow|518876,Python,Linguagem
-itjobs|Growin - Know to grow|518876,Spark,Engenharia
 itjobs|GRiT Solutions|518702,Python,Linguagem
 itjobs|GRiT Solutions|518702,SQL,Linguagem
 itjobs|GRiT Solutions|518702,SAS,Linguagem
@@ -1530,18 +1524,7 @@ smartrecruiters|continental|744000160831059,Spark,Engenharia
 smartrecruiters|continental|744000160831059,Kafka,Engenharia
 smartrecruiters|continental|744000160831059,Git,Engenharia
 smartrecruiters|continental|744000160831059,PostgreSQL,Base de dados
-itjobs|GRiT Solutions|518825,Python,Linguagem
-itjobs|GRiT Solutions|518825,Scala,Linguagem
-itjobs|GRiT Solutions|518825,AWS,Nuvem
-itjobs|GRiT Solutions|518825,Azure,Nuvem
-itjobs|GRiT Solutions|518825,GCP,Nuvem
-itjobs|GRiT Solutions|518825,Docker,Engenharia
-itjobs|GRiT Solutions|518825,NLP,ML
-itjobs|GRiT Solutions|518825,LLM,ML
-itjobs|GRiT Solutions|518825,PostgreSQL,Base de dados
-itjobs|GRiT Solutions|518825,Elasticsearch,Base de dados
 itjobs|ITDS Portugal|518097,SQL,Linguagem
-itjobs|GRiT Solutions|518881,SQL,Linguagem
 itjobs|YellowIpe|518564,Python,Linguagem
 itjobs|YellowIpe|518564,SQL,Linguagem
 itjobs|YellowIpe|518564,R,Linguagem
@@ -1554,23 +1537,9 @@ itjobs|YellowIpe|518564,TensorFlow,ML
 itjobs|YellowIpe|518564,PyTorch,ML
 itjobs|YellowIpe|518564,scikit-learn,ML
 itjobs|YellowIpe|518564,Oracle,Base de dados
-itjobs|Fyld|518900,Python,Linguagem
-itjobs|Fyld|518900,SQL,Linguagem
-itjobs|Fyld|518900,AWS,Nuvem
-itjobs|Fyld|518900,Spark,Engenharia
-itjobs|Fyld|518900,Airflow,Engenharia
-itjobs|Fyld|518900,ETL,Engenharia
-itjobs|Fyld|518900,Git,Engenharia
 itjobs|IT House - Global Business Solutions|518919,SQL,Linguagem
 itjobs|IT House - Global Business Solutions|518919,Azure,Nuvem
 itjobs|IT House - Global Business Solutions|518919,Terraform,Engenharia
-itjobs|Visual Thinking|518883,Python,Linguagem
-itjobs|Visual Thinking|518883,Docker,Engenharia
-itjobs|Visual Thinking|518883,Git,Engenharia
-itjobs|Visual Thinking|518883,TensorFlow,ML
-itjobs|Visual Thinking|518883,PyTorch,ML
-itjobs|Visual Thinking|518883,scikit-learn,ML
-itjobs|Visual Thinking|518883,NLP,ML
 smartrecruiters|Inetum2|744000160934939,SQL,Linguagem
 smartrecruiters|Inetum2|744000160934939,Qlik,BI
 smartrecruiters|Inetum2|744000160934939,ETL,Engenharia
@@ -1593,11 +1562,6 @@ smartrecruiters|natixisinportugal|744000160947994,Snowflake,Nuvem
 smartrecruiters|natixisinportugal|744000160947994,Airflow,Engenharia
 smartrecruiters|natixisinportugal|744000160947994,ETL,Engenharia
 smartrecruiters|natixisinportugal|744000160947994,Git,Engenharia
-itjobs|SDG Group|518925,SQL,Linguagem
-itjobs|SDG Group|518925,Azure,Nuvem
-itjobs|SDG Group|518925,Snowflake,Nuvem
-itjobs|SDG Group|518925,dbt,Engenharia
-itjobs|SDG Group|518925,ETL,Engenharia
 itjobs|Voltface|518904,Python,Linguagem
 itjobs|Voltface|518904,LLM,ML
 itjobs|YellowIpe|518849,Python,Linguagem
@@ -2213,3 +2177,63 @@ itjobs|GRiT Solutions|520142,Power BI,BI
 itjobs|GRiT Solutions|520142,Excel,BI
 itjobs|GRiT Solutions|520142,Databricks,Nuvem
 itjobs|GRiT Solutions|520142,Oracle,Base de dados
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,Python,Linguagem
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,SQL,Linguagem
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,Databricks,Nuvem
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,Spark,Engenharia
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,TensorFlow,ML
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,PyTorch,ML
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,scikit-learn,ML
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,NLP,ML
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,Computer Vision,ML
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,MLOps,ML
+lever|farfetch|25d7c961-d965-46c4-b4a6-51a9d373eda6,Elasticsearch,Base de dados
+smartrecruiters|devoteam|744000166999629,Excel,BI
+itjobs|Quanteam Portugal|520133,Python,Linguagem
+itjobs|Quanteam Portugal|520133,Power BI,BI
+itjobs|WAY - Ecommerce Agency|520165,JavaScript,Linguagem
+itjobs|WAY - Ecommerce Agency|520165,LLM,ML
+itjobs|Fyld|520209,Python,Linguagem
+itjobs|Fyld|520209,SQL,Linguagem
+itjobs|Fyld|520209,AWS,Nuvem
+itjobs|Fyld|520209,Spark,Engenharia
+itjobs|Fyld|520209,Airflow,Engenharia
+itjobs|Fyld|520209,ETL,Engenharia
+itjobs|Fyld|520209,Git,Engenharia
+itjobs|GRiT Solutions|520183,Python,Linguagem
+itjobs|GRiT Solutions|520183,Scala,Linguagem
+itjobs|GRiT Solutions|520183,AWS,Nuvem
+itjobs|GRiT Solutions|520183,Azure,Nuvem
+itjobs|GRiT Solutions|520183,GCP,Nuvem
+itjobs|GRiT Solutions|520183,Docker,Engenharia
+itjobs|GRiT Solutions|520183,NLP,ML
+itjobs|GRiT Solutions|520183,LLM,ML
+itjobs|GRiT Solutions|520183,PostgreSQL,Base de dados
+itjobs|GRiT Solutions|520183,Elasticsearch,Base de dados
+itjobs|SDG Group|520186,SQL,Linguagem
+itjobs|SDG Group|520186,Azure,Nuvem
+itjobs|SDG Group|520186,Snowflake,Nuvem
+itjobs|SDG Group|520186,dbt,Engenharia
+itjobs|SDG Group|520186,ETL,Engenharia
+itjobs|GRiT Solutions|520184,SQL,Linguagem
+itjobs|Quanteam Portugal|520134,Python,Linguagem
+itjobs|Quanteam Portugal|520134,SQL,Linguagem
+itjobs|Quanteam Portugal|520134,Power BI,BI
+itjobs|Neotalent Conclusion|519854,Python,Linguagem
+itjobs|Neotalent Conclusion|519854,Excel,BI
+itjobs|Dellent|519515,SQL,Linguagem
+itjobs|Quanteam Portugal|520097,Python,Linguagem
+itjobs|Quanteam Portugal|520097,SQL,Linguagem
+itjobs|Quanteam Portugal|520097,Power BI,BI
+itjobs|Quanteam Portugal|520097,Tableau,BI
+itjobs|Quanteam Portugal|520097,Excel,BI
+itjobs|Quanteam Portugal|520097,ETL,Engenharia
+itjobs|Visual Thinking|520163,Python,Linguagem
+itjobs|Visual Thinking|520163,Docker,Engenharia
+itjobs|Visual Thinking|520163,Git,Engenharia
+itjobs|Visual Thinking|520163,TensorFlow,ML
+itjobs|Visual Thinking|520163,PyTorch,ML
+itjobs|Visual Thinking|520163,scikit-learn,ML
+itjobs|Visual Thinking|520163,NLP,ML
+itjobs|Growin - Know to grow|520159,Python,Linguagem
+itjobs|Growin - Know to grow|520159,Spark,Engenharia
