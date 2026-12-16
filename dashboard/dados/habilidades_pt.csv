@@ -1608,15 +1608,6 @@ itjobs|Neotalent Conclusion|518921,scikit-learn,ML
 itjobs|Neotalent Conclusion|518921,NLP,ML
 itjobs|Neotalent Conclusion|518921,Computer Vision,ML
 itjobs|ITDS Portugal|518264,Power BI,BI
-itjobs|FYRE|518924,Python,Linguagem
-itjobs|FYRE|518924,SQL,Linguagem
-itjobs|FYRE|518924,GCP,Nuvem
-itjobs|FYRE|518924,dbt,Engenharia
-itjobs|Smollan Portugal|518922,Python,Linguagem
-itjobs|Smollan Portugal|518922,SQL,Linguagem
-itjobs|Smollan Portugal|518922,Power BI,BI
-itjobs|Smollan Portugal|518922,Azure,Nuvem
-itjobs|Smollan Portugal|518922,ETL,Engenharia
 itjobs|ITDS Portugal|518120,JavaScript,Linguagem
 itjobs|KCS IT|518916,Python,Linguagem
 itjobs|KCS IT|518916,SQL,Linguagem
@@ -2247,3 +2238,27 @@ itjobs|Dellent|519642,Spark,Engenharia
 itjobs|Dellent|519642,Hadoop,Engenharia
 itjobs|Dellent|519642,Git,Engenharia
 itjobs|Dellent|519642,Oracle,Base de dados
+itjobs|FYRE|520232,Python,Linguagem
+itjobs|FYRE|520232,SQL,Linguagem
+itjobs|FYRE|520232,GCP,Nuvem
+itjobs|FYRE|520232,dbt,Engenharia
+itjobs|Adentis|520288,Python,Linguagem
+itjobs|Adentis|520288,AWS,Nuvem
+itjobs|Adentis|520288,MLOps,ML
+itjobs|Smollan Portugal|520230,Python,Linguagem
+itjobs|Smollan Portugal|520230,SQL,Linguagem
+itjobs|Smollan Portugal|520230,Power BI,BI
+itjobs|Smollan Portugal|520230,Azure,Nuvem
+itjobs|Smollan Portugal|520230,ETL,Engenharia
+itjobs|TempoVIP DMC|520224,Python,Linguagem
+itjobs|TempoVIP DMC|520224,SQL,Linguagem
+itjobs|TempoVIP DMC|520224,JavaScript,Linguagem
+itjobs|TempoVIP DMC|520224,Git,Engenharia
+itjobs|Adentis|520289,Python,Linguagem
+itjobs|Adentis|520289,SQL,Linguagem
+itjobs|Adentis|520289,Databricks,Nuvem
+itjobs|Adentis|520289,Spark,Engenharia
+itjobs|ITDS Portugal|519400,SQL,Linguagem
+itjobs|ITDS Portugal|519400,Power BI,BI
+itjobs|ITDS Portugal|519400,ETL,Engenharia
+itjobs|ITDS Portugal|519400,Oracle,Base de dados
