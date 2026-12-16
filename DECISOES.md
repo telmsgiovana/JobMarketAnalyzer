@@ -15,10 +15,15 @@ Registro das escolhas de arquitetura do projeto e do porquê de cada uma.
 | 7 | Playwright (sites com JavaScript) | ✅ concluído |
 | 8 | Limpeza de dados | ✅ concluído |
 | 9 | Dashboard Power BI + deploy | em curso |
-| 10 | ML (classificador de senioridade, clustering) | pendente |
-| 11 | Extração de skills com LLM | pendente |
-| 12 | Agente analista (tool use + SQL) | pendente |
-| 13 | Extras (série temporal, agente mentor, busca semântica) | pendente |
+| 10 | Camada de dados em Azure Blob Storage | pendente |
+| 11 | ML (classificador de senioridade, clustering) | pendente |
+| 12 | Extração de skills com LLM | pendente |
+| 13 | Agente analista (tool use + SQL) | pendente |
+| 14 | Extras (série temporal, agente mentor, busca semântica) | pendente |
+
+Depois do roadmap, fora deste repositório: miniprojetos de Data Factory e de Spark,
+com dados grandes o suficiente para os justificarem. O porquê está na secção
+"Onde o Azure entra, e onde não entra".
 
 Marco de empregabilidade: fim do Sprint 9 — dashboard público no CV.
 
@@ -391,6 +396,65 @@ vagas em sítio nenhum.
 Dessas 54, as 32 remotas não deviam mesmo ter cidade. Ficam 22 com local físico
 e sem cidade, 3,5% do total. Dava para adivinhar lendo a descrição à procura de
 "Lisboa", e não compensa: um erro aí estraga o gráfico mais visto.
+
+## Onde o Azure entra, e onde não entra
+
+A escolha saiu de uma contagem nas 626 vagas portuguesas de dados e IA com descrição,
+não de uma opinião sobre o que convém aprender:
+
+| O que a vaga pede | Vagas | % |
+|-------------------|------:|--:|
+| Azure, de forma genérica | 152 | 24% |
+| Databricks | 81 | 13% |
+| Data Lake ou Blob Storage | 52 | 8% |
+| Data Factory | 35 | 6% |
+| Microsoft Fabric | 32 | 5% |
+| Synapse | 23 | 4% |
+| Azure SQL ou SQL Server | 22 | 4% |
+| Azure DevOps | 16 | 3% |
+| Azure OpenAI | 11 | 2% |
+| Azure Machine Learning | 11 | 2% |
+| Azure Functions | 1 | 0,2% |
+
+O Azure aparece em mais vagas que o AWS, que está em 16%. E o que as vagas pedem é
+armazenamento e movimento de dados, não treino de modelos: o Azure ML aparece em 2%.
+
+### Sprint 10: Blob Storage, porque resolve um remendo real
+
+Hoje o Power BI lê CSV comitados no git. Funciona, e é um remendo: o git guarda código,
+não dados, e cada coleta diária acrescenta um commit de dados ao histórico. Já deu um
+conflito entre a cópia local e a do GitHub Actions.
+
+O Sprint 10 move esses ficheiros para um contentor de Blob Storage. O export passa a
+enviar em vez de comitar, e o Power BI liga-se com o conector nativo e atualização
+agendada.
+
+É a peça mais pequena que é verdadeira: resolve um problema que o projeto tem, usa um
+serviço que 8% das vagas pedem, e custa cêntimos. Numa entrevista a frase é "os dados
+estavam a ir para o git, movi a camada de dados para Blob Storage", que é uma decisão
+de engenharia, não um tutorial seguido.
+
+### O que fica de fora, e porquê
+
+**Azure Machine Learning no Sprint 11.** Os modelos deste projeto treinam em segundos
+sobre 9 mil linhas. O Azure ML existe para treinos que não cabem numa máquina. Usá-lo
+aqui seria passar o sprint a aprender grupos de recursos em vez de aprendizagem
+automática, e marcaria 2% das vagas. O Sprint 11 faz-se com `scikit-learn`, local e no
+GitHub Actions.
+
+**Databricks e Spark neste repositório.** São o mais pedido depois do Azure genérico,
+13%, e não cabem: o Spark existe para o que não cabe numa máquina, e aqui são 9 mil
+linhas e 180 MB. Escrever PySpark sobre isso ensina a sintaxe e nada do motor, e numa
+entrevista técnica sobre particionamento ou shuffles isso nota-se.
+
+Ficam como miniprojeto separado, com um conjunto de dados público grande de verdade,
+por exemplo as viagens de táxi de Nova Iorque em Parquet, o GitHub Archive ou o dump do
+Stack Overflow. São os últimos da fila: o Spark é quase sempre um "nice to have" ao lado
+de SQL e Python, que aparecem em 43% das vagas cada.
+
+**Um projeto Azure à parte, em vez de dentro deste.** Sairia com forma de tutorial, que
+é o que toda a gente faz para ter Azure no CV. O valor deste projeto é ser real, e uma
+segunda frente aberta antes de a primeira estar publicada dá duas coisas a meio.
 
 ## Alvos de scraping — diagnóstico já feito
 
