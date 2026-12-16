@@ -86,6 +86,16 @@ def salvar_vagas(vagas):
         dados = dict(vaga)
         dados["first_seen"] = dados["collected_at"]
         dados["last_seen"] = dados["collected_at"]
+
+        # algumas fontes mandam o texto com espacos nas pontas. Sem isto,
+        # "Data Analyst" e " Data Analyst" sao titulos diferentes: contam
+        # separados na classificacao do cargo e escapam a deteccao de
+        # duplicados. A empresa nao entra aqui de proposito, porque faz parte
+        # da chave primaria: muda-la aqui faria a coleta seguinte deixar de
+        # reconhecer as linhas ja gravadas.
+        for campo in ("title", "location_raw"):
+            if isinstance(dados.get(campo), str):
+                dados[campo] = dados[campo].strip()
         todos_valores.append([dados.get(coluna) for coluna in COLUNAS])
 
     nomes = ", ".join(COLUNAS)
