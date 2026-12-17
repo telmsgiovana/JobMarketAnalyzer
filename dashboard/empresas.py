@@ -57,3 +57,15 @@ NOMES = {
 
 def nome_visivel(empresa):
     return NOMES.get(empresa, empresa)
+
+
+# URL exato da pagina de avaliacoes no Glassdoor, para as empresas que mais
+# contratam. O Glassdoor identifica cada empresa por um numero interno que nao
+# se deduz do nome, e bloqueia recolha automatica: estes so se obtem a mao,
+# procurando a empresa no site e copiando o endereco.
+#
+# Vale a pena so para as que aparecem muito no dashboard. As que nao estiverem
+# aqui ficam com a procura, que da mais trabalho a quem clica mas funciona.
+GLASSDOOR = {
+    # "Inetum": "https://www.glassdoor.com/Overview/Working-at-Inetum-EI_IE...htm",
+}

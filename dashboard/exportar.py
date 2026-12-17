@@ -20,7 +20,7 @@ from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import quote_plus
 
-from dashboard.empresas import nome_visivel
+from dashboard.empresas import GLASSDOOR, nome_visivel
 from database.db import conectar
 from transform.habilidades import extrair
 from transform.localizacao import zona_metropolitana
@@ -51,7 +51,7 @@ COLUNAS_SQL = [
 ]
 
 # as duas calculadas aqui em Python, depois da consulta
-CABECALHO_VAGAS = COLUNAS_SQL + ["zona", "semana", "ativa", "link_glassdoor"]
+CABECALHO_VAGAS = COLUNAS_SQL + ["zona", "semana", "mes", "ativa", "link_glassdoor"]
 
 # Cidades com barra propria no grafico, por terem vagas suficientes sem
 # pertencerem a area metropolitana nenhuma. O valor e o nome da barra, que
@@ -102,15 +102,22 @@ SELECT {CHAVE}, description_clean
 
 
 def glassdoor(empresa):
-    """Monta o link de busca da empresa no Glassdoor.
+    """Devolve o link do Glassdoor para a empresa.
 
-    Nao devolve a nota: isso e conteudo deles. Devolve a busca, e quem olha
+    Nao devolve a nota: isso e conteudo deles. Devolve o endereco, e quem olha
     o dashboard clica se quiser ver.
+
+    Quando a empresa esta no mapa GLASSDOOR, devolve a pagina dela. Senao,
+    devolve a procura nas avaliacoes, que e mais perto do que interessa do que
+    a procura geral do site: esta cai na lista de empresas com esse nome, em
+    vez de misturar vagas, salarios e artigos.
 
     quote_plus troca os caracteres que nao valem num URL: espaco vira '+',
     acento vira %XX. Sem isso, "Critical Software" partia o link.
     """
-    return ("https://www.glassdoor.com/Search/results.htm?keyword="
+    if empresa in GLASSDOOR:
+        return GLASSDOOR[empresa]
+    return ("https://www.glassdoor.com/Reviews/company-reviews.htm?sc.keyword="
             + quote_plus(empresa or ""))
 
 
@@ -170,6 +177,17 @@ def ultima_coleta_por_fonte(conn):
     """).fetchall())
 
 
+def mes(dia):
+    """Devolve o primeiro dia do mes a que o dia pertence.
+
+    Serve para a analise de sazonalidade: em que altura do ano abrem mais
+    vagas. Tal como na semana, guarda-se uma data e nao o nome do mes, para
+    o Power BI ordenar sozinho e nao pôr abril antes de agosto por ordem
+    alfabetica.
+    """
+    return dia[:7] + "-01" if dia else None
+
+
 def regime_visivel(regime):
     """Troca 'desconhecido' por N/D, para o rotulo ser igual ao da zona."""
     return SEM_DADOS if regime == "desconhecido" else regime
@@ -217,7 +235,8 @@ def exportar():
         # vaga vista na ultima coleta da sua fonte: continua aberta
         ativa = "sim" if linha[ultima_vez] == ultima_coleta.get(linha[fonte]) else "nao"
         arrumadas.append(linha + [zona_da_vaga, semana(linha[primeira_vez]),
-                                  ativa, glassdoor(linha[empresa])])
+                                  mes(linha[primeira_vez]), ativa,
+                                  glassdoor(linha[empresa])])
 
     n_vagas = escrever(DESTINO_VAGAS, CABECALHO_VAGAS, arrumadas)
 
