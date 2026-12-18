@@ -1634,11 +1634,6 @@ itjobs|agap2IT|519252,Databricks,Nuvem
 itjobs|agap2IT|519252,Spark,Engenharia
 itjobs|agap2IT|519252,ETL,Engenharia
 itjobs|agap2IT|519252,Hadoop,Engenharia
-itjobs|Mind Source|519232,Python,Linguagem
-itjobs|Mind Source|519232,SAS,Linguagem
-itjobs|Mind Source|519232,Power BI,BI
-itjobs|Mind Source|519232,Azure,Nuvem
-itjobs|Mind Source|519232,Databricks,Nuvem
 smartrecruiters|boschgroup|744000161544969,LLM,ML
 itjobs|YellowIpe|519190,Python,Linguagem
 itjobs|YellowIpe|519190,SQL,Linguagem
@@ -2262,3 +2257,29 @@ itjobs|ITDS Portugal|519400,Power BI,BI
 itjobs|ITDS Portugal|519400,ETL,Engenharia
 itjobs|ITDS Portugal|519400,Oracle,Base de dados
 smartrecruiters|natixisinportugal|744000167607670,SQL,Linguagem
+smartrecruiters|Inetum2|744000167851039,Excel,BI
+smartrecruiters|natixisinportugal|744000167719869,Python,Linguagem
+smartrecruiters|natixisinportugal|744000167719869,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000167719869,LLM,ML
+smartrecruiters|boschgroup|744000167767309,Python,Linguagem
+smartrecruiters|boschgroup|744000167767309,JavaScript,Linguagem
+smartrecruiters|boschgroup|744000167767309,C#,Linguagem
+smartrecruiters|boschgroup|744000167766819,Python,Linguagem
+smartrecruiters|boschgroup|744000167766819,SQL,Linguagem
+smartrecruiters|boschgroup|744000167766819,Power BI,BI
+smartrecruiters|boschgroup|744000167766819,Tableau,BI
+smartrecruiters|boschgroup|744000167766819,Databricks,Nuvem
+smartrecruiters|boschgroup|744000167766819,ETL,Engenharia
+smartrecruiters|devoteam|744000167695443,Python,Linguagem
+smartrecruiters|devoteam|744000167695443,SQL,Linguagem
+smartrecruiters|devoteam|744000167695443,JavaScript,Linguagem
+smartrecruiters|devoteam|744000167695443,C#,Linguagem
+smartrecruiters|devoteam|744000167695443,Kubernetes,Engenharia
+smartrecruiters|devoteam|744000167695443,Terraform,Engenharia
+smartrecruiters|devoteam|744000167695443,Git,Engenharia
+smartrecruiters|devoteam|744000167695443,LLM,ML
+itjobs|Mind Source|520324,Python,Linguagem
+itjobs|Mind Source|520324,SAS,Linguagem
+itjobs|Mind Source|520324,Power BI,BI
+itjobs|Mind Source|520324,Azure,Nuvem
+itjobs|Mind Source|520324,Databricks,Nuvem
