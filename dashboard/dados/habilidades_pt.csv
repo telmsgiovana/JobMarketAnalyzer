@@ -1361,12 +1361,6 @@ itjobs|KCS IT|518439,PyTorch,ML
 itjobs|KCS IT|518439,NLP,ML
 itjobs|KCS IT|518439,MLOps,ML
 itjobs|KCS IT|518439,LLM,ML
-itjobs|Neotalent Conclusion|517684,Python,Linguagem
-itjobs|Neotalent Conclusion|517684,TensorFlow,ML
-itjobs|Neotalent Conclusion|517684,PyTorch,ML
-itjobs|Neotalent Conclusion|517684,scikit-learn,ML
-itjobs|Neotalent Conclusion|517684,NLP,ML
-itjobs|Neotalent Conclusion|517684,Computer Vision,ML
 itjobs|KCS IT|518586,Python,Linguagem
 itjobs|KCS IT|518586,SQL,Linguagem
 itjobs|KCS IT|518586,Power BI,BI
@@ -1489,13 +1483,6 @@ itjobs|ITDS Portugal|518132,Terraform,Engenharia
 itjobs|ITDS Portugal|518132,Git,Engenharia
 itjobs|ITDS Portugal|518132,MLOps,ML
 itjobs|ITDS Portugal|518132,LLM,ML
-itjobs|GRiT Solutions|518710,Python,Linguagem
-itjobs|GRiT Solutions|518710,SQL,Linguagem
-itjobs|GRiT Solutions|518710,Power BI,BI
-itjobs|GRiT Solutions|518710,AWS,Nuvem
-itjobs|GRiT Solutions|518710,Spark,Engenharia
-itjobs|GRiT Solutions|518710,dbt,Engenharia
-itjobs|GRiT Solutions|518710,ETL,Engenharia
 itjobs|Dellent|518160,SQL,Linguagem
 itjobs|Dellent|518160,Power BI,BI
 itjobs|Dellent|518160,Tableau,BI
@@ -1659,15 +1646,6 @@ itjobs|IT House - Global Business Solutions|519246,dbt,Engenharia
 itjobs|IT House - Global Business Solutions|519246,ETL,Engenharia
 itjobs|IT House - Global Business Solutions|519246,Git,Engenharia
 itjobs|Dellent|518376,SQL,Linguagem
-itjobs|Growin - Know to grow|519285,Python,Linguagem
-itjobs|Growin - Know to grow|519285,SQL,Linguagem
-itjobs|Growin - Know to grow|519285,Java,Linguagem
-itjobs|Growin - Know to grow|519285,JavaScript,Linguagem
-itjobs|Growin - Know to grow|519285,AWS,Nuvem
-itjobs|Growin - Know to grow|519285,Azure,Nuvem
-itjobs|Growin - Know to grow|519285,Spark,Engenharia
-itjobs|Growin - Know to grow|519285,ETL,Engenharia
-itjobs|Growin - Know to grow|519285,Hadoop,Engenharia
 itjobs|GRiT Solutions|519150,Python,Linguagem
 itjobs|GRiT Solutions|519150,SQL,Linguagem
 itjobs|GRiT Solutions|519150,Power BI,BI
@@ -2297,3 +2275,25 @@ itjobs|Dellent|519836,SQL,Linguagem
 itjobs|Dellent|519836,C#,Linguagem
 itjobs|Dellent|519836,Power BI,BI
 itjobs|Dellent|519836,ETL,Engenharia
+itjobs|Growin - Know to grow|520391,Python,Linguagem
+itjobs|Growin - Know to grow|520391,SQL,Linguagem
+itjobs|Growin - Know to grow|520391,Java,Linguagem
+itjobs|Growin - Know to grow|520391,JavaScript,Linguagem
+itjobs|Growin - Know to grow|520391,AWS,Nuvem
+itjobs|Growin - Know to grow|520391,Azure,Nuvem
+itjobs|Growin - Know to grow|520391,Spark,Engenharia
+itjobs|Growin - Know to grow|520391,ETL,Engenharia
+itjobs|Growin - Know to grow|520391,Hadoop,Engenharia
+itjobs|GRiT Solutions|520292,Python,Linguagem
+itjobs|GRiT Solutions|520292,SQL,Linguagem
+itjobs|GRiT Solutions|520292,Power BI,BI
+itjobs|GRiT Solutions|520292,AWS,Nuvem
+itjobs|GRiT Solutions|520292,Spark,Engenharia
+itjobs|GRiT Solutions|520292,dbt,Engenharia
+itjobs|GRiT Solutions|520292,ETL,Engenharia
+itjobs|Neotalent Conclusion|519616,Python,Linguagem
+itjobs|Neotalent Conclusion|519616,TensorFlow,ML
+itjobs|Neotalent Conclusion|519616,PyTorch,ML
+itjobs|Neotalent Conclusion|519616,scikit-learn,ML
+itjobs|Neotalent Conclusion|519616,NLP,ML
+itjobs|Neotalent Conclusion|519616,Computer Vision,ML
