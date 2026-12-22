@@ -1524,9 +1524,6 @@ itjobs|YellowIpe|518564,TensorFlow,ML
 itjobs|YellowIpe|518564,PyTorch,ML
 itjobs|YellowIpe|518564,scikit-learn,ML
 itjobs|YellowIpe|518564,Oracle,Base de dados
-itjobs|IT House - Global Business Solutions|518919,SQL,Linguagem
-itjobs|IT House - Global Business Solutions|518919,Azure,Nuvem
-itjobs|IT House - Global Business Solutions|518919,Terraform,Engenharia
 smartrecruiters|Inetum2|744000160934939,SQL,Linguagem
 smartrecruiters|Inetum2|744000160934939,Qlik,BI
 smartrecruiters|Inetum2|744000160934939,ETL,Engenharia
@@ -2297,3 +2294,11 @@ itjobs|Neotalent Conclusion|519616,PyTorch,ML
 itjobs|Neotalent Conclusion|519616,scikit-learn,ML
 itjobs|Neotalent Conclusion|519616,NLP,ML
 itjobs|Neotalent Conclusion|519616,Computer Vision,ML
+smartrecruiters|ceiia|744000168280410,Python,Linguagem
+smartrecruiters|ceiia|744000168280410,TensorFlow,ML
+smartrecruiters|ceiia|744000168280410,PyTorch,ML
+smartrecruiters|ceiia|744000168280410,scikit-learn,ML
+smartrecruiters|ceiia|744000168280410,Computer Vision,ML
+itjobs|IT House - Global Business Solutions|520424,SQL,Linguagem
+itjobs|IT House - Global Business Solutions|520424,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|520424,Terraform,Engenharia
