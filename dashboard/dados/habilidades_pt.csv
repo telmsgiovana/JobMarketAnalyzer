@@ -1576,13 +1576,6 @@ itjobs|Integer Consulting|519229,AWS,Nuvem
 itjobs|Integer Consulting|519229,Spark,Engenharia
 itjobs|Integer Consulting|519229,Hadoop,Engenharia
 itjobs|Integer Consulting|519229,Terraform,Engenharia
-itjobs|GRiT Solutions|518857,Python,Linguagem
-itjobs|GRiT Solutions|518857,SQL,Linguagem
-itjobs|GRiT Solutions|518857,Azure,Nuvem
-itjobs|GRiT Solutions|518857,Databricks,Nuvem
-itjobs|GRiT Solutions|518857,Spark,Engenharia
-itjobs|GRiT Solutions|518857,ETL,Engenharia
-itjobs|GRiT Solutions|518857,Git,Engenharia
 itjobs|ITDS Portugal|518197,SQL,Linguagem
 itjobs|ITDS Portugal|518197,Power BI,BI
 itjobs|Neotalent Conclusion|518921,Python,Linguagem
@@ -2302,3 +2295,35 @@ smartrecruiters|ceiia|744000168280410,Computer Vision,ML
 itjobs|IT House - Global Business Solutions|520424,SQL,Linguagem
 itjobs|IT House - Global Business Solutions|520424,Azure,Nuvem
 itjobs|IT House - Global Business Solutions|520424,Terraform,Engenharia
+smartrecruiters|natixisinportugal|744000168736004,Python,Linguagem
+smartrecruiters|natixisinportugal|744000168736004,SQL,Linguagem
+smartrecruiters|natixisinportugal|744000168736004,LLM,ML
+itjobs|GRiT Solutions|520291,Python,Linguagem
+itjobs|GRiT Solutions|520291,SQL,Linguagem
+itjobs|GRiT Solutions|520291,Azure,Nuvem
+itjobs|GRiT Solutions|520291,Databricks,Nuvem
+itjobs|GRiT Solutions|520291,Spark,Engenharia
+itjobs|GRiT Solutions|520291,ETL,Engenharia
+itjobs|GRiT Solutions|520291,Git,Engenharia
+itjobs|Quanteam Portugal|520428,Python,Linguagem
+itjobs|Quanteam Portugal|520428,SQL,Linguagem
+itjobs|Quanteam Portugal|520428,Power BI,BI
+itjobs|Quanteam Portugal|520428,Spark,Engenharia
+itjobs|Quanteam Portugal|520428,ETL,Engenharia
+itjobs|Hes - Inovação|520407,Azure,Nuvem
+itjobs|Hes - Inovação|520407,LLM,ML
+itjobs|KCS IT|520421,SQL,Linguagem
+itjobs|KCS IT|520421,Power BI,BI
+itjobs|KCS IT|520421,Oracle,Base de dados
+itjobs|Milestone Consulting|520443,Python,Linguagem
+itjobs|Milestone Consulting|520443,SQL,Linguagem
+itjobs|Milestone Consulting|520443,Power BI,BI
+itjobs|Milestone Consulting|520443,ETL,Engenharia
+itjobs|KCS IT|520422,Excel,BI
+itjobs|Quanteam Portugal|520426,Python,Linguagem
+itjobs|Quanteam Portugal|520426,SQL,Linguagem
+itjobs|Quanteam Portugal|520426,Power BI,BI
+itjobs|Quanteam Portugal|520426,Excel,BI
+itjobs|Quanteam Portugal|520426,ETL,Engenharia
+itjobs|Quanteam Portugal|520426,LLM,ML
+itjobs|Quanteam Portugal|520426,SQL Server,Base de dados
