@@ -1737,13 +1737,6 @@ itjobs|KWAN|519460,Azure,Nuvem
 itjobs|KWAN|519460,Snowflake,Nuvem
 itjobs|KWAN|519460,Git,Engenharia
 itjobs|KWAN|519460,LLM,ML
-itjobs|Integer Consulting|519323,Python,Linguagem
-itjobs|Integer Consulting|519323,SQL,Linguagem
-itjobs|Integer Consulting|519323,Azure,Nuvem
-itjobs|Integer Consulting|519323,Databricks,Nuvem
-itjobs|Integer Consulting|519323,Spark,Engenharia
-itjobs|Integer Consulting|519323,Terraform,Engenharia
-itjobs|Integer Consulting|519323,Git,Engenharia
 itjobs|ITDS Portugal|518570,SQL,Linguagem
 itjobs|ITDS Portugal|518570,Excel,BI
 itjobs|IT House - Global Business Solutions|519360,Python,Linguagem
@@ -2343,3 +2336,16 @@ itjobs|Arentia|520466,Azure,Nuvem
 itjobs|Arentia|520466,GCP,Nuvem
 itjobs|Arentia|520466,ETL,Engenharia
 itjobs|Arentia|520466,LLM,ML
+itjobs|ITDS Portugal|519745,SQL,Linguagem
+itjobs|Bee Engineering|520488,Python,Linguagem
+itjobs|Bee Engineering|520488,AWS,Nuvem
+itjobs|Bee Engineering|520488,Docker,Engenharia
+itjobs|Bee Engineering|520488,Git,Engenharia
+itjobs|Bee Engineering|520488,LLM,ML
+itjobs|Integer Consulting|520483,Python,Linguagem
+itjobs|Integer Consulting|520483,SQL,Linguagem
+itjobs|Integer Consulting|520483,Azure,Nuvem
+itjobs|Integer Consulting|520483,Databricks,Nuvem
+itjobs|Integer Consulting|520483,Spark,Engenharia
+itjobs|Integer Consulting|520483,Terraform,Engenharia
+itjobs|Integer Consulting|520483,Git,Engenharia
