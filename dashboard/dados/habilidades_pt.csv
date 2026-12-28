@@ -1414,14 +1414,6 @@ itjobs|Olisipo|517450,Spark,Engenharia
 itjobs|Olisipo|517450,ETL,Engenharia
 itjobs|Olisipo|517450,Git,Engenharia
 itjobs|Bee Engineering|518290,SQL,Linguagem
-itjobs|Dellent|518482,Python,Linguagem
-itjobs|Dellent|518482,SQL,Linguagem
-itjobs|Dellent|518482,Power BI,BI
-itjobs|Dellent|518482,AWS,Nuvem
-itjobs|Dellent|518482,Azure,Nuvem
-itjobs|Dellent|518482,GCP,Nuvem
-itjobs|Dellent|518482,dbt,Engenharia
-itjobs|Dellent|518482,ETL,Engenharia
 itjobs|ITDS Portugal|518490,Python,Linguagem
 itjobs|ITDS Portugal|518490,SQL,Linguagem
 itjobs|ITDS Portugal|518490,Power BI,BI
@@ -1731,12 +1723,6 @@ itjobs|ZIM Solutions|519484,Python,Linguagem
 itjobs|ZIM Solutions|519484,SQL,Linguagem
 itjobs|ZIM Solutions|519484,ETL,Engenharia
 itjobs|ZIM Solutions|519484,LLM,ML
-itjobs|KWAN|519460,Python,Linguagem
-itjobs|KWAN|519460,SQL,Linguagem
-itjobs|KWAN|519460,Azure,Nuvem
-itjobs|KWAN|519460,Snowflake,Nuvem
-itjobs|KWAN|519460,Git,Engenharia
-itjobs|KWAN|519460,LLM,ML
 itjobs|ITDS Portugal|518570,SQL,Linguagem
 itjobs|ITDS Portugal|518570,Excel,BI
 itjobs|IT House - Global Business Solutions|519360,Python,Linguagem
@@ -1811,7 +1797,6 @@ itjobs|Winprovit - Soluções Inteligentes|519493,Databricks,Nuvem
 itjobs|Winprovit - Soluções Inteligentes|519493,ETL,Engenharia
 itjobs|Winprovit - Soluções Inteligentes|519493,Git,Engenharia
 itjobs|Winprovit - Soluções Inteligentes|519493,SQL Server,Base de dados
-itjobs|Integer Consulting|519372,AWS,Nuvem
 itjobs|IT House - Global Business Solutions|519365,Python,Linguagem
 itjobs|IT House - Global Business Solutions|519365,SQL,Linguagem
 itjobs|IT House - Global Business Solutions|519365,Azure,Nuvem
@@ -2349,3 +2334,33 @@ itjobs|Integer Consulting|520483,Databricks,Nuvem
 itjobs|Integer Consulting|520483,Spark,Engenharia
 itjobs|Integer Consulting|520483,Terraform,Engenharia
 itjobs|Integer Consulting|520483,Git,Engenharia
+itjobs|KCS IT|520474,Python,Linguagem
+itjobs|KCS IT|520474,SQL,Linguagem
+itjobs|KCS IT|520474,Scala,Linguagem
+itjobs|KCS IT|520474,Java,Linguagem
+itjobs|KCS IT|520474,JavaScript,Linguagem
+itjobs|KCS IT|520474,AWS,Nuvem
+itjobs|KCS IT|520474,Spark,Engenharia
+itjobs|KCS IT|520474,Airflow,Engenharia
+itjobs|KCS IT|520474,Hadoop,Engenharia
+itjobs|KCS IT|520474,Terraform,Engenharia
+itjobs|Dellent|520025,Python,Linguagem
+itjobs|Dellent|520025,SQL,Linguagem
+itjobs|Dellent|520025,Power BI,BI
+itjobs|Dellent|520025,AWS,Nuvem
+itjobs|Dellent|520025,Azure,Nuvem
+itjobs|Dellent|520025,GCP,Nuvem
+itjobs|Dellent|520025,dbt,Engenharia
+itjobs|Dellent|520025,ETL,Engenharia
+itjobs|KCS IT|520480,Java,Linguagem
+itjobs|Integer Consulting|520498,AWS,Nuvem
+itjobs|KWAN|520485,Python,Linguagem
+itjobs|KWAN|520485,SQL,Linguagem
+itjobs|KWAN|520485,Azure,Nuvem
+itjobs|KWAN|520485,Snowflake,Nuvem
+itjobs|KWAN|520485,Git,Engenharia
+itjobs|KWAN|520485,LLM,ML
+itjobs|Dellent|519930,Python,Linguagem
+itjobs|Dellent|519930,SQL,Linguagem
+itjobs|Dellent|519930,Power BI,BI
+itjobs|Dellent|519930,ETL,Engenharia
