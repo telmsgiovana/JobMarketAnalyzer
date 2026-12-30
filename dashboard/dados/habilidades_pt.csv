@@ -2202,12 +2202,6 @@ smartrecruiters|natixisinportugal|744000167719869,LLM,ML
 smartrecruiters|boschgroup|744000167767309,Python,Linguagem
 smartrecruiters|boschgroup|744000167767309,JavaScript,Linguagem
 smartrecruiters|boschgroup|744000167767309,C#,Linguagem
-smartrecruiters|boschgroup|744000167766819,Python,Linguagem
-smartrecruiters|boschgroup|744000167766819,SQL,Linguagem
-smartrecruiters|boschgroup|744000167766819,Power BI,BI
-smartrecruiters|boschgroup|744000167766819,Tableau,BI
-smartrecruiters|boschgroup|744000167766819,Databricks,Nuvem
-smartrecruiters|boschgroup|744000167766819,ETL,Engenharia
 smartrecruiters|devoteam|744000167695443,Python,Linguagem
 smartrecruiters|devoteam|744000167695443,SQL,Linguagem
 smartrecruiters|devoteam|744000167695443,JavaScript,Linguagem
@@ -2390,3 +2384,13 @@ itjobs|GRiT Solutions|520388,Databricks,Nuvem
 itjobs|GRiT Solutions|520388,Spark,Engenharia
 itjobs|GRiT Solutions|520388,ETL,Engenharia
 itjobs|GRiT Solutions|520388,Terraform,Engenharia
+smartrecruiters|Inetum2|744000169379369,Python,Linguagem
+smartrecruiters|Inetum2|744000169379369,TensorFlow,ML
+smartrecruiters|Inetum2|744000169379369,PyTorch,ML
+smartrecruiters|Inetum2|744000169379369,LLM,ML
+smartrecruiters|boschgroup|744000169268319,Python,Linguagem
+smartrecruiters|boschgroup|744000169268319,SQL,Linguagem
+smartrecruiters|boschgroup|744000169268319,Power BI,BI
+smartrecruiters|boschgroup|744000169268319,Tableau,BI
+smartrecruiters|boschgroup|744000169268319,Databricks,Nuvem
+smartrecruiters|boschgroup|744000169268319,ETL,Engenharia
