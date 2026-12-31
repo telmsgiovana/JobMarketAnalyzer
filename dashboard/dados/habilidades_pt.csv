@@ -1812,11 +1812,6 @@ itjobs|KCS IT|519634,Azure,Nuvem
 itjobs|KCS IT|519634,Databricks,Nuvem
 itjobs|KCS IT|519634,Spark,Engenharia
 itjobs|KCS IT|519634,SQL Server,Base de dados
-itjobs|IT House - Global Business Solutions|519464,AWS,Nuvem
-itjobs|IT House - Global Business Solutions|519464,Azure,Nuvem
-itjobs|IT House - Global Business Solutions|519464,GCP,Nuvem
-itjobs|IT House - Global Business Solutions|519464,Databricks,Nuvem
-itjobs|IT House - Global Business Solutions|519464,ETL,Engenharia
 itjobs|Ampers|519614,MLOps,ML
 itjobs|ITDS Portugal|518614,Python,Linguagem
 itjobs|ITDS Portugal|518614,SQL,Linguagem
@@ -2394,3 +2389,19 @@ smartrecruiters|boschgroup|744000169268319,Power BI,BI
 smartrecruiters|boschgroup|744000169268319,Tableau,BI
 smartrecruiters|boschgroup|744000169268319,Databricks,Nuvem
 smartrecruiters|boschgroup|744000169268319,ETL,Engenharia
+itjobs|ITDS Portugal|519807,Python,Linguagem
+itjobs|ITDS Portugal|519807,SQL,Linguagem
+itjobs|ITDS Portugal|519807,Scala,Linguagem
+itjobs|ITDS Portugal|519807,JavaScript,Linguagem
+itjobs|ITDS Portugal|519807,C#,Linguagem
+itjobs|ITDS Portugal|519807,Azure,Nuvem
+itjobs|ITDS Portugal|519807,Spark,Engenharia
+itjobs|ITDS Portugal|519807,Hadoop,Engenharia
+itjobs|ITDS Portugal|519807,Git,Engenharia
+itjobs|ITDS Portugal|519807,SQL Server,Base de dados
+itjobs|ITDS Portugal|519807,Oracle,Base de dados
+itjobs|IT House - Global Business Solutions|520564,AWS,Nuvem
+itjobs|IT House - Global Business Solutions|520564,Azure,Nuvem
+itjobs|IT House - Global Business Solutions|520564,GCP,Nuvem
+itjobs|IT House - Global Business Solutions|520564,Databricks,Nuvem
+itjobs|IT House - Global Business Solutions|520564,ETL,Engenharia
